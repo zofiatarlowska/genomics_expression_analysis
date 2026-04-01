@@ -1,0 +1,7 @@
+gene,hit_rank,hit_accession,hit_description,query_length,hit_length,alignment_score,identity_%,coverage_%
+MMP11,1,AAW65373.1,AAW65373.1 matrix metalloproteinase 11 (stromelysin 3) [Homo sapiens],488,488,2675.0,99.8,100.0
+MMP11,2,AAH57788.1,AAH57788.1 Matrix metallopeptidase 11 (stromelysin 3) [Homo sapiens],488,488,2671.0,99.8,100.0
+MMP11,3,KAI2596935.1,KAI2596935.1 matrix metallopeptidase 11 [Homo sapiens],488,354,1797.0,71.5,100.0
+KMT2A,1,EAW67383.1,"EAW67383.1 myeloid/lymphoid or mixed-lineage leukemia (trithorax homolog, Drosop",4002,4002,20839.0,100.0,100.0
+KMT2A,2,XP_011541131.1,XP_011541131.1 histone-lysine N-methyltransferase 2A isoform X1 [Homo sapiens],4002,4005,20832.0,99.9,100.1
+KMT2A,3,XP_047282919.1,XP_047282919.1 histone-lysine N-methyltransferase 2A isoform X3 [Homo sapiens],4002,4001,20828.0,100.0,100.0

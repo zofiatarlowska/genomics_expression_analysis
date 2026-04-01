@@ -1,0 +1,11 @@
+rank,accession,description,identity_%,e_value,align_length,bit_score
+1,NP_005931,ref|NP_005931.2| stromelysin-3 preproprotein [Homo sapiens] >sp|P24347.3| RecName: Full=Stromelysin-3; Short=S...,100.0,0.0,488,985.326
+2,AAW65373,gb|AAW65373.1| matrix metalloproteinase 11 (stromelysin 3) [Homo sapiens] >gb|EAW59603.1| matrix metallopeptid...,99.8,0.0,488,983.786
+3,AAH57788,gb|AAH57788.1| Matrix metallopeptidase 11 (stromelysin 3) [Homo sapiens],99.8,0.0,488,983.015
+4,KAI2596935,gb|KAI2596935.1| matrix metallopeptidase 11 [Homo sapiens],95.5,0.0,359,679.863
+5,EAW59604,"gb|EAW59604.1| matrix metallopeptidase 11 (stromelysin 3), isoform CRA_b [Homo sapiens] >gb|KAI4002122.1| matr...",95.3,0.0,359,678.707
+6,EAW76222,ref|XP_058288814.1| matrix metalloproteinase-24 [Hylobates moloch] >gb|EAW76222.1| matrix metallopeptidase 24 ...,40.2,1.04582e-94,440,300.056
+7,XP_016883087,ref|XP_016883087.1| matrix metalloproteinase-24 isoform X3 [Homo sapiens] >ref|XP_054178842.1| matrix metallop...,40.2,4.64015e-94,440,300.827
+8,AAH47614,"gb|AAH47614.1| MMP24 protein, partial [Homo sapiens]",40.2,7.59686e-94,440,300.442
+9,ABC17785,"gb|ABC17785.1| matrix metalloproteinase 24 variant, partial [Homo sapiens]",40.2,8.22668e-94,440,299.286
+10,KAI2594569,gb|KAI2594569.1| matrix metallopeptidase 24 [Homo sapiens],40.2,1.15978e-93,440,300.442

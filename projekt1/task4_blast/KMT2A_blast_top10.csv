@@ -1,0 +1,11 @@
+rank,accession,description,identity_%,e_value,align_length,bit_score
+1,NP_001399526,ref|NP_001399526.1| histone-lysine N-methyltransferase 2A isoform 3 [Homo sapiens],100.0,0.0,4002,8190.1
+2,EAW67383,"gb|EAW67383.1| myeloid/lymphoid or mixed-lineage leukemia (trithorax homolog, Drosophila), isoform CRA_d [Homo...",100.0,0.0,4002,8188.94
+3,XP_011541131,ref|XP_011541131.1| histone-lysine N-methyltransferase 2A isoform X1 [Homo sapiens] >ref|XP_054224805.1| histo...,99.9,0.0,4005,8184.71
+4,XP_047282919,ref|XP_047282919.1| histone-lysine N-methyltransferase 2A isoform X3 [Homo sapiens] >ref|XP_054224807.1| histo...,100.0,0.0,4002,8183.55
+5,XP_011541132,ref|XP_011541132.1| histone-lysine N-methyltransferase 2A isoform X2 [Homo sapiens] >ref|XP_054224806.1| histo...,99.9,0.0,4005,8178.16
+6,CAA93625,emb|CAA93625.1| ALL-1 protein [Homo sapiens],99.8,0.0,4005,8177.0
+7,EAW67380,"gb|EAW67380.1| myeloid/lymphoid or mixed-lineage leukemia (trithorax homolog, Drosophila), isoform CRA_a [Homo...",99.2,0.0,4002,8099.19
+8,NP_005924,ref|NP_005924.2| histone-lysine N-methyltransferase 2A isoform 2 precursor [Homo sapiens] >sp|Q03164.5| RecNam...,99.2,0.0,4002,8096.88
+9,EAW67384,"gb|EAW67384.1| myeloid/lymphoid or mixed-lineage leukemia (trithorax homolog, Drosophila), isoform CRA_e [Homo...",99.1,0.0,4005,8093.8
+10,NP_001184033,ref|NP_001184033.1| histone-lysine N-methyltransferase 2A isoform 1 [Homo sapiens] >gb|KAI2563077.1| lysine me...,99.1,0.0,4005,8091.49
