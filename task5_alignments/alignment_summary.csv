@@ -1,0 +1,7 @@
+gene,hit_rank,hit_accession,hit_description,query_length,hit_length,alignment_score,identity_%,coverage_%
+MMP11,1,AAW65373.1,AAW65373.1 matrix metalloproteinase 11 (stromelysin 3) [Homo sapiens],488,488,2675.0,99.8,100.0
+MMP11,2,AAH57788.1,AAH57788.1 Matrix metallopeptidase 11 (stromelysin 3) [Homo sapiens],488,488,2671.0,99.8,100.0
+MMP11,3,KAI2596935.1,KAI2596935.1 matrix metallopeptidase 11 [Homo sapiens],488,354,1797.0,71.5,100.0
+GAS7,1,XP_047292909.1,XP_047292909.1 growth arrest-specific protein 7 isoform X1 [Homo sapiens],476,441,2174.0,88.9,100.0
+GAS7,2,BAH11897.1,BAH11897.1 unnamed protein product [Homo sapiens],476,428,2164.5,88.4,100.0
+GAS7,3,NP_958836.1,NP_958836.1 growth arrest-specific protein 7 isoform b [Homo sapiens],476,416,2150.5,87.4,100.0

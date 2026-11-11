@@ -1,0 +1,2974 @@
+<?xml version="1.0" encoding="US-ASCII"?>
+<!DOCTYPE BlastOutput PUBLIC "-//NCBI//NCBI BlastOutput/EN" "http://www.ncbi.nlm.nih.gov/dtd/NCBI_BlastOutput.dtd">
+<BlastOutput>
+  <BlastOutput_program>blastp</BlastOutput_program>
+  <BlastOutput_version>BLASTP 2.17.0+</BlastOutput_version>
+  <BlastOutput_reference>Stephen F. Altschul, Thomas L. Madden, Alejandro A. Sch&amp;auml;ffer, Jinghui Zhang, Zheng Zhang, Webb Miller, and David J. Lipman (1997), &quot;Gapped BLAST and PSI-BLAST: a new generation of protein database search programs&quot;, Nucleic Acids Res. 25:3389-3402.</BlastOutput_reference>
+  <BlastOutput_db>nr</BlastOutput_db>
+  <BlastOutput_query-ID>Query_7789909</BlastOutput_query-ID>
+  <BlastOutput_query-def>unnamed protein product</BlastOutput_query-def>
+  <BlastOutput_query-len>476</BlastOutput_query-len>
+  <BlastOutput_param>
+    <Parameters>
+      <Parameters_matrix>BLOSUM62</Parameters_matrix>
+      <Parameters_expect>10</Parameters_expect>
+      <Parameters_gap-open>11</Parameters_gap-open>
+      <Parameters_gap-extend>1</Parameters_gap-extend>
+      <Parameters_filter>F</Parameters_filter>
+    </Parameters>
+  </BlastOutput_param>
+<BlastOutput_iterations>
+<Iteration>
+  <Iteration_iter-num>1</Iteration_iter-num>
+  <Iteration_query-ID>Query_7789909</Iteration_query-ID>
+  <Iteration_query-def>unnamed protein product</Iteration_query-def>
+  <Iteration_query-len>476</Iteration_query-len>
+<Iteration_hits>
+<Hit>
+  <Hit_num>1</Hit_num>
+  <Hit_id>ref|NP_958839.1|</Hit_id>
+  <Hit_def>growth arrest-specific protein 7 isoform c [Homo sapiens] &gt;ref|XP_003274725.1| growth arrest-specific protein 7 isoform X1 [Nomascus leucogenys] &gt;ref|XP_003315707.2| growth arrest-specific protein 7 isoform X1 [Pan troglodytes] &gt;ref|XP_003818142.1| growth arrest-specific protein 7 isoform X1 [Pan paniscus] &gt;ref|XP_030859046.1| growth arrest-specific protein 7 isoform X1 [Gorilla gorilla gorilla] &gt;sp|O60861.3| RecName: Full=Growth arrest-specific protein 7; Short=GAS-7 [Homo sapiens] &gt;gb|AAP92798.1| hypothetical protein [Homo sapiens] &gt;gb|EAW90011.1| growth arrest-specific 7, isoform CRA_a [Homo sapiens] &gt;gb|KAI2581391.1| growth arrest specific 7 [Homo sapiens] &gt;gb|KAI4047903.1| growth arrest specific 7 [Homo sapiens] &gt;gb|PNI58718.1| GAS7 isoform 3 [Pan troglodytes]</Hit_def>
+  <Hit_accession>NP_958839</Hit_accession>
+  <Hit_len>476</Hit_len>
+  <Hit_hsps>
+    <Hsp>
+      <Hsp_num>1</Hsp_num>
+      <Hsp_bit-score>994.186</Hsp_bit-score>
+      <Hsp_score>2569</Hsp_score>
+      <Hsp_evalue>0</Hsp_evalue>
+      <Hsp_query-from>1</Hsp_query-from>
+      <Hsp_query-to>476</Hsp_query-to>
+      <Hsp_hit-from>1</Hsp_hit-from>
+      <Hsp_hit-to>476</Hsp_hit-to>
+      <Hsp_query-frame>0</Hsp_query-frame>
+      <Hsp_hit-frame>0</Hsp_hit-frame>
+      <Hsp_identity>476</Hsp_identity>
+      <Hsp_positive>476</Hsp_positive>
+      <Hsp_gaps>0</Hsp_gaps>
+      <Hsp_align-len>476</Hsp_align-len>
+      <Hsp_qseq>MSGARCRTLYPFSGERHGQGLRFAAGELITLLQVPDGGWWEGEKEDGLRGWFPASYVQLLEKPGMVPPPPGEESQTVILPPGWQSYLSPQGRRYYVNTTTNETTWERPSSSPGIPASPGSHRSSLPPTVNGYHASGTPAHPPETAHMSVRKSTGDSQNLGSSSPSKKQSKENTITINCVTFPHPDTMPEQQLLKPTEWSYCDYFWADKKDPQGNGTVAGFELLLQKQLKGKQMQKEMSEFIRERIKIEEDYAKNLAKLSQNSLASQEEGSLGEAWAQVKKSLADEAEVHLKFSAKLHSEVEKPLMNFRENFKKDMKKCDHHIADLRKQLASRYASVEKARKALTERQRDLEMKTQQLEIKLSNKTEEDIKKARRKSTQAGDDLMRCVDLYNQAQSKWFEEMVTTTLELERLEVERVEMIRQHLCQYTQLRHETDMFNQSTVEPVDQLLRKVDPAKDRELWVREHKTGNIRPVDMEI</Hsp_qseq>
+      <Hsp_hseq>MSGARCRTLYPFSGERHGQGLRFAAGELITLLQVPDGGWWEGEKEDGLRGWFPASYVQLLEKPGMVPPPPGEESQTVILPPGWQSYLSPQGRRYYVNTTTNETTWERPSSSPGIPASPGSHRSSLPPTVNGYHASGTPAHPPETAHMSVRKSTGDSQNLGSSSPSKKQSKENTITINCVTFPHPDTMPEQQLLKPTEWSYCDYFWADKKDPQGNGTVAGFELLLQKQLKGKQMQKEMSEFIRERIKIEEDYAKNLAKLSQNSLASQEEGSLGEAWAQVKKSLADEAEVHLKFSAKLHSEVEKPLMNFRENFKKDMKKCDHHIADLRKQLASRYASVEKARKALTERQRDLEMKTQQLEIKLSNKTEEDIKKARRKSTQAGDDLMRCVDLYNQAQSKWFEEMVTTTLELERLEVERVEMIRQHLCQYTQLRHETDMFNQSTVEPVDQLLRKVDPAKDRELWVREHKTGNIRPVDMEI</Hsp_hseq>
+      <Hsp_midline>MSGARCRTLYPFSGERHGQGLRFAAGELITLLQVPDGGWWEGEKEDGLRGWFPASYVQLLEKPGMVPPPPGEESQTVILPPGWQSYLSPQGRRYYVNTTTNETTWERPSSSPGIPASPGSHRSSLPPTVNGYHASGTPAHPPETAHMSVRKSTGDSQNLGSSSPSKKQSKENTITINCVTFPHPDTMPEQQLLKPTEWSYCDYFWADKKDPQGNGTVAGFELLLQKQLKGKQMQKEMSEFIRERIKIEEDYAKNLAKLSQNSLASQEEGSLGEAWAQVKKSLADEAEVHLKFSAKLHSEVEKPLMNFRENFKKDMKKCDHHIADLRKQLASRYASVEKARKALTERQRDLEMKTQQLEIKLSNKTEEDIKKARRKSTQAGDDLMRCVDLYNQAQSKWFEEMVTTTLELERLEVERVEMIRQHLCQYTQLRHETDMFNQSTVEPVDQLLRKVDPAKDRELWVREHKTGNIRPVDMEI</Hsp_midline>
+    </Hsp>
+  </Hit_hsps>
+</Hit>
+<Hit>
+  <Hit_num>2</Hit_num>
+  <Hit_id>ref|XP_047292909.1|</Hit_id>
+  <Hit_def>growth arrest-specific protein 7 isoform X1 [Homo sapiens] &gt;ref|XP_054173571.1| growth arrest-specific protein 7 isoform X1 [Homo sapiens] &gt;ref|XP_055223885.1| growth arrest-specific protein 7 isoform X2 [Gorilla gorilla gorilla]</Hit_def>
+  <Hit_accession>XP_047292909</Hit_accession>
+  <Hit_len>441</Hit_len>
+  <Hit_hsps>
+    <Hsp>
+      <Hsp_num>1</Hsp_num>
+      <Hsp_bit-score>866.3</Hsp_bit-score>
+      <Hsp_score>2237</Hsp_score>
+      <Hsp_evalue>0</Hsp_evalue>
+      <Hsp_query-from>61</Hsp_query-from>
+      <Hsp_query-to>476</Hsp_query-to>
+      <Hsp_hit-from>26</Hsp_hit-from>
+      <Hsp_hit-to>441</Hsp_hit-to>
+      <Hsp_query-frame>0</Hsp_query-frame>
+      <Hsp_hit-frame>0</Hsp_hit-frame>
+      <Hsp_identity>415</Hsp_identity>
+      <Hsp_positive>416</Hsp_positive>
+      <Hsp_gaps>0</Hsp_gaps>
+      <Hsp_align-len>416</Hsp_align-len>
+      <Hsp_qseq>EKPGMVPPPPGEESQTVILPPGWQSYLSPQGRRYYVNTTTNETTWERPSSSPGIPASPGSHRSSLPPTVNGYHASGTPAHPPETAHMSVRKSTGDSQNLGSSSPSKKQSKENTITINCVTFPHPDTMPEQQLLKPTEWSYCDYFWADKKDPQGNGTVAGFELLLQKQLKGKQMQKEMSEFIRERIKIEEDYAKNLAKLSQNSLASQEEGSLGEAWAQVKKSLADEAEVHLKFSAKLHSEVEKPLMNFRENFKKDMKKCDHHIADLRKQLASRYASVEKARKALTERQRDLEMKTQQLEIKLSNKTEEDIKKARRKSTQAGDDLMRCVDLYNQAQSKWFEEMVTTTLELERLEVERVEMIRQHLCQYTQLRHETDMFNQSTVEPVDQLLRKVDPAKDRELWVREHKTGNIRPVDMEI</Hsp_qseq>
+      <Hsp_hseq>QKPGMVPPPPGEESQTVILPPGWQSYLSPQGRRYYVNTTTNETTWERPSSSPGIPASPGSHRSSLPPTVNGYHASGTPAHPPETAHMSVRKSTGDSQNLGSSSPSKKQSKENTITINCVTFPHPDTMPEQQLLKPTEWSYCDYFWADKKDPQGNGTVAGFELLLQKQLKGKQMQKEMSEFIRERIKIEEDYAKNLAKLSQNSLASQEEGSLGEAWAQVKKSLADEAEVHLKFSAKLHSEVEKPLMNFRENFKKDMKKCDHHIADLRKQLASRYASVEKARKALTERQRDLEMKTQQLEIKLSNKTEEDIKKARRKSTQAGDDLMRCVDLYNQAQSKWFEEMVTTTLELERLEVERVEMIRQHLCQYTQLRHETDMFNQSTVEPVDQLLRKVDPAKDRELWVREHKTGNIRPVDMEI</Hsp_hseq>
+      <Hsp_midline>+KPGMVPPPPGEESQTVILPPGWQSYLSPQGRRYYVNTTTNETTWERPSSSPGIPASPGSHRSSLPPTVNGYHASGTPAHPPETAHMSVRKSTGDSQNLGSSSPSKKQSKENTITINCVTFPHPDTMPEQQLLKPTEWSYCDYFWADKKDPQGNGTVAGFELLLQKQLKGKQMQKEMSEFIRERIKIEEDYAKNLAKLSQNSLASQEEGSLGEAWAQVKKSLADEAEVHLKFSAKLHSEVEKPLMNFRENFKKDMKKCDHHIADLRKQLASRYASVEKARKALTERQRDLEMKTQQLEIKLSNKTEEDIKKARRKSTQAGDDLMRCVDLYNQAQSKWFEEMVTTTLELERLEVERVEMIRQHLCQYTQLRHETDMFNQSTVEPVDQLLRKVDPAKDRELWVREHKTGNIRPVDMEI</Hsp_midline>
+    </Hsp>
+  </Hit_hsps>
+</Hit>
+<Hit>
+  <Hit_num>3</Hit_num>
+  <Hit_id>dbj|BAH11897.1|</Hit_id>
+  <Hit_def>unnamed protein product [Homo sapiens]</Hit_def>
+  <Hit_accession>BAH11897</Hit_accession>
+  <Hit_len>428</Hit_len>
+  <Hit_hsps>
+    <Hsp>
+      <Hsp_num>1</Hsp_num>
+      <Hsp_bit-score>864.374</Hsp_bit-score>
+      <Hsp_score>2232</Hsp_score>
+      <Hsp_evalue>0</Hsp_evalue>
+      <Hsp_query-from>56</Hsp_query-from>
+      <Hsp_query-to>476</Hsp_query-to>
+      <Hsp_hit-from>8</Hsp_hit-from>
+      <Hsp_hit-to>428</Hsp_hit-to>
+      <Hsp_query-frame>0</Hsp_query-frame>
+      <Hsp_hit-frame>0</Hsp_hit-frame>
+      <Hsp_identity>416</Hsp_identity>
+      <Hsp_positive>418</Hsp_positive>
+      <Hsp_gaps>0</Hsp_gaps>
+      <Hsp_align-len>421</Hsp_align-len>
+      <Hsp_qseq>YVQLLEKPGMVPPPPGEESQTVILPPGWQSYLSPQGRRYYVNTTTNETTWERPSSSPGIPASPGSHRSSLPPTVNGYHASGTPAHPPETAHMSVRKSTGDSQNLGSSSPSKKQSKENTITINCVTFPHPDTMPEQQLLKPTEWSYCDYFWADKKDPQGNGTVAGFELLLQKQLKGKQMQKEMSEFIRERIKIEEDYAKNLAKLSQNSLASQEEGSLGEAWAQVKKSLADEAEVHLKFSAKLHSEVEKPLMNFRENFKKDMKKCDHHIADLRKQLASRYASVEKARKALTERQRDLEMKTQQLEIKLSNKTEEDIKKARRKSTQAGDDLMRCVDLYNQAQSKWFEEMVTTTLELERLEVERVEMIRQHLCQYTQLRHETDMFNQSTVEPVDQLLRKVDPAKDRELWVREHKTGNIRPVDMEI</Hsp_qseq>
+      <Hsp_hseq>FFLLQQKPGMVPPPPGEESQTVILPPGWQSYLSPQGRRYYVNTTTNETTWERPSSSPGIPASPGSHRSSLPPTVNGYHASGTPAHPPETAHMSVRKSTGDSQNLGSSSPSKKQSKENTITINCVTFPHPDTMPEQQLLKPTEWSYCDYFWADKKDPQGNGTVAGFELLLQKQLKGKQMQKEMSEFIRERIKIEEDYAKNLAKLSQNSLASQEEGSLGEAWAQVKKSLADEAEVHLKFSAKLHSEVEKPLMNFRENFKKDMKKCDHHIADLRKQLASRYASVEKARKALTERQRDLEMKTQQLEIKLSNKTEEDIKKARRKSTQAGDDLMRCVDLYNQAQSKWFEEMVTTTLELERLEVERVEMIRQHLCQYTQLRHETDMFNQSTVEPVDQLLRKVDPAKDRELWVREHKTGNIRPVDMEI</Hsp_hseq>
+      <Hsp_midline>+  L +KPGMVPPPPGEESQTVILPPGWQSYLSPQGRRYYVNTTTNETTWERPSSSPGIPASPGSHRSSLPPTVNGYHASGTPAHPPETAHMSVRKSTGDSQNLGSSSPSKKQSKENTITINCVTFPHPDTMPEQQLLKPTEWSYCDYFWADKKDPQGNGTVAGFELLLQKQLKGKQMQKEMSEFIRERIKIEEDYAKNLAKLSQNSLASQEEGSLGEAWAQVKKSLADEAEVHLKFSAKLHSEVEKPLMNFRENFKKDMKKCDHHIADLRKQLASRYASVEKARKALTERQRDLEMKTQQLEIKLSNKTEEDIKKARRKSTQAGDDLMRCVDLYNQAQSKWFEEMVTTTLELERLEVERVEMIRQHLCQYTQLRHETDMFNQSTVEPVDQLLRKVDPAKDRELWVREHKTGNIRPVDMEI</Hsp_midline>
+    </Hsp>
+  </Hit_hsps>
+</Hit>
+<Hit>
+  <Hit_num>4</Hit_num>
+  <Hit_id>ref|NP_958836.1|</Hit_id>
+  <Hit_def>growth arrest-specific protein 7 isoform b [Homo sapiens] &gt;ref|XP_003274724.1| growth arrest-specific protein 7 isoform X2 [Nomascus leucogenys] &gt;ref|XP_003818141.1| growth arrest-specific protein 7 isoform X2 [Pan paniscus] &gt;ref|XP_004058626.1| growth arrest-specific protein 7 isoform X3 [Gorilla gorilla gorilla] &gt;ref|XP_016787877.1| growth arrest-specific protein 7 isoform X5 [Pan troglodytes] &gt;gb|AAH06454.2| Growth arrest-specific 7 [Homo sapiens] &gt;gb|KAI2581392.1| growth arrest specific 7 [Homo sapiens] &gt;gb|KAI2581393.1| growth arrest specific 7 [Homo sapiens] &gt;gb|KAI4047901.1| growth arrest specific 7 [Homo sapiens] &gt;gb|KAI4047904.1| growth arrest specific 7 [Homo sapiens]</Hit_def>
+  <Hit_accession>NP_958836</Hit_accession>
+  <Hit_len>416</Hit_len>
+  <Hit_hsps>
+    <Hsp>
+      <Hsp_num>1</Hsp_num>
+      <Hsp_bit-score>863.603</Hsp_bit-score>
+      <Hsp_score>2230</Hsp_score>
+      <Hsp_evalue>0</Hsp_evalue>
+      <Hsp_query-from>62</Hsp_query-from>
+      <Hsp_query-to>476</Hsp_query-to>
+      <Hsp_hit-from>2</Hsp_hit-from>
+      <Hsp_hit-to>416</Hsp_hit-to>
+      <Hsp_query-frame>0</Hsp_query-frame>
+      <Hsp_hit-frame>0</Hsp_hit-frame>
+      <Hsp_identity>415</Hsp_identity>
+      <Hsp_positive>415</Hsp_positive>
+      <Hsp_gaps>0</Hsp_gaps>
+      <Hsp_align-len>415</Hsp_align-len>
+      <Hsp_qseq>KPGMVPPPPGEESQTVILPPGWQSYLSPQGRRYYVNTTTNETTWERPSSSPGIPASPGSHRSSLPPTVNGYHASGTPAHPPETAHMSVRKSTGDSQNLGSSSPSKKQSKENTITINCVTFPHPDTMPEQQLLKPTEWSYCDYFWADKKDPQGNGTVAGFELLLQKQLKGKQMQKEMSEFIRERIKIEEDYAKNLAKLSQNSLASQEEGSLGEAWAQVKKSLADEAEVHLKFSAKLHSEVEKPLMNFRENFKKDMKKCDHHIADLRKQLASRYASVEKARKALTERQRDLEMKTQQLEIKLSNKTEEDIKKARRKSTQAGDDLMRCVDLYNQAQSKWFEEMVTTTLELERLEVERVEMIRQHLCQYTQLRHETDMFNQSTVEPVDQLLRKVDPAKDRELWVREHKTGNIRPVDMEI</Hsp_qseq>
+      <Hsp_hseq>KPGMVPPPPGEESQTVILPPGWQSYLSPQGRRYYVNTTTNETTWERPSSSPGIPASPGSHRSSLPPTVNGYHASGTPAHPPETAHMSVRKSTGDSQNLGSSSPSKKQSKENTITINCVTFPHPDTMPEQQLLKPTEWSYCDYFWADKKDPQGNGTVAGFELLLQKQLKGKQMQKEMSEFIRERIKIEEDYAKNLAKLSQNSLASQEEGSLGEAWAQVKKSLADEAEVHLKFSAKLHSEVEKPLMNFRENFKKDMKKCDHHIADLRKQLASRYASVEKARKALTERQRDLEMKTQQLEIKLSNKTEEDIKKARRKSTQAGDDLMRCVDLYNQAQSKWFEEMVTTTLELERLEVERVEMIRQHLCQYTQLRHETDMFNQSTVEPVDQLLRKVDPAKDRELWVREHKTGNIRPVDMEI</Hsp_hseq>
+      <Hsp_midline>KPGMVPPPPGEESQTVILPPGWQSYLSPQGRRYYVNTTTNETTWERPSSSPGIPASPGSHRSSLPPTVNGYHASGTPAHPPETAHMSVRKSTGDSQNLGSSSPSKKQSKENTITINCVTFPHPDTMPEQQLLKPTEWSYCDYFWADKKDPQGNGTVAGFELLLQKQLKGKQMQKEMSEFIRERIKIEEDYAKNLAKLSQNSLASQEEGSLGEAWAQVKKSLADEAEVHLKFSAKLHSEVEKPLMNFRENFKKDMKKCDHHIADLRKQLASRYASVEKARKALTERQRDLEMKTQQLEIKLSNKTEEDIKKARRKSTQAGDDLMRCVDLYNQAQSKWFEEMVTTTLELERLEVERVEMIRQHLCQYTQLRHETDMFNQSTVEPVDQLLRKVDPAKDRELWVREHKTGNIRPVDMEI</Hsp_midline>
+    </Hsp>
+  </Hit_hsps>
+</Hit>
+<Hit>
+  <Hit_num>5</Hit_num>
+  <Hit_id>dbj|BAD92267.1|</Hit_id>
+  <Hit_def>growth arrest-specific 7 isoform b variant, partial [Homo sapiens]</Hit_def>
+  <Hit_accession>BAD92267</Hit_accession>
+  <Hit_len>415</Hit_len>
+  <Hit_hsps>
+    <Hsp>
+      <Hsp_num>1</Hsp_num>
+      <Hsp_bit-score>862.448</Hsp_bit-score>
+      <Hsp_score>2227</Hsp_score>
+      <Hsp_evalue>0</Hsp_evalue>
+      <Hsp_query-from>62</Hsp_query-from>
+      <Hsp_query-to>476</Hsp_query-to>
+      <Hsp_hit-from>1</Hsp_hit-from>
+      <Hsp_hit-to>415</Hsp_hit-to>
+      <Hsp_query-frame>0</Hsp_query-frame>
+      <Hsp_hit-frame>0</Hsp_hit-frame>
+      <Hsp_identity>414</Hsp_identity>
+      <Hsp_positive>415</Hsp_positive>
+      <Hsp_gaps>0</Hsp_gaps>
+      <Hsp_align-len>415</Hsp_align-len>
+      <Hsp_qseq>KPGMVPPPPGEESQTVILPPGWQSYLSPQGRRYYVNTTTNETTWERPSSSPGIPASPGSHRSSLPPTVNGYHASGTPAHPPETAHMSVRKSTGDSQNLGSSSPSKKQSKENTITINCVTFPHPDTMPEQQLLKPTEWSYCDYFWADKKDPQGNGTVAGFELLLQKQLKGKQMQKEMSEFIRERIKIEEDYAKNLAKLSQNSLASQEEGSLGEAWAQVKKSLADEAEVHLKFSAKLHSEVEKPLMNFRENFKKDMKKCDHHIADLRKQLASRYASVEKARKALTERQRDLEMKTQQLEIKLSNKTEEDIKKARRKSTQAGDDLMRCVDLYNQAQSKWFEEMVTTTLELERLEVERVEMIRQHLCQYTQLRHETDMFNQSTVEPVDQLLRKVDPAKDRELWVREHKTGNIRPVDMEI</Hsp_qseq>
+      <Hsp_hseq>KPGMVPPPPGEESQTVILPPGWQSYLSPQGRRYYVNTTTNETTWERPSSSPGIPASPGSHRSSLPPTVNGYHASGTPAHPPETAHMSVRKSTGDSQNLGSSSPSKKQSKENTITINCVTFPHPDTMPEQQLLKPTEWSYCDYFWADKKDPQGNGTVAGFELLLQKQLKGKQMQKEMSEFIRERIKIEEDYAKNLAKLSQNSLASQEEGSLGEAWAQVKKSLADEAEVHLKFSAKLHSEVEKPLMNFRENFKKDMKKCDHHIADLRKQLASRYASVEKARKALTERQRDLEMKTQQLEIKLSNKTEEDIKKARRKSTQAGDDLMRCVDLYNQAQSKWFEEMVTTTLELERLEVERVEMIRQHLCQYTQLRHETDMFNQSTVEPVDQLLRKVDPAKDRELWVREHRTGNIRPVDMEI</Hsp_hseq>
+      <Hsp_midline>KPGMVPPPPGEESQTVILPPGWQSYLSPQGRRYYVNTTTNETTWERPSSSPGIPASPGSHRSSLPPTVNGYHASGTPAHPPETAHMSVRKSTGDSQNLGSSSPSKKQSKENTITINCVTFPHPDTMPEQQLLKPTEWSYCDYFWADKKDPQGNGTVAGFELLLQKQLKGKQMQKEMSEFIRERIKIEEDYAKNLAKLSQNSLASQEEGSLGEAWAQVKKSLADEAEVHLKFSAKLHSEVEKPLMNFRENFKKDMKKCDHHIADLRKQLASRYASVEKARKALTERQRDLEMKTQQLEIKLSNKTEEDIKKARRKSTQAGDDLMRCVDLYNQAQSKWFEEMVTTTLELERLEVERVEMIRQHLCQYTQLRHETDMFNQSTVEPVDQLLRKVDPAKDRELWVREH+TGNIRPVDMEI</Hsp_midline>
+    </Hsp>
+  </Hit_hsps>
+</Hit>
+<Hit>
+  <Hit_num>6</Hit_num>
+  <Hit_id>ref|NP_001124303.1|</Hit_id>
+  <Hit_def>growth arrest-specific protein 7 isoform d [Homo sapiens] &gt;ref|XP_003274723.1| growth arrest-specific protein 7 isoform X3 [Nomascus leucogenys] &gt;ref|XP_003818140.1| growth arrest-specific protein 7 isoform X3 [Pan paniscus] &gt;ref|XP_004058627.2| growth arrest-specific protein 7 isoform X4 [Gorilla gorilla gorilla] &gt;ref|XP_005256888.1| growth arrest-specific protein 7 isoform X2 [Homo sapiens] &gt;ref|XP_005256889.1| growth arrest-specific protein 7 isoform X2 [Homo sapiens] &gt;ref|XP_008969584.1| growth arrest-specific protein 7 isoform X3 [Pan paniscus] &gt;ref|XP_011522346.1| growth arrest-specific protein 7 isoform X2 [Homo sapiens] &gt;ref|XP_016787879.1| growth arrest-specific protein 7 isoform X4 [Pan troglodytes] &gt;ref|XP_016787880.1| growth arrest-specific protein 7 isoform X4 [Pan troglodytes] &gt;ref|XP_030656508.1| growth arrest-specific protein 7 isoform X3 [Nomascus leucogenys] &gt;ref|XP_030656509.1| growth arrest-specific protein 7 isoform X3 [Nomascus leucogenys] &gt;ref|XP_047292910.1| growth arrest-specific protein 7 isoform X2 [Homo sapiens] &gt;ref|XP_047292911.1| growth arrest-specific protein 7 isoform X2 [Homo sapiens] &gt;ref|XP_047292912.1| growth arrest-specific protein 7 isoform X2 [Homo sapiens] &gt;ref|XP_047292913.1| growth arrest-specific protein 7 isoform X2 [Homo sapiens] &gt;ref|XP_054173572.1| growth arrest-specific protein 7 isoform X2 [Homo sapiens] &gt;ref|XP_054173573.1| growth arrest-specific protein 7 isoform X2 [Homo sapiens] &gt;ref|XP_054173574.1| growth arrest-specific protein 7 isoform X2 [Homo sapiens] &gt;ref|XP_054173575.1| growth arrest-specific protein 7 isoform X2 [Homo sapiens] &gt;ref|XP_054173576.1| growth arrest-specific protein 7 isoform X2 [Homo sapiens] &gt;ref|XP_054173577.1| growth arrest-specific protein 7 isoform X2 [Homo sapiens] &gt;ref|XP_054173578.1| growth arrest-specific protein 7 isoform X2 [Homo sapiens] &gt;ref|XP_063556698.1| growth arrest-specific protein 7 isoform X4 [Gorilla gorilla gorilla] &gt;ref|XP_063655815.1| growth arrest-specific protein 7 isoform X4 [Pan troglodytes] &gt;ref|XP_063655816.1| growth arrest-specific protein 7 isoform X4 [Pan troglodytes] &gt;ref|XP_063655817.1| growth arrest-specific protein 7 isoform X4 [Pan troglodytes] &gt;gb|AAX32590.1| growth arrest-specific 7 [synthetic construct] &gt;emb|SJX38958.1| unnamed protein product, partial [Human ORFeome Gateway entry vector] &gt;gb|AAH01152.1| GAS7 protein [Homo sapiens] &gt;gb|AAP35537.1| growth arrest-specific 7 [Homo sapiens] &gt;gb|ABM83728.1| growth arrest-specific 7 [synthetic construct]</Hit_def>
+  <Hit_accession>NP_001124303</Hit_accession>
+  <Hit_len>412</Hit_len>
+  <Hit_hsps>
+    <Hsp>
+      <Hsp_num>1</Hsp_num>
+      <Hsp_bit-score>857.825</Hsp_bit-score>
+      <Hsp_score>2215</Hsp_score>
+      <Hsp_evalue>0</Hsp_evalue>
+      <Hsp_query-from>65</Hsp_query-from>
+      <Hsp_query-to>476</Hsp_query-to>
+      <Hsp_hit-from>1</Hsp_hit-from>
+      <Hsp_hit-to>412</Hsp_hit-to>
+      <Hsp_query-frame>0</Hsp_query-frame>
+      <Hsp_hit-frame>0</Hsp_hit-frame>
+      <Hsp_identity>412</Hsp_identity>
+      <Hsp_positive>412</Hsp_positive>
+      <Hsp_gaps>0</Hsp_gaps>
+      <Hsp_align-len>412</Hsp_align-len>
+      <Hsp_qseq>MVPPPPGEESQTVILPPGWQSYLSPQGRRYYVNTTTNETTWERPSSSPGIPASPGSHRSSLPPTVNGYHASGTPAHPPETAHMSVRKSTGDSQNLGSSSPSKKQSKENTITINCVTFPHPDTMPEQQLLKPTEWSYCDYFWADKKDPQGNGTVAGFELLLQKQLKGKQMQKEMSEFIRERIKIEEDYAKNLAKLSQNSLASQEEGSLGEAWAQVKKSLADEAEVHLKFSAKLHSEVEKPLMNFRENFKKDMKKCDHHIADLRKQLASRYASVEKARKALTERQRDLEMKTQQLEIKLSNKTEEDIKKARRKSTQAGDDLMRCVDLYNQAQSKWFEEMVTTTLELERLEVERVEMIRQHLCQYTQLRHETDMFNQSTVEPVDQLLRKVDPAKDRELWVREHKTGNIRPVDMEI</Hsp_qseq>
+      <Hsp_hseq>MVPPPPGEESQTVILPPGWQSYLSPQGRRYYVNTTTNETTWERPSSSPGIPASPGSHRSSLPPTVNGYHASGTPAHPPETAHMSVRKSTGDSQNLGSSSPSKKQSKENTITINCVTFPHPDTMPEQQLLKPTEWSYCDYFWADKKDPQGNGTVAGFELLLQKQLKGKQMQKEMSEFIRERIKIEEDYAKNLAKLSQNSLASQEEGSLGEAWAQVKKSLADEAEVHLKFSAKLHSEVEKPLMNFRENFKKDMKKCDHHIADLRKQLASRYASVEKARKALTERQRDLEMKTQQLEIKLSNKTEEDIKKARRKSTQAGDDLMRCVDLYNQAQSKWFEEMVTTTLELERLEVERVEMIRQHLCQYTQLRHETDMFNQSTVEPVDQLLRKVDPAKDRELWVREHKTGNIRPVDMEI</Hsp_hseq>
+      <Hsp_midline>MVPPPPGEESQTVILPPGWQSYLSPQGRRYYVNTTTNETTWERPSSSPGIPASPGSHRSSLPPTVNGYHASGTPAHPPETAHMSVRKSTGDSQNLGSSSPSKKQSKENTITINCVTFPHPDTMPEQQLLKPTEWSYCDYFWADKKDPQGNGTVAGFELLLQKQLKGKQMQKEMSEFIRERIKIEEDYAKNLAKLSQNSLASQEEGSLGEAWAQVKKSLADEAEVHLKFSAKLHSEVEKPLMNFRENFKKDMKKCDHHIADLRKQLASRYASVEKARKALTERQRDLEMKTQQLEIKLSNKTEEDIKKARRKSTQAGDDLMRCVDLYNQAQSKWFEEMVTTTLELERLEVERVEMIRQHLCQYTQLRHETDMFNQSTVEPVDQLLRKVDPAKDRELWVREHKTGNIRPVDMEI</Hsp_midline>
+    </Hsp>
+  </Hit_hsps>
+</Hit>
+<Hit>
+  <Hit_num>7</Hit_num>
+  <Hit_id>ref|NP_003635.2|</Hit_id>
+  <Hit_def>growth arrest-specific protein 7 isoform a [Homo sapiens] &gt;gb|PNI58720.1| GAS7 isoform 5 [Pan troglodytes] &gt;gb|EAW90013.1| growth arrest-specific 7, isoform CRA_c [Homo sapiens] &gt;gb|KAI2581398.1| growth arrest specific 7 [Homo sapiens] &gt;gb|KAI4047905.1| growth arrest specific 7 [Homo sapiens] &gt;dbj|BAG37606.1| unnamed protein product [Homo sapiens]</Hit_def>
+  <Hit_accession>NP_003635</Hit_accession>
+  <Hit_len>336</Hit_len>
+  <Hit_hsps>
+    <Hsp>
+      <Hsp_num>1</Hsp_num>
+      <Hsp_bit-score>663.3</Hsp_bit-score>
+      <Hsp_score>1710</Hsp_score>
+      <Hsp_evalue>0</Hsp_evalue>
+      <Hsp_query-from>157</Hsp_query-from>
+      <Hsp_query-to>476</Hsp_query-to>
+      <Hsp_hit-from>17</Hsp_hit-from>
+      <Hsp_hit-to>336</Hsp_hit-to>
+      <Hsp_query-frame>0</Hsp_query-frame>
+      <Hsp_hit-frame>0</Hsp_hit-frame>
+      <Hsp_identity>320</Hsp_identity>
+      <Hsp_positive>320</Hsp_positive>
+      <Hsp_gaps>0</Hsp_gaps>
+      <Hsp_align-len>320</Hsp_align-len>
+      <Hsp_qseq>QNLGSSSPSKKQSKENTITINCVTFPHPDTMPEQQLLKPTEWSYCDYFWADKKDPQGNGTVAGFELLLQKQLKGKQMQKEMSEFIRERIKIEEDYAKNLAKLSQNSLASQEEGSLGEAWAQVKKSLADEAEVHLKFSAKLHSEVEKPLMNFRENFKKDMKKCDHHIADLRKQLASRYASVEKARKALTERQRDLEMKTQQLEIKLSNKTEEDIKKARRKSTQAGDDLMRCVDLYNQAQSKWFEEMVTTTLELERLEVERVEMIRQHLCQYTQLRHETDMFNQSTVEPVDQLLRKVDPAKDRELWVREHKTGNIRPVDMEI</Hsp_qseq>
+      <Hsp_hseq>QNLGSSSPSKKQSKENTITINCVTFPHPDTMPEQQLLKPTEWSYCDYFWADKKDPQGNGTVAGFELLLQKQLKGKQMQKEMSEFIRERIKIEEDYAKNLAKLSQNSLASQEEGSLGEAWAQVKKSLADEAEVHLKFSAKLHSEVEKPLMNFRENFKKDMKKCDHHIADLRKQLASRYASVEKARKALTERQRDLEMKTQQLEIKLSNKTEEDIKKARRKSTQAGDDLMRCVDLYNQAQSKWFEEMVTTTLELERLEVERVEMIRQHLCQYTQLRHETDMFNQSTVEPVDQLLRKVDPAKDRELWVREHKTGNIRPVDMEI</Hsp_hseq>
+      <Hsp_midline>QNLGSSSPSKKQSKENTITINCVTFPHPDTMPEQQLLKPTEWSYCDYFWADKKDPQGNGTVAGFELLLQKQLKGKQMQKEMSEFIRERIKIEEDYAKNLAKLSQNSLASQEEGSLGEAWAQVKKSLADEAEVHLKFSAKLHSEVEKPLMNFRENFKKDMKKCDHHIADLRKQLASRYASVEKARKALTERQRDLEMKTQQLEIKLSNKTEEDIKKARRKSTQAGDDLMRCVDLYNQAQSKWFEEMVTTTLELERLEVERVEMIRQHLCQYTQLRHETDMFNQSTVEPVDQLLRKVDPAKDRELWVREHKTGNIRPVDMEI</Hsp_midline>
+    </Hsp>
+  </Hit_hsps>
+</Hit>
+<Hit>
+  <Hit_num>8</Hit_num>
+  <Hit_id>emb|CAA12177.1|</Hit_id>
+  <Hit_def>GAS7 protein [Homo sapiens]</Hit_def>
+  <Hit_accession>CAA12177</Hit_accession>
+  <Hit_len>336</Hit_len>
+  <Hit_hsps>
+    <Hsp>
+      <Hsp_num>1</Hsp_num>
+      <Hsp_bit-score>661.759</Hsp_bit-score>
+      <Hsp_score>1706</Hsp_score>
+      <Hsp_evalue>0</Hsp_evalue>
+      <Hsp_query-from>157</Hsp_query-from>
+      <Hsp_query-to>476</Hsp_query-to>
+      <Hsp_hit-from>17</Hsp_hit-from>
+      <Hsp_hit-to>336</Hsp_hit-to>
+      <Hsp_query-frame>0</Hsp_query-frame>
+      <Hsp_hit-frame>0</Hsp_hit-frame>
+      <Hsp_identity>319</Hsp_identity>
+      <Hsp_positive>320</Hsp_positive>
+      <Hsp_gaps>0</Hsp_gaps>
+      <Hsp_align-len>320</Hsp_align-len>
+      <Hsp_qseq>QNLGSSSPSKKQSKENTITINCVTFPHPDTMPEQQLLKPTEWSYCDYFWADKKDPQGNGTVAGFELLLQKQLKGKQMQKEMSEFIRERIKIEEDYAKNLAKLSQNSLASQEEGSLGEAWAQVKKSLADEAEVHLKFSAKLHSEVEKPLMNFRENFKKDMKKCDHHIADLRKQLASRYASVEKARKALTERQRDLEMKTQQLEIKLSNKTEEDIKKARRKSTQAGDDLMRCVDLYNQAQSKWFEEMVTTTLELERLEVERVEMIRQHLCQYTQLRHETDMFNQSTVEPVDQLLRKVDPAKDRELWVREHKTGNIRPVDMEI</Hsp_qseq>
+      <Hsp_hseq>QNLGSSSPSKKQSKENTITINCVTFPHPDTMPEQQLLKPTEWSYCDYFWADKKDPQGNGTVAGFELLLQKQLKGKQMQKEMSEFIRERIKIEEDYAKNLAKLSQNSLASQEEGSLGEAWAQVKKSLADEAEVHLKFSAKLHSEVDKPLMNFRENFKKDMKKCDHHIADLRKQLASRYASVEKARKALTERQRDLEMKTQQLEIKLSNKTEEDIKKARRKSTQAGDDLMRCVDLYNQAQSKWFEEMVTTTLELERLEVERVEMIRQHLCQYTQLRHETDMFNQSTVEPVDQLLRKVDPAKDRELWVREHKTGNIRPVDMEI</Hsp_hseq>
+      <Hsp_midline>QNLGSSSPSKKQSKENTITINCVTFPHPDTMPEQQLLKPTEWSYCDYFWADKKDPQGNGTVAGFELLLQKQLKGKQMQKEMSEFIRERIKIEEDYAKNLAKLSQNSLASQEEGSLGEAWAQVKKSLADEAEVHLKFSAKLHSEV+KPLMNFRENFKKDMKKCDHHIADLRKQLASRYASVEKARKALTERQRDLEMKTQQLEIKLSNKTEEDIKKARRKSTQAGDDLMRCVDLYNQAQSKWFEEMVTTTLELERLEVERVEMIRQHLCQYTQLRHETDMFNQSTVEPVDQLLRKVDPAKDRELWVREHKTGNIRPVDMEI</Hsp_midline>
+    </Hsp>
+  </Hit_hsps>
+</Hit>
+<Hit>
+  <Hit_num>9</Hit_num>
+  <Hit_id>ref|XP_047292914.1|</Hit_id>
+  <Hit_def>growth arrest-specific protein 7 isoform X3 [Homo sapiens] &gt;ref|XP_054173579.1| growth arrest-specific protein 7 isoform X3 [Homo sapiens] &gt;ref|XP_054527029.1| growth arrest-specific protein 7 isoform X6 [Pan troglodytes]</Hit_def>
+  <Hit_accession>XP_047292914</Hit_accession>
+  <Hit_len>353</Hit_len>
+  <Hit_hsps>
+    <Hsp>
+      <Hsp_num>1</Hsp_num>
+      <Hsp_bit-score>660.218</Hsp_bit-score>
+      <Hsp_score>1702</Hsp_score>
+      <Hsp_evalue>0</Hsp_evalue>
+      <Hsp_query-from>157</Hsp_query-from>
+      <Hsp_query-to>476</Hsp_query-to>
+      <Hsp_hit-from>34</Hsp_hit-from>
+      <Hsp_hit-to>353</Hsp_hit-to>
+      <Hsp_query-frame>0</Hsp_query-frame>
+      <Hsp_hit-frame>0</Hsp_hit-frame>
+      <Hsp_identity>320</Hsp_identity>
+      <Hsp_positive>320</Hsp_positive>
+      <Hsp_gaps>0</Hsp_gaps>
+      <Hsp_align-len>320</Hsp_align-len>
+      <Hsp_qseq>QNLGSSSPSKKQSKENTITINCVTFPHPDTMPEQQLLKPTEWSYCDYFWADKKDPQGNGTVAGFELLLQKQLKGKQMQKEMSEFIRERIKIEEDYAKNLAKLSQNSLASQEEGSLGEAWAQVKKSLADEAEVHLKFSAKLHSEVEKPLMNFRENFKKDMKKCDHHIADLRKQLASRYASVEKARKALTERQRDLEMKTQQLEIKLSNKTEEDIKKARRKSTQAGDDLMRCVDLYNQAQSKWFEEMVTTTLELERLEVERVEMIRQHLCQYTQLRHETDMFNQSTVEPVDQLLRKVDPAKDRELWVREHKTGNIRPVDMEI</Hsp_qseq>
+      <Hsp_hseq>QNLGSSSPSKKQSKENTITINCVTFPHPDTMPEQQLLKPTEWSYCDYFWADKKDPQGNGTVAGFELLLQKQLKGKQMQKEMSEFIRERIKIEEDYAKNLAKLSQNSLASQEEGSLGEAWAQVKKSLADEAEVHLKFSAKLHSEVEKPLMNFRENFKKDMKKCDHHIADLRKQLASRYASVEKARKALTERQRDLEMKTQQLEIKLSNKTEEDIKKARRKSTQAGDDLMRCVDLYNQAQSKWFEEMVTTTLELERLEVERVEMIRQHLCQYTQLRHETDMFNQSTVEPVDQLLRKVDPAKDRELWVREHKTGNIRPVDMEI</Hsp_hseq>
+      <Hsp_midline>QNLGSSSPSKKQSKENTITINCVTFPHPDTMPEQQLLKPTEWSYCDYFWADKKDPQGNGTVAGFELLLQKQLKGKQMQKEMSEFIRERIKIEEDYAKNLAKLSQNSLASQEEGSLGEAWAQVKKSLADEAEVHLKFSAKLHSEVEKPLMNFRENFKKDMKKCDHHIADLRKQLASRYASVEKARKALTERQRDLEMKTQQLEIKLSNKTEEDIKKARRKSTQAGDDLMRCVDLYNQAQSKWFEEMVTTTLELERLEVERVEMIRQHLCQYTQLRHETDMFNQSTVEPVDQLLRKVDPAKDRELWVREHKTGNIRPVDMEI</Hsp_midline>
+    </Hsp>
+  </Hit_hsps>
+</Hit>
+<Hit>
+  <Hit_num>10</Hit_num>
+  <Hit_id>gb|AAG26331.2|</Hit_id>
+  <Hit_def>MLL/GAS7 fusion protein, partial [Homo sapiens]</Hit_def>
+  <Hit_accession>AAG26331</Hit_accession>
+  <Hit_len>390</Hit_len>
+  <Hit_hsps>
+    <Hsp>
+      <Hsp_num>1</Hsp_num>
+      <Hsp_bit-score>614.379</Hsp_bit-score>
+      <Hsp_score>1583</Hsp_score>
+      <Hsp_evalue>0</Hsp_evalue>
+      <Hsp_query-from>60</Hsp_query-from>
+      <Hsp_query-to>355</Hsp_query-to>
+      <Hsp_hit-from>95</Hsp_hit-from>
+      <Hsp_hit-to>390</Hsp_hit-to>
+      <Hsp_query-frame>0</Hsp_query-frame>
+      <Hsp_hit-frame>0</Hsp_hit-frame>
+      <Hsp_identity>293</Hsp_identity>
+      <Hsp_positive>295</Hsp_positive>
+      <Hsp_gaps>0</Hsp_gaps>
+      <Hsp_align-len>296</Hsp_align-len>
+      <Hsp_qseq>LEKPGMVPPPPGEESQTVILPPGWQSYLSPQGRRYYVNTTTNETTWERPSSSPGIPASPGSHRSSLPPTVNGYHASGTPAHPPETAHMSVRKSTGDSQNLGSSSPSKKQSKENTITINCVTFPHPDTMPEQQLLKPTEWSYCDYFWADKKDPQGNGTVAGFELLLQKQLKGKQMQKEMSEFIRERIKIEEDYAKNLAKLSQNSLASQEEGSLGEAWAQVKKSLADEAEVHLKFSAKLHSEVEKPLMNFRENFKKDMKKCDHHIADLRKQLASRYASVEKARKALTERQRDLEMKTQ</Hsp_qseq>
+      <Hsp_hseq>FKKPGMVPPPPGEESQTVILPPGWQSYLSPQGRRYYVNTTTNETTWERPSSSPGIPASPGSHRSSLPPTVNGYHASGTPAHPPETAHMSVRKSTGDSQNLGSSSPSKKQSKENTITINCVTFPHPDTMPEQQLLKPTEWSYCDYFWADKKDPQGNGTVAGFELLLQKQLKGKQMQKEMSEFIRERIKIEEDYAKNLAKLSQNSLASQEEGSLGEAWAQVKKSLADEAEVHLKFSAKLHSEVEKPLMNFRENFKKDMKKCDHHIADLRKQLASRYASVEKARKALTERQRDLEMKTR</Hsp_hseq>
+      <Hsp_midline> +KPGMVPPPPGEESQTVILPPGWQSYLSPQGRRYYVNTTTNETTWERPSSSPGIPASPGSHRSSLPPTVNGYHASGTPAHPPETAHMSVRKSTGDSQNLGSSSPSKKQSKENTITINCVTFPHPDTMPEQQLLKPTEWSYCDYFWADKKDPQGNGTVAGFELLLQKQLKGKQMQKEMSEFIRERIKIEEDYAKNLAKLSQNSLASQEEGSLGEAWAQVKKSLADEAEVHLKFSAKLHSEVEKPLMNFRENFKKDMKKCDHHIADLRKQLASRYASVEKARKALTERQRDLEMKT+</Hsp_midline>
+    </Hsp>
+  </Hit_hsps>
+</Hit>
+<Hit>
+  <Hit_num>11</Hit_num>
+  <Hit_id>dbj|BAH11588.1|</Hit_id>
+  <Hit_def>unnamed protein product [Homo sapiens]</Hit_def>
+  <Hit_accession>BAH11588</Hit_accession>
+  <Hit_len>290</Hit_len>
+  <Hit_hsps>
+    <Hsp>
+      <Hsp_num>1</Hsp_num>
+      <Hsp_bit-score>599.356</Hsp_bit-score>
+      <Hsp_score>1544</Hsp_score>
+      <Hsp_evalue>0</Hsp_evalue>
+      <Hsp_query-from>187</Hsp_query-from>
+      <Hsp_query-to>476</Hsp_query-to>
+      <Hsp_hit-from>1</Hsp_hit-from>
+      <Hsp_hit-to>290</Hsp_hit-to>
+      <Hsp_query-frame>0</Hsp_query-frame>
+      <Hsp_hit-frame>0</Hsp_hit-frame>
+      <Hsp_identity>290</Hsp_identity>
+      <Hsp_positive>290</Hsp_positive>
+      <Hsp_gaps>0</Hsp_gaps>
+      <Hsp_align-len>290</Hsp_align-len>
+      <Hsp_qseq>MPEQQLLKPTEWSYCDYFWADKKDPQGNGTVAGFELLLQKQLKGKQMQKEMSEFIRERIKIEEDYAKNLAKLSQNSLASQEEGSLGEAWAQVKKSLADEAEVHLKFSAKLHSEVEKPLMNFRENFKKDMKKCDHHIADLRKQLASRYASVEKARKALTERQRDLEMKTQQLEIKLSNKTEEDIKKARRKSTQAGDDLMRCVDLYNQAQSKWFEEMVTTTLELERLEVERVEMIRQHLCQYTQLRHETDMFNQSTVEPVDQLLRKVDPAKDRELWVREHKTGNIRPVDMEI</Hsp_qseq>
+      <Hsp_hseq>MPEQQLLKPTEWSYCDYFWADKKDPQGNGTVAGFELLLQKQLKGKQMQKEMSEFIRERIKIEEDYAKNLAKLSQNSLASQEEGSLGEAWAQVKKSLADEAEVHLKFSAKLHSEVEKPLMNFRENFKKDMKKCDHHIADLRKQLASRYASVEKARKALTERQRDLEMKTQQLEIKLSNKTEEDIKKARRKSTQAGDDLMRCVDLYNQAQSKWFEEMVTTTLELERLEVERVEMIRQHLCQYTQLRHETDMFNQSTVEPVDQLLRKVDPAKDRELWVREHKTGNIRPVDMEI</Hsp_hseq>
+      <Hsp_midline>MPEQQLLKPTEWSYCDYFWADKKDPQGNGTVAGFELLLQKQLKGKQMQKEMSEFIRERIKIEEDYAKNLAKLSQNSLASQEEGSLGEAWAQVKKSLADEAEVHLKFSAKLHSEVEKPLMNFRENFKKDMKKCDHHIADLRKQLASRYASVEKARKALTERQRDLEMKTQQLEIKLSNKTEEDIKKARRKSTQAGDDLMRCVDLYNQAQSKWFEEMVTTTLELERLEVERVEMIRQHLCQYTQLRHETDMFNQSTVEPVDQLLRKVDPAKDRELWVREHKTGNIRPVDMEI</Hsp_midline>
+    </Hsp>
+  </Hit_hsps>
+</Hit>
+<Hit>
+  <Hit_num>12</Hit_num>
+  <Hit_id>gb|KAI2581399.1|</Hit_id>
+  <Hit_def>growth arrest specific 7, partial [Homo sapiens] &gt;gb|KAI4047910.1| growth arrest specific 7, partial [Homo sapiens] &gt;gb|PNI58725.1| GAS7 isoform 15, partial [Pan troglodytes]</Hit_def>
+  <Hit_accession>KAI2581399</Hit_accession>
+  <Hit_len>179</Hit_len>
+  <Hit_hsps>
+    <Hsp>
+      <Hsp_num>1</Hsp_num>
+      <Hsp_bit-score>378.252</Hsp_bit-score>
+      <Hsp_score>970</Hsp_score>
+      <Hsp_evalue>1.5392e-130</Hsp_evalue>
+      <Hsp_query-from>65</Hsp_query-from>
+      <Hsp_query-to>243</Hsp_query-to>
+      <Hsp_hit-from>1</Hsp_hit-from>
+      <Hsp_hit-to>179</Hsp_hit-to>
+      <Hsp_query-frame>0</Hsp_query-frame>
+      <Hsp_hit-frame>0</Hsp_hit-frame>
+      <Hsp_identity>179</Hsp_identity>
+      <Hsp_positive>179</Hsp_positive>
+      <Hsp_gaps>0</Hsp_gaps>
+      <Hsp_align-len>179</Hsp_align-len>
+      <Hsp_qseq>MVPPPPGEESQTVILPPGWQSYLSPQGRRYYVNTTTNETTWERPSSSPGIPASPGSHRSSLPPTVNGYHASGTPAHPPETAHMSVRKSTGDSQNLGSSSPSKKQSKENTITINCVTFPHPDTMPEQQLLKPTEWSYCDYFWADKKDPQGNGTVAGFELLLQKQLKGKQMQKEMSEFIRE</Hsp_qseq>
+      <Hsp_hseq>MVPPPPGEESQTVILPPGWQSYLSPQGRRYYVNTTTNETTWERPSSSPGIPASPGSHRSSLPPTVNGYHASGTPAHPPETAHMSVRKSTGDSQNLGSSSPSKKQSKENTITINCVTFPHPDTMPEQQLLKPTEWSYCDYFWADKKDPQGNGTVAGFELLLQKQLKGKQMQKEMSEFIRE</Hsp_hseq>
+      <Hsp_midline>MVPPPPGEESQTVILPPGWQSYLSPQGRRYYVNTTTNETTWERPSSSPGIPASPGSHRSSLPPTVNGYHASGTPAHPPETAHMSVRKSTGDSQNLGSSSPSKKQSKENTITINCVTFPHPDTMPEQQLLKPTEWSYCDYFWADKKDPQGNGTVAGFELLLQKQLKGKQMQKEMSEFIRE</Hsp_midline>
+    </Hsp>
+  </Hit_hsps>
+</Hit>
+<Hit>
+  <Hit_num>13</Hit_num>
+  <Hit_id>gb|KAI2581400.1|</Hit_id>
+  <Hit_def>growth arrest specific 7, partial [Homo sapiens] &gt;gb|KAI4047911.1| growth arrest specific 7, partial [Homo sapiens] &gt;gb|PNI58726.1| GAS7 isoform 17, partial [Pan troglodytes]</Hit_def>
+  <Hit_accession>KAI2581400</Hit_accession>
+  <Hit_len>141</Hit_len>
+  <Hit_hsps>
+    <Hsp>
+      <Hsp_num>1</Hsp_num>
+      <Hsp_bit-score>299.286</Hsp_bit-score>
+      <Hsp_score>765</Hsp_score>
+      <Hsp_evalue>5.51679e-100</Hsp_evalue>
+      <Hsp_query-from>65</Hsp_query-from>
+      <Hsp_query-to>205</Hsp_query-to>
+      <Hsp_hit-from>1</Hsp_hit-from>
+      <Hsp_hit-to>141</Hsp_hit-to>
+      <Hsp_query-frame>0</Hsp_query-frame>
+      <Hsp_hit-frame>0</Hsp_hit-frame>
+      <Hsp_identity>141</Hsp_identity>
+      <Hsp_positive>141</Hsp_positive>
+      <Hsp_gaps>0</Hsp_gaps>
+      <Hsp_align-len>141</Hsp_align-len>
+      <Hsp_qseq>MVPPPPGEESQTVILPPGWQSYLSPQGRRYYVNTTTNETTWERPSSSPGIPASPGSHRSSLPPTVNGYHASGTPAHPPETAHMSVRKSTGDSQNLGSSSPSKKQSKENTITINCVTFPHPDTMPEQQLLKPTEWSYCDYFW</Hsp_qseq>
+      <Hsp_hseq>MVPPPPGEESQTVILPPGWQSYLSPQGRRYYVNTTTNETTWERPSSSPGIPASPGSHRSSLPPTVNGYHASGTPAHPPETAHMSVRKSTGDSQNLGSSSPSKKQSKENTITINCVTFPHPDTMPEQQLLKPTEWSYCDYFW</Hsp_hseq>
+      <Hsp_midline>MVPPPPGEESQTVILPPGWQSYLSPQGRRYYVNTTTNETTWERPSSSPGIPASPGSHRSSLPPTVNGYHASGTPAHPPETAHMSVRKSTGDSQNLGSSSPSKKQSKENTITINCVTFPHPDTMPEQQLLKPTEWSYCDYFW</Hsp_midline>
+    </Hsp>
+  </Hit_hsps>
+</Hit>
+<Hit>
+  <Hit_num>14</Hit_num>
+  <Hit_id>gb|AAG26333.2|</Hit_id>
+  <Hit_def>MLL/GAS7 fusion protein, partial [Homo sapiens]</Hit_def>
+  <Hit_accession>AAG26333</Hit_accession>
+  <Hit_len>270</Hit_len>
+  <Hit_hsps>
+    <Hsp>
+      <Hsp_num>1</Hsp_num>
+      <Hsp_bit-score>278.485</Hsp_bit-score>
+      <Hsp_score>711</Hsp_score>
+      <Hsp_evalue>5.84328e-90</Hsp_evalue>
+      <Hsp_query-from>60</Hsp_query-from>
+      <Hsp_query-to>197</Hsp_query-to>
+      <Hsp_hit-from>133</Hsp_hit-from>
+      <Hsp_hit-to>270</Hsp_hit-to>
+      <Hsp_query-frame>0</Hsp_query-frame>
+      <Hsp_hit-frame>0</Hsp_hit-frame>
+      <Hsp_identity>133</Hsp_identity>
+      <Hsp_positive>135</Hsp_positive>
+      <Hsp_gaps>0</Hsp_gaps>
+      <Hsp_align-len>138</Hsp_align-len>
+      <Hsp_qseq>LEKPGMVPPPPGEESQTVILPPGWQSYLSPQGRRYYVNTTTNETTWERPSSSPGIPASPGSHRSSLPPTVNGYHASGTPAHPPETAHMSVRKSTGDSQNLGSSSPSKKQSKENTITINCVTFPHPDTMPEQQLLKPTE</Hsp_qseq>
+      <Hsp_hseq>VEKPGMVPPPPGEESQTVILPPGWQSYLSPQGRRYYVNTTTNETTWERPSSSPGIPASPGSHRSSLPSTVNGYHASGIPAHPPETAHMSVRKFTGDSQNLGSSSPSKKQSKENTITINCVTFPHPDTMPEQQLLKPTD</Hsp_hseq>
+      <Hsp_midline>+EKPGMVPPPPGEESQTVILPPGWQSYLSPQGRRYYVNTTTNETTWERPSSSPGIPASPGSHRSSLP TVNGYHASG PAHPPETAHMSVRK TGDSQNLGSSSPSKKQSKENTITINCVTFPHPDTMPEQQLLKPT+</Hsp_midline>
+    </Hsp>
+  </Hit_hsps>
+</Hit>
+<Hit>
+  <Hit_num>15</Hit_num>
+  <Hit_id>gb|KAI2581401.1|</Hit_id>
+  <Hit_def>growth arrest specific 7, partial [Homo sapiens] &gt;gb|KAI4047912.1| growth arrest specific 7, partial [Homo sapiens] &gt;gb|PNI58727.1| GAS7 isoform 18, partial [Pan troglodytes]</Hit_def>
+  <Hit_accession>KAI2581401</Hit_accession>
+  <Hit_len>128</Hit_len>
+  <Hit_hsps>
+    <Hsp>
+      <Hsp_num>1</Hsp_num>
+      <Hsp_bit-score>267.7</Hsp_bit-score>
+      <Hsp_score>683</Hsp_score>
+      <Hsp_evalue>6.7834e-88</Hsp_evalue>
+      <Hsp_query-from>65</Hsp_query-from>
+      <Hsp_query-to>192</Hsp_query-to>
+      <Hsp_hit-from>1</Hsp_hit-from>
+      <Hsp_hit-to>128</Hsp_hit-to>
+      <Hsp_query-frame>0</Hsp_query-frame>
+      <Hsp_hit-frame>0</Hsp_hit-frame>
+      <Hsp_identity>128</Hsp_identity>
+      <Hsp_positive>128</Hsp_positive>
+      <Hsp_gaps>0</Hsp_gaps>
+      <Hsp_align-len>128</Hsp_align-len>
+      <Hsp_qseq>MVPPPPGEESQTVILPPGWQSYLSPQGRRYYVNTTTNETTWERPSSSPGIPASPGSHRSSLPPTVNGYHASGTPAHPPETAHMSVRKSTGDSQNLGSSSPSKKQSKENTITINCVTFPHPDTMPEQQL</Hsp_qseq>
+      <Hsp_hseq>MVPPPPGEESQTVILPPGWQSYLSPQGRRYYVNTTTNETTWERPSSSPGIPASPGSHRSSLPPTVNGYHASGTPAHPPETAHMSVRKSTGDSQNLGSSSPSKKQSKENTITINCVTFPHPDTMPEQQL</Hsp_hseq>
+      <Hsp_midline>MVPPPPGEESQTVILPPGWQSYLSPQGRRYYVNTTTNETTWERPSSSPGIPASPGSHRSSLPPTVNGYHASGTPAHPPETAHMSVRKSTGDSQNLGSSSPSKKQSKENTITINCVTFPHPDTMPEQQL</Hsp_midline>
+    </Hsp>
+  </Hit_hsps>
+</Hit>
+<Hit>
+  <Hit_num>16</Hit_num>
+  <Hit_id>gb|KAI2581394.1|</Hit_id>
+  <Hit_def>growth arrest specific 7 [Homo sapiens] &gt;gb|KAI4047908.1| growth arrest specific 7 [Homo sapiens] &gt;gb|PNI58723.1| GAS7 isoform 8 [Pan troglodytes] &gt;gb|PNJ31718.1| GAS7 isoform 11 [Pongo abelii]</Hit_def>
+  <Hit_accession>KAI2581394</Hit_accession>
+  <Hit_len>181</Hit_len>
+  <Hit_hsps>
+    <Hsp>
+      <Hsp_num>1</Hsp_num>
+      <Hsp_bit-score>231.491</Hsp_bit-score>
+      <Hsp_score>589</Hsp_score>
+      <Hsp_evalue>4.90127e-73</Hsp_evalue>
+      <Hsp_query-from>65</Hsp_query-from>
+      <Hsp_query-to>175</Hsp_query-to>
+      <Hsp_hit-from>1</Hsp_hit-from>
+      <Hsp_hit-to>111</Hsp_hit-to>
+      <Hsp_query-frame>0</Hsp_query-frame>
+      <Hsp_hit-frame>0</Hsp_hit-frame>
+      <Hsp_identity>111</Hsp_identity>
+      <Hsp_positive>111</Hsp_positive>
+      <Hsp_gaps>0</Hsp_gaps>
+      <Hsp_align-len>111</Hsp_align-len>
+      <Hsp_qseq>MVPPPPGEESQTVILPPGWQSYLSPQGRRYYVNTTTNETTWERPSSSPGIPASPGSHRSSLPPTVNGYHASGTPAHPPETAHMSVRKSTGDSQNLGSSSPSKKQSKENTIT</Hsp_qseq>
+      <Hsp_hseq>MVPPPPGEESQTVILPPGWQSYLSPQGRRYYVNTTTNETTWERPSSSPGIPASPGSHRSSLPPTVNGYHASGTPAHPPETAHMSVRKSTGDSQNLGSSSPSKKQSKENTIT</Hsp_hseq>
+      <Hsp_midline>MVPPPPGEESQTVILPPGWQSYLSPQGRRYYVNTTTNETTWERPSSSPGIPASPGSHRSSLPPTVNGYHASGTPAHPPETAHMSVRKSTGDSQNLGSSSPSKKQSKENTIT</Hsp_midline>
+    </Hsp>
+    <Hsp>
+      <Hsp_num>2</Hsp_num>
+      <Hsp_bit-score>152.525</Hsp_bit-score>
+      <Hsp_score>384</Hsp_score>
+      <Hsp_evalue>1.12967e-42</Hsp_evalue>
+      <Hsp_query-from>404</Hsp_query-from>
+      <Hsp_query-to>476</Hsp_query-to>
+      <Hsp_hit-from>109</Hsp_hit-from>
+      <Hsp_hit-to>181</Hsp_hit-to>
+      <Hsp_query-frame>0</Hsp_query-frame>
+      <Hsp_hit-frame>0</Hsp_hit-frame>
+      <Hsp_identity>71</Hsp_identity>
+      <Hsp_positive>71</Hsp_positive>
+      <Hsp_gaps>0</Hsp_gaps>
+      <Hsp_align-len>73</Hsp_align-len>
+      <Hsp_qseq>TTLELERLEVERVEMIRQHLCQYTQLRHETDMFNQSTVEPVDQLLRKVDPAKDRELWVREHKTGNIRPVDMEI</Hsp_qseq>
+      <Hsp_hseq>TITELERLEVERVEMIRQHLCQYTQLRHETDMFNQSTVEPVDQLLRKVDPAKDRELWVREHKTGNIRPVDMEI</Hsp_hseq>
+      <Hsp_midline>T  ELERLEVERVEMIRQHLCQYTQLRHETDMFNQSTVEPVDQLLRKVDPAKDRELWVREHKTGNIRPVDMEI</Hsp_midline>
+    </Hsp>
+  </Hit_hsps>
+</Hit>
+<Hit>
+  <Hit_num>17</Hit_num>
+  <Hit_id>gb|AAI13836.1|</Hit_id>
+  <Hit_def>GAS7 protein, partial [Homo sapiens]</Hit_def>
+  <Hit_accession>AAI13836</Hit_accession>
+  <Hit_len>113</Hit_len>
+  <Hit_hsps>
+    <Hsp>
+      <Hsp_num>1</Hsp_num>
+      <Hsp_bit-score>228.024</Hsp_bit-score>
+      <Hsp_score>580</Hsp_score>
+      <Hsp_evalue>1.24462e-72</Hsp_evalue>
+      <Hsp_query-from>369</Hsp_query-from>
+      <Hsp_query-to>476</Hsp_query-to>
+      <Hsp_hit-from>6</Hsp_hit-from>
+      <Hsp_hit-to>113</Hsp_hit-to>
+      <Hsp_query-frame>0</Hsp_query-frame>
+      <Hsp_hit-frame>0</Hsp_hit-frame>
+      <Hsp_identity>108</Hsp_identity>
+      <Hsp_positive>108</Hsp_positive>
+      <Hsp_gaps>0</Hsp_gaps>
+      <Hsp_align-len>108</Hsp_align-len>
+      <Hsp_qseq>IKKARRKSTQAGDDLMRCVDLYNQAQSKWFEEMVTTTLELERLEVERVEMIRQHLCQYTQLRHETDMFNQSTVEPVDQLLRKVDPAKDRELWVREHKTGNIRPVDMEI</Hsp_qseq>
+      <Hsp_hseq>IKKARRKSTQAGDDLMRCVDLYNQAQSKWFEEMVTTTLELERLEVERVEMIRQHLCQYTQLRHETDMFNQSTVEPVDQLLRKVDPAKDRELWVREHKTGNIRPVDMEI</Hsp_hseq>
+      <Hsp_midline>IKKARRKSTQAGDDLMRCVDLYNQAQSKWFEEMVTTTLELERLEVERVEMIRQHLCQYTQLRHETDMFNQSTVEPVDQLLRKVDPAKDRELWVREHKTGNIRPVDMEI</Hsp_midline>
+    </Hsp>
+  </Hit_hsps>
+</Hit>
+<Hit>
+  <Hit_num>18</Hit_num>
+  <Hit_id>dbj|BAH13071.1|</Hit_id>
+  <Hit_def>unnamed protein product [Homo sapiens]</Hit_def>
+  <Hit_accession>BAH13071</Hit_accession>
+  <Hit_len>181</Hit_len>
+  <Hit_hsps>
+    <Hsp>
+      <Hsp_num>1</Hsp_num>
+      <Hsp_bit-score>227.639</Hsp_bit-score>
+      <Hsp_score>579</Hsp_score>
+      <Hsp_evalue>1.94213e-71</Hsp_evalue>
+      <Hsp_query-from>65</Hsp_query-from>
+      <Hsp_query-to>173</Hsp_query-to>
+      <Hsp_hit-from>1</Hsp_hit-from>
+      <Hsp_hit-to>109</Hsp_hit-to>
+      <Hsp_query-frame>0</Hsp_query-frame>
+      <Hsp_hit-frame>0</Hsp_hit-frame>
+      <Hsp_identity>109</Hsp_identity>
+      <Hsp_positive>109</Hsp_positive>
+      <Hsp_gaps>0</Hsp_gaps>
+      <Hsp_align-len>109</Hsp_align-len>
+      <Hsp_qseq>MVPPPPGEESQTVILPPGWQSYLSPQGRRYYVNTTTNETTWERPSSSPGIPASPGSHRSSLPPTVNGYHASGTPAHPPETAHMSVRKSTGDSQNLGSSSPSKKQSKENT</Hsp_qseq>
+      <Hsp_hseq>MVPPPPGEESQTVILPPGWQSYLSPQGRRYYVNTTTNETTWERPSSSPGIPASPGSHRSSLPPTVNGYHASGTPAHPPETAHMSVRKSTGDSQNLGSSSPSKKQSKENT</Hsp_hseq>
+      <Hsp_midline>MVPPPPGEESQTVILPPGWQSYLSPQGRRYYVNTTTNETTWERPSSSPGIPASPGSHRSSLPPTVNGYHASGTPAHPPETAHMSVRKSTGDSQNLGSSSPSKKQSKENT</Hsp_midline>
+    </Hsp>
+    <Hsp>
+      <Hsp_num>2</Hsp_num>
+      <Hsp_bit-score>154.066</Hsp_bit-score>
+      <Hsp_score>388</Hsp_score>
+      <Hsp_evalue>3.56991e-43</Hsp_evalue>
+      <Hsp_query-from>404</Hsp_query-from>
+      <Hsp_query-to>476</Hsp_query-to>
+      <Hsp_hit-from>109</Hsp_hit-from>
+      <Hsp_hit-to>181</Hsp_hit-to>
+      <Hsp_query-frame>0</Hsp_query-frame>
+      <Hsp_hit-frame>0</Hsp_hit-frame>
+      <Hsp_identity>72</Hsp_identity>
+      <Hsp_positive>72</Hsp_positive>
+      <Hsp_gaps>0</Hsp_gaps>
+      <Hsp_align-len>73</Hsp_align-len>
+      <Hsp_qseq>TTLELERLEVERVEMIRQHLCQYTQLRHETDMFNQSTVEPVDQLLRKVDPAKDRELWVREHKTGNIRPVDMEI</Hsp_qseq>
+      <Hsp_hseq>TTLELERLEVERVEMIRQHLCQYTQLRHETGMFNQSTVEPVDQLLRKVDPAKDRELWVREHKTGNIRPVDMEI</Hsp_hseq>
+      <Hsp_midline>TTLELERLEVERVEMIRQHLCQYTQLRHET MFNQSTVEPVDQLLRKVDPAKDRELWVREHKTGNIRPVDMEI</Hsp_midline>
+    </Hsp>
+  </Hit_hsps>
+</Hit>
+<Hit>
+  <Hit_num>19</Hit_num>
+  <Hit_id>gb|AAG26332.2|</Hit_id>
+  <Hit_def>MLL/GAS7 fusion protein, partial [Homo sapiens]</Hit_def>
+  <Hit_accession>AAG26332</Hit_accession>
+  <Hit_len>240</Hit_len>
+  <Hit_hsps>
+    <Hsp>
+      <Hsp_num>1</Hsp_num>
+      <Hsp_bit-score>224.942</Hsp_bit-score>
+      <Hsp_score>572</Hsp_score>
+      <Hsp_evalue>1.50731e-69</Hsp_evalue>
+      <Hsp_query-from>60</Hsp_query-from>
+      <Hsp_query-to>167</Hsp_query-to>
+      <Hsp_hit-from>133</Hsp_hit-from>
+      <Hsp_hit-to>240</Hsp_hit-to>
+      <Hsp_query-frame>0</Hsp_query-frame>
+      <Hsp_hit-frame>0</Hsp_hit-frame>
+      <Hsp_identity>107</Hsp_identity>
+      <Hsp_positive>108</Hsp_positive>
+      <Hsp_gaps>0</Hsp_gaps>
+      <Hsp_align-len>108</Hsp_align-len>
+      <Hsp_qseq>LEKPGMVPPPPGEESQTVILPPGWQSYLSPQGRRYYVNTTTNETTWERPSSSPGIPASPGSHRSSLPPTVNGYHASGTPAHPPETAHMSVRKSTGDSQNLGSSSPSKK</Hsp_qseq>
+      <Hsp_hseq>VEKPGMVPPPPGEESQTVILPPGWQSYLSPQGRRYYVNTTTNETTWERPSSSPGIPASPGSHRSSLPPTVNGYHASGTPAHPPETAHMSVRKSTGDSQNLGSSSPSKK</Hsp_hseq>
+      <Hsp_midline>+EKPGMVPPPPGEESQTVILPPGWQSYLSPQGRRYYVNTTTNETTWERPSSSPGIPASPGSHRSSLPPTVNGYHASGTPAHPPETAHMSVRKSTGDSQNLGSSSPSKK</Hsp_midline>
+    </Hsp>
+  </Hit_hsps>
+</Hit>
+<Hit>
+  <Hit_num>20</Hit_num>
+  <Hit_id>gb|KAI2581402.1|</Hit_id>
+  <Hit_def>growth arrest specific 7, partial [Homo sapiens] &gt;gb|KAI4047913.1| growth arrest specific 7, partial [Homo sapiens] &gt;gb|PNI58728.1| GAS7 isoform 19, partial [Pan troglodytes] &gt;gb|PNJ31716.1| GAS7 isoform 8, partial [Pongo abelii]</Hit_def>
+  <Hit_accession>KAI2581402</Hit_accession>
+  <Hit_len>106</Hit_len>
+  <Hit_hsps>
+    <Hsp>
+      <Hsp_num>1</Hsp_num>
+      <Hsp_bit-score>219.164</Hsp_bit-score>
+      <Hsp_score>557</Hsp_score>
+      <Hsp_evalue>3.39284e-69</Hsp_evalue>
+      <Hsp_query-from>65</Hsp_query-from>
+      <Hsp_query-to>170</Hsp_query-to>
+      <Hsp_hit-from>1</Hsp_hit-from>
+      <Hsp_hit-to>106</Hsp_hit-to>
+      <Hsp_query-frame>0</Hsp_query-frame>
+      <Hsp_hit-frame>0</Hsp_hit-frame>
+      <Hsp_identity>106</Hsp_identity>
+      <Hsp_positive>106</Hsp_positive>
+      <Hsp_gaps>0</Hsp_gaps>
+      <Hsp_align-len>106</Hsp_align-len>
+      <Hsp_qseq>MVPPPPGEESQTVILPPGWQSYLSPQGRRYYVNTTTNETTWERPSSSPGIPASPGSHRSSLPPTVNGYHASGTPAHPPETAHMSVRKSTGDSQNLGSSSPSKKQSK</Hsp_qseq>
+      <Hsp_hseq>MVPPPPGEESQTVILPPGWQSYLSPQGRRYYVNTTTNETTWERPSSSPGIPASPGSHRSSLPPTVNGYHASGTPAHPPETAHMSVRKSTGDSQNLGSSSPSKKQSK</Hsp_hseq>
+      <Hsp_midline>MVPPPPGEESQTVILPPGWQSYLSPQGRRYYVNTTTNETTWERPSSSPGIPASPGSHRSSLPPTVNGYHASGTPAHPPETAHMSVRKSTGDSQNLGSSSPSKKQSK</Hsp_midline>
+    </Hsp>
+  </Hit_hsps>
+</Hit>
+<Hit>
+  <Hit_num>21</Hit_num>
+  <Hit_id>gb|AAG26330.2|</Hit_id>
+  <Hit_def>MLL/GAS7 fusion protein, partial [Homo sapiens]</Hit_def>
+  <Hit_accession>AAG26330</Hit_accession>
+  <Hit_len>202</Hit_len>
+  <Hit_hsps>
+    <Hsp>
+      <Hsp_num>1</Hsp_num>
+      <Hsp_bit-score>218.394</Hsp_bit-score>
+      <Hsp_score>555</Hsp_score>
+      <Hsp_evalue>1.57848e-67</Hsp_evalue>
+      <Hsp_query-from>60</Hsp_query-from>
+      <Hsp_query-to>167</Hsp_query-to>
+      <Hsp_hit-from>95</Hsp_hit-from>
+      <Hsp_hit-to>202</Hsp_hit-to>
+      <Hsp_query-frame>0</Hsp_query-frame>
+      <Hsp_hit-frame>0</Hsp_hit-frame>
+      <Hsp_identity>104</Hsp_identity>
+      <Hsp_positive>105</Hsp_positive>
+      <Hsp_gaps>0</Hsp_gaps>
+      <Hsp_align-len>108</Hsp_align-len>
+      <Hsp_qseq>LEKPGMVPPPPGEESQTVILPPGWQSYLSPQGRRYYVNTTTNETTWERPSSSPGIPASPGSHRSSLPPTVNGYHASGTPAHPPETAHMSVRKSTGDSQNLGSSSPSKK</Hsp_qseq>
+      <Hsp_hseq>FKKPGMVPPPPGEESQTVILPPGWQSYLSPQGRRYYVNTTTNETTWERPSSSPGIPASPGSHRSSLPPTVNGYHASGTPAHPPETAHMSVRKSIGYSQNLGSSSPSKK</Hsp_hseq>
+      <Hsp_midline> +KPGMVPPPPGEESQTVILPPGWQSYLSPQGRRYYVNTTTNETTWERPSSSPGIPASPGSHRSSLPPTVNGYHASGTPAHPPETAHMSVRKS G SQNLGSSSPSKK</Hsp_midline>
+    </Hsp>
+  </Hit_hsps>
+</Hit>
+<Hit>
+  <Hit_num>22</Hit_num>
+  <Hit_id>dbj|BAH11606.1|</Hit_id>
+  <Hit_def>unnamed protein product [Homo sapiens]</Hit_def>
+  <Hit_accession>BAH11606</Hit_accession>
+  <Hit_len>190</Hit_len>
+  <Hit_hsps>
+    <Hsp>
+      <Hsp_num>1</Hsp_num>
+      <Hsp_bit-score>197.593</Hsp_bit-score>
+      <Hsp_score>501</Hsp_score>
+      <Hsp_evalue>8.60657e-60</Hsp_evalue>
+      <Hsp_query-from>157</Hsp_query-from>
+      <Hsp_query-to>249</Hsp_query-to>
+      <Hsp_hit-from>17</Hsp_hit-from>
+      <Hsp_hit-to>109</Hsp_hit-to>
+      <Hsp_query-frame>0</Hsp_query-frame>
+      <Hsp_hit-frame>0</Hsp_hit-frame>
+      <Hsp_identity>93</Hsp_identity>
+      <Hsp_positive>93</Hsp_positive>
+      <Hsp_gaps>0</Hsp_gaps>
+      <Hsp_align-len>93</Hsp_align-len>
+      <Hsp_qseq>QNLGSSSPSKKQSKENTITINCVTFPHPDTMPEQQLLKPTEWSYCDYFWADKKDPQGNGTVAGFELLLQKQLKGKQMQKEMSEFIRERIKIEE</Hsp_qseq>
+      <Hsp_hseq>QNLGSSSPSKKQSKENTITINCVTFPHPDTMPEQQLLKPTEWSYCDYFWADKKDPQGNGTVAGFELLLQKQLKGKQMQKEMSEFIRERIKIEE</Hsp_hseq>
+      <Hsp_midline>QNLGSSSPSKKQSKENTITINCVTFPHPDTMPEQQLLKPTEWSYCDYFWADKKDPQGNGTVAGFELLLQKQLKGKQMQKEMSEFIRERIKIEE</Hsp_midline>
+    </Hsp>
+  </Hit_hsps>
+</Hit>
+<Hit>
+  <Hit_num>23</Hit_num>
+  <Hit_id>gb|AAG26329.1|</Hit_id>
+  <Hit_def>MLL/GAS7 fusion protein, partial [Homo sapiens]</Hit_def>
+  <Hit_accession>AAG26329</Hit_accession>
+  <Hit_len>136</Hit_len>
+  <Hit_hsps>
+    <Hsp>
+      <Hsp_num>1</Hsp_num>
+      <Hsp_bit-score>136.732</Hsp_bit-score>
+      <Hsp_score>343</Hsp_score>
+      <Hsp_evalue>2.98694e-37</Hsp_evalue>
+      <Hsp_query-from>60</Hsp_query-from>
+      <Hsp_query-to>124</Hsp_query-to>
+      <Hsp_hit-from>72</Hsp_hit-from>
+      <Hsp_hit-to>136</Hsp_hit-to>
+      <Hsp_query-frame>0</Hsp_query-frame>
+      <Hsp_hit-frame>0</Hsp_hit-frame>
+      <Hsp_identity>63</Hsp_identity>
+      <Hsp_positive>64</Hsp_positive>
+      <Hsp_gaps>0</Hsp_gaps>
+      <Hsp_align-len>65</Hsp_align-len>
+      <Hsp_qseq>LEKPGMVPPPPGEESQTVILPPGWQSYLSPQGRRYYVNTTTNETTWERPSSSPGIPASPGSHRSS</Hsp_qseq>
+      <Hsp_hseq>FKKPGMVPPPPGEESQTVILPPGWQSYLSPQGRRYYVNTTTNETTWERPSSSPGIPASPGSHRSS</Hsp_hseq>
+      <Hsp_midline> +KPGMVPPPPGEESQTVILPPGWQSYLSPQGRRYYVNTTTNETTWERPSSSPGIPASPGSHRSS</Hsp_midline>
+    </Hsp>
+  </Hit_hsps>
+</Hit>
+<Hit>
+  <Hit_num>24</Hit_num>
+  <Hit_id>pdb|2LX7|A</Hit_id>
+  <Hit_def>Chain A, Growth arrest-specific protein 7 [Homo sapiens]</Hit_def>
+  <Hit_accession>2LX7_A</Hit_accession>
+  <Hit_len>60</Hit_len>
+  <Hit_hsps>
+    <Hsp>
+      <Hsp_num>1</Hsp_num>
+      <Hsp_bit-score>130.954</Hsp_bit-score>
+      <Hsp_score>328</Hsp_score>
+      <Hsp_evalue>3.5288e-36</Hsp_evalue>
+      <Hsp_query-from>1</Hsp_query-from>
+      <Hsp_query-to>60</Hsp_query-to>
+      <Hsp_hit-from>1</Hsp_hit-from>
+      <Hsp_hit-to>60</Hsp_hit-to>
+      <Hsp_query-frame>0</Hsp_query-frame>
+      <Hsp_hit-frame>0</Hsp_hit-frame>
+      <Hsp_identity>60</Hsp_identity>
+      <Hsp_positive>60</Hsp_positive>
+      <Hsp_gaps>0</Hsp_gaps>
+      <Hsp_align-len>60</Hsp_align-len>
+      <Hsp_qseq>MSGARCRTLYPFSGERHGQGLRFAAGELITLLQVPDGGWWEGEKEDGLRGWFPASYVQLL</Hsp_qseq>
+      <Hsp_hseq>MSGARCRTLYPFSGERHGQGLRFAAGELITLLQVPDGGWWEGEKEDGLRGWFPASYVQLL</Hsp_hseq>
+      <Hsp_midline>MSGARCRTLYPFSGERHGQGLRFAAGELITLLQVPDGGWWEGEKEDGLRGWFPASYVQLL</Hsp_midline>
+    </Hsp>
+  </Hit_hsps>
+</Hit>
+<Hit>
+  <Hit_num>25</Hit_num>
+  <Hit_id>gb|KAI2581390.1|</Hit_id>
+  <Hit_def>growth arrest specific 7 [Homo sapiens] &gt;gb|KAI4047906.1| growth arrest specific 7 [Homo sapiens] &gt;gb|PNI58721.1| GAS7 isoform 6 [Pan troglodytes]</Hit_def>
+  <Hit_accession>KAI2581390</Hit_accession>
+  <Hit_len>78</Hit_len>
+  <Hit_hsps>
+    <Hsp>
+      <Hsp_num>1</Hsp_num>
+      <Hsp_bit-score>112.079</Hsp_bit-score>
+      <Hsp_score>279</Hsp_score>
+      <Hsp_evalue>5.91777e-29</Hsp_evalue>
+      <Hsp_query-from>157</Hsp_query-from>
+      <Hsp_query-to>207</Hsp_query-to>
+      <Hsp_hit-from>17</Hsp_hit-from>
+      <Hsp_hit-to>67</Hsp_hit-to>
+      <Hsp_query-frame>0</Hsp_query-frame>
+      <Hsp_hit-frame>0</Hsp_hit-frame>
+      <Hsp_identity>50</Hsp_identity>
+      <Hsp_positive>51</Hsp_positive>
+      <Hsp_gaps>0</Hsp_gaps>
+      <Hsp_align-len>51</Hsp_align-len>
+      <Hsp_qseq>QNLGSSSPSKKQSKENTITINCVTFPHPDTMPEQQLLKPTEWSYCDYFWAD</Hsp_qseq>
+      <Hsp_hseq>QNLGSSSPSKKQSKENTITINCVTFPHPDTMPEQQLLKPTEWSYCDYFWAE</Hsp_hseq>
+      <Hsp_midline>QNLGSSSPSKKQSKENTITINCVTFPHPDTMPEQQLLKPTEWSYCDYFWA+</Hsp_midline>
+    </Hsp>
+  </Hit_hsps>
+</Hit>
+<Hit>
+  <Hit_num>26</Hit_num>
+  <Hit_id>ref|NP_001154829.1|</Hit_id>
+  <Hit_def>F-BAR domain only protein 1 isoform a [Homo sapiens] &gt;gb|AIC56011.1| FCHO1, partial [synthetic construct] &gt;emb|SJX28614.1| unnamed protein product, partial [Human ORFeome Gateway entry vector] &gt;gb|AAH28021.1| FCHO1 protein [Homo sapiens] &gt;gb|EAW84628.1| FCH domain only 1, isoform CRA_b [Homo sapiens] &gt;gb|KAI2589646.1| FCH and mu domain containing endocytic adaptor 1 [Homo sapiens]</Hit_def>
+  <Hit_accession>NP_001154829</Hit_accession>
+  <Hit_len>891</Hit_len>
+  <Hit_hsps>
+    <Hsp>
+      <Hsp_num>1</Hsp_num>
+      <Hsp_bit-score>87.0409</Hsp_bit-score>
+      <Hsp_score>214</Hsp_score>
+      <Hsp_evalue>8.86942e-17</Hsp_evalue>
+      <Hsp_query-from>200</Hsp_query-from>
+      <Hsp_query-to>455</Hsp_query-to>
+      <Hsp_hit-from>4</Hsp_hit-from>
+      <Hsp_hit-to>256</Hsp_hit-to>
+      <Hsp_query-frame>0</Hsp_query-frame>
+      <Hsp_hit-frame>0</Hsp_hit-frame>
+      <Hsp_identity>69</Hsp_identity>
+      <Hsp_positive>125</Hsp_positive>
+      <Hsp_gaps>27</Hsp_gaps>
+      <Hsp_align-len>268</Hsp_align-len>
+      <Hsp_qseq>YCDYFWADKKDPQGNGTVAGFELLLQKQLKGKQMQKEMSEFIRERIKIEEDYAKNLAKLSQNSLASQEEGSLGEAWAQVKKSLADEAEVHLKFSAKLHSEVEKPLMNFRENFKKDMKKCDHHIA---DLRKQLASRYASVEKARKALTERQRDLEMKTQQLEIKLSNKTEEDIKKARRKSTQAGDDLMRCVDLYNQAQSKWFEEMVTTTLELERLEVERVEMIRQHLCQYTQLRHETDM--------FNQSTVE-PVDQLLRKVDPAK</Hsp_qseq>
+      <Hsp_hseq>FGEHFWGEKNH--------GFEVLYHSVKQGPISTKELADFIRERATIEETYSKAMAKLSKLASNGTPMGTFAPLWEVFRVSSDKLALCHLELTRKLQDLI-KDVLRYGEEQLKTHKKCKEEVVSTLDAVQVLSGVSQLLPKSRENYLNRCMDQE------RLRRESTSQKEMDKAETKTKKAAESLRRSVEKYNSARADFEQKMLDSALRFQAMEETHLRHMKALLGSYAHSVEDTHVQIGQVHEEFKQNIENVSVEMLLRKFAESK</Hsp_hseq>
+      <Hsp_midline>+ ++FW +K          GFE+L     +G    KE+++FIRER  IEE Y+K +AKLS+ +      G+    W   + S    A  HL+ + KL   + K ++ + E   K  KKC   +    D  + L+     + K+R+    R  D E       ++  + +++++ KA  K+ +A + L R V+ YN A++ + ++M+ + L  + +E   +  ++  L  Y     +T +        F Q+     V+ LLRK   +K</Hsp_midline>
+    </Hsp>
+  </Hit_hsps>
+</Hit>
+<Hit>
+  <Hit_num>27</Hit_num>
+  <Hit_id>gb|EAW84630.1|</Hit_id>
+  <Hit_def>FCH domain only 1, isoform CRA_d [Homo sapiens]</Hit_def>
+  <Hit_accession>EAW84630</Hit_accession>
+  <Hit_len>902</Hit_len>
+  <Hit_hsps>
+    <Hsp>
+      <Hsp_num>1</Hsp_num>
+      <Hsp_bit-score>87.0409</Hsp_bit-score>
+      <Hsp_score>214</Hsp_score>
+      <Hsp_evalue>1.00182e-16</Hsp_evalue>
+      <Hsp_query-from>200</Hsp_query-from>
+      <Hsp_query-to>455</Hsp_query-to>
+      <Hsp_hit-from>4</Hsp_hit-from>
+      <Hsp_hit-to>256</Hsp_hit-to>
+      <Hsp_query-frame>0</Hsp_query-frame>
+      <Hsp_hit-frame>0</Hsp_hit-frame>
+      <Hsp_identity>69</Hsp_identity>
+      <Hsp_positive>125</Hsp_positive>
+      <Hsp_gaps>27</Hsp_gaps>
+      <Hsp_align-len>268</Hsp_align-len>
+      <Hsp_qseq>YCDYFWADKKDPQGNGTVAGFELLLQKQLKGKQMQKEMSEFIRERIKIEEDYAKNLAKLSQNSLASQEEGSLGEAWAQVKKSLADEAEVHLKFSAKLHSEVEKPLMNFRENFKKDMKKCDHHIA---DLRKQLASRYASVEKARKALTERQRDLEMKTQQLEIKLSNKTEEDIKKARRKSTQAGDDLMRCVDLYNQAQSKWFEEMVTTTLELERLEVERVEMIRQHLCQYTQLRHETDM--------FNQSTVE-PVDQLLRKVDPAK</Hsp_qseq>
+      <Hsp_hseq>FGEHFWGEKNH--------GFEVLYHSVKQGPISTKELADFIRERATIEETYSKAMAKLSKLASNGTPMGTFAPLWEVFRVSSDKLALCHLELTRKLQDLI-KDVLRYGEEQLKTHKKCKEEVVSTLDAVQVLSGVSQLLPKSRENYLNRCMDQE------RLRRESTSQKEMDKAETKTKKAAESLRRSVEKYNSARADFEQKMLDSALRFQAMEETHLRHMKALLGSYAHSVEDTHVQIGQVHEEFKQNIENVSVEMLLRKFAESK</Hsp_hseq>
+      <Hsp_midline>+ ++FW +K          GFE+L     +G    KE+++FIRER  IEE Y+K +AKLS+ +      G+    W   + S    A  HL+ + KL   + K ++ + E   K  KKC   +    D  + L+     + K+R+    R  D E       ++  + +++++ KA  K+ +A + L R V+ YN A++ + ++M+ + L  + +E   +  ++  L  Y     +T +        F Q+     V+ LLRK   +K</Hsp_midline>
+    </Hsp>
+  </Hit_hsps>
+</Hit>
+<Hit>
+  <Hit_num>28</Hit_num>
+  <Hit_id>ref|NP_001154830.1|</Hit_id>
+  <Hit_def>F-BAR domain only protein 1 isoform b [Homo sapiens] &gt;ref|NP_001371299.1| F-BAR domain only protein 1 isoform b [Homo sapiens] &gt;ref|NP_001371300.1| F-BAR domain only protein 1 isoform b [Homo sapiens] &gt;ref|NP_001371301.1| F-BAR domain only protein 1 isoform b [Homo sapiens] &gt;ref|NP_001371302.1| F-BAR domain only protein 1 isoform b [Homo sapiens] &gt;ref|NP_001371303.1| F-BAR domain only protein 1 isoform b [Homo sapiens] &gt;ref|NP_001371304.1| F-BAR domain only protein 1 isoform b [Homo sapiens] &gt;ref|NP_001371305.1| F-BAR domain only protein 1 isoform b [Homo sapiens] &gt;ref|NP_001371306.1| F-BAR domain only protein 1 isoform b [Homo sapiens] &gt;ref|NP_001371307.1| F-BAR domain only protein 1 isoform b [Homo sapiens] &gt;ref|NP_001371308.1| F-BAR domain only protein 1 isoform b [Homo sapiens] &gt;ref|NP_001371309.1| F-BAR domain only protein 1 isoform b [Homo sapiens] &gt;ref|NP_001371310.1| F-BAR domain only protein 1 isoform b [Homo sapiens] &gt;ref|NP_055937.1| F-BAR domain only protein 1 isoform b [Homo sapiens] &gt;sp|O14526.2| RecName: Full=F-BAR domain only protein 1 [Homo sapiens] &gt;gb|AIC56012.1| FCHO1, partial [synthetic construct] &gt;emb|SJX47202.1| unnamed protein product, partial [Human ORFeome Gateway entry vector] &gt;gb|AAH41130.1| FCH domain only 1 [Homo sapiens] &gt;gb|EAW84629.1| FCH domain only 1, isoform CRA_c [Homo sapiens] &gt;gb|KAI2589642.1| FCH and mu domain containing endocytic adaptor 1 [Homo sapiens]</Hit_def>
+  <Hit_accession>NP_001154830</Hit_accession>
+  <Hit_len>889</Hit_len>
+  <Hit_hsps>
+    <Hsp>
+      <Hsp_num>1</Hsp_num>
+      <Hsp_bit-score>87.0409</Hsp_bit-score>
+      <Hsp_score>214</Hsp_score>
+      <Hsp_evalue>1.00302e-16</Hsp_evalue>
+      <Hsp_query-from>200</Hsp_query-from>
+      <Hsp_query-to>455</Hsp_query-to>
+      <Hsp_hit-from>4</Hsp_hit-from>
+      <Hsp_hit-to>256</Hsp_hit-to>
+      <Hsp_query-frame>0</Hsp_query-frame>
+      <Hsp_hit-frame>0</Hsp_hit-frame>
+      <Hsp_identity>69</Hsp_identity>
+      <Hsp_positive>125</Hsp_positive>
+      <Hsp_gaps>27</Hsp_gaps>
+      <Hsp_align-len>268</Hsp_align-len>
+      <Hsp_qseq>YCDYFWADKKDPQGNGTVAGFELLLQKQLKGKQMQKEMSEFIRERIKIEEDYAKNLAKLSQNSLASQEEGSLGEAWAQVKKSLADEAEVHLKFSAKLHSEVEKPLMNFRENFKKDMKKCDHHIA---DLRKQLASRYASVEKARKALTERQRDLEMKTQQLEIKLSNKTEEDIKKARRKSTQAGDDLMRCVDLYNQAQSKWFEEMVTTTLELERLEVERVEMIRQHLCQYTQLRHETDM--------FNQSTVE-PVDQLLRKVDPAK</Hsp_qseq>
+      <Hsp_hseq>FGEHFWGEKNH--------GFEVLYHSVKQGPISTKELADFIRERATIEETYSKAMAKLSKLASNGTPMGTFAPLWEVFRVSSDKLALCHLELTRKLQDLI-KDVLRYGEEQLKTHKKCKEEVVSTLDAVQVLSGVSQLLPKSRENYLNRCMDQE------RLRRESTSQKEMDKAETKTKKAAESLRRSVEKYNSARADFEQKMLDSALRFQAMEETHLRHMKALLGSYAHSVEDTHVQIGQVHEEFKQNIENVSVEMLLRKFAESK</Hsp_hseq>
+      <Hsp_midline>+ ++FW +K          GFE+L     +G    KE+++FIRER  IEE Y+K +AKLS+ +      G+    W   + S    A  HL+ + KL   + K ++ + E   K  KKC   +    D  + L+     + K+R+    R  D E       ++  + +++++ KA  K+ +A + L R V+ YN A++ + ++M+ + L  + +E   +  ++  L  Y     +T +        F Q+     V+ LLRK   +K</Hsp_midline>
+    </Hsp>
+  </Hit_hsps>
+</Hit>
+<Hit>
+  <Hit_num>29</Hit_num>
+  <Hit_id>ref|NP_001371320.1|</Hit_id>
+  <Hit_def>F-BAR domain only protein 1 isoform g [Homo sapiens]</Hit_def>
+  <Hit_accession>NP_001371320</Hit_accession>
+  <Hit_len>857</Hit_len>
+  <Hit_hsps>
+    <Hsp>
+      <Hsp_num>1</Hsp_num>
+      <Hsp_bit-score>86.6557</Hsp_bit-score>
+      <Hsp_score>213</Hsp_score>
+      <Hsp_evalue>1.08376e-16</Hsp_evalue>
+      <Hsp_query-from>200</Hsp_query-from>
+      <Hsp_query-to>455</Hsp_query-to>
+      <Hsp_hit-from>4</Hsp_hit-from>
+      <Hsp_hit-to>256</Hsp_hit-to>
+      <Hsp_query-frame>0</Hsp_query-frame>
+      <Hsp_hit-frame>0</Hsp_hit-frame>
+      <Hsp_identity>69</Hsp_identity>
+      <Hsp_positive>125</Hsp_positive>
+      <Hsp_gaps>27</Hsp_gaps>
+      <Hsp_align-len>268</Hsp_align-len>
+      <Hsp_qseq>YCDYFWADKKDPQGNGTVAGFELLLQKQLKGKQMQKEMSEFIRERIKIEEDYAKNLAKLSQNSLASQEEGSLGEAWAQVKKSLADEAEVHLKFSAKLHSEVEKPLMNFRENFKKDMKKCDHHIA---DLRKQLASRYASVEKARKALTERQRDLEMKTQQLEIKLSNKTEEDIKKARRKSTQAGDDLMRCVDLYNQAQSKWFEEMVTTTLELERLEVERVEMIRQHLCQYTQLRHETDM--------FNQSTVE-PVDQLLRKVDPAK</Hsp_qseq>
+      <Hsp_hseq>FGEHFWGEKNH--------GFEVLYHSVKQGPISTKELADFIRERATIEETYSKAMAKLSKLASNGTPMGTFAPLWEVFRVSSDKLALCHLELTRKLQDLI-KDVLRYGEEQLKTHKKCKEEVVSTLDAVQVLSGVSQLLPKSRENYLNRCMDQE------RLRRESTSQKEMDKAETKTKKAAESLRRSVEKYNSARADFEQKMLDSALRFQAMEETHLRHMKALLGSYAHSVEDTHVQIGQVHEEFKQNIENVSVEMLLRKFAESK</Hsp_hseq>
+      <Hsp_midline>+ ++FW +K          GFE+L     +G    KE+++FIRER  IEE Y+K +AKLS+ +      G+    W   + S    A  HL+ + KL   + K ++ + E   K  KKC   +    D  + L+     + K+R+    R  D E       ++  + +++++ KA  K+ +A + L R V+ YN A++ + ++M+ + L  + +E   +  ++  L  Y     +T +        F Q+     V+ LLRK   +K</Hsp_midline>
+    </Hsp>
+  </Hit_hsps>
+</Hit>
+<Hit>
+  <Hit_num>30</Hit_num>
+  <Hit_id>ref|NP_001371316.1|</Hit_id>
+  <Hit_def>F-BAR domain only protein 1 isoform d [Homo sapiens]</Hit_def>
+  <Hit_accession>NP_001371316</Hit_accession>
+  <Hit_len>882</Hit_len>
+  <Hit_hsps>
+    <Hsp>
+      <Hsp_num>1</Hsp_num>
+      <Hsp_bit-score>86.6557</Hsp_bit-score>
+      <Hsp_score>213</Hsp_score>
+      <Hsp_evalue>1.10112e-16</Hsp_evalue>
+      <Hsp_query-from>200</Hsp_query-from>
+      <Hsp_query-to>455</Hsp_query-to>
+      <Hsp_hit-from>4</Hsp_hit-from>
+      <Hsp_hit-to>256</Hsp_hit-to>
+      <Hsp_query-frame>0</Hsp_query-frame>
+      <Hsp_hit-frame>0</Hsp_hit-frame>
+      <Hsp_identity>69</Hsp_identity>
+      <Hsp_positive>125</Hsp_positive>
+      <Hsp_gaps>27</Hsp_gaps>
+      <Hsp_align-len>268</Hsp_align-len>
+      <Hsp_qseq>YCDYFWADKKDPQGNGTVAGFELLLQKQLKGKQMQKEMSEFIRERIKIEEDYAKNLAKLSQNSLASQEEGSLGEAWAQVKKSLADEAEVHLKFSAKLHSEVEKPLMNFRENFKKDMKKCDHHIA---DLRKQLASRYASVEKARKALTERQRDLEMKTQQLEIKLSNKTEEDIKKARRKSTQAGDDLMRCVDLYNQAQSKWFEEMVTTTLELERLEVERVEMIRQHLCQYTQLRHETDM--------FNQSTVE-PVDQLLRKVDPAK</Hsp_qseq>
+      <Hsp_hseq>FGEHFWGEKNH--------GFEVLYHSVKQGPISTKELADFIRERATIEETYSKAMAKLSKLASNGTPMGTFAPLWEVFRVSSDKLALCHLELTRKLQDLI-KDVLRYGEEQLKTHKKCKEEVVSTLDAVQVLSGVSQLLPKSRENYLNRCMDQE------RLRRESTSQKEMDKAETKTKKAAESLRRSVEKYNSARADFEQKMLDSALRFQAMEETHLRHMKALLGSYAHSVEDTHVQIGQVHEEFKQNIENVSVEMLLRKFAESK</Hsp_hseq>
+      <Hsp_midline>+ ++FW +K          GFE+L     +G    KE+++FIRER  IEE Y+K +AKLS+ +      G+    W   + S    A  HL+ + KL   + K ++ + E   K  KKC   +    D  + L+     + K+R+    R  D E       ++  + +++++ KA  K+ +A + L R V+ YN A++ + ++M+ + L  + +E   +  ++  L  Y     +T +        F Q+     V+ LLRK   +K</Hsp_midline>
+    </Hsp>
+  </Hit_hsps>
+</Hit>
+<Hit>
+  <Hit_num>31</Hit_num>
+  <Hit_id>ref|NP_001371321.1|</Hit_id>
+  <Hit_def>F-BAR domain only protein 1 isoform h [Homo sapiens]</Hit_def>
+  <Hit_accession>NP_001371321</Hit_accession>
+  <Hit_len>852</Hit_len>
+  <Hit_hsps>
+    <Hsp>
+      <Hsp_num>1</Hsp_num>
+      <Hsp_bit-score>86.6557</Hsp_bit-score>
+      <Hsp_score>213</Hsp_score>
+      <Hsp_evalue>1.2449e-16</Hsp_evalue>
+      <Hsp_query-from>200</Hsp_query-from>
+      <Hsp_query-to>455</Hsp_query-to>
+      <Hsp_hit-from>4</Hsp_hit-from>
+      <Hsp_hit-to>256</Hsp_hit-to>
+      <Hsp_query-frame>0</Hsp_query-frame>
+      <Hsp_hit-frame>0</Hsp_hit-frame>
+      <Hsp_identity>69</Hsp_identity>
+      <Hsp_positive>125</Hsp_positive>
+      <Hsp_gaps>27</Hsp_gaps>
+      <Hsp_align-len>268</Hsp_align-len>
+      <Hsp_qseq>YCDYFWADKKDPQGNGTVAGFELLLQKQLKGKQMQKEMSEFIRERIKIEEDYAKNLAKLSQNSLASQEEGSLGEAWAQVKKSLADEAEVHLKFSAKLHSEVEKPLMNFRENFKKDMKKCDHHIA---DLRKQLASRYASVEKARKALTERQRDLEMKTQQLEIKLSNKTEEDIKKARRKSTQAGDDLMRCVDLYNQAQSKWFEEMVTTTLELERLEVERVEMIRQHLCQYTQLRHETDM--------FNQSTVE-PVDQLLRKVDPAK</Hsp_qseq>
+      <Hsp_hseq>FGEHFWGEKNH--------GFEVLYHSVKQGPISTKELADFIRERATIEETYSKAMAKLSKLASNGTPMGTFAPLWEVFRVSSDKLALCHLELTRKLQDLI-KDVLRYGEEQLKTHKKCKEEVVSTLDAVQVLSGVSQLLPKSRENYLNRCMDQE------RLRRESTSQKEMDKAETKTKKAAESLRRSVEKYNSARADFEQKMLDSALRFQAMEETHLRHMKALLGSYAHSVEDTHVQIGQVHEEFKQNIENVSVEMLLRKFAESK</Hsp_hseq>
+      <Hsp_midline>+ ++FW +K          GFE+L     +G    KE+++FIRER  IEE Y+K +AKLS+ +      G+    W   + S    A  HL+ + KL   + K ++ + E   K  KKC   +    D  + L+     + K+R+    R  D E       ++  + +++++ KA  K+ +A + L R V+ YN A++ + ++M+ + L  + +E   +  ++  L  Y     +T +        F Q+     V+ LLRK   +K</Hsp_midline>
+    </Hsp>
+  </Hit_hsps>
+</Hit>
+<Hit>
+  <Hit_num>32</Hit_num>
+  <Hit_id>ref|NP_001371322.1|</Hit_id>
+  <Hit_def>F-BAR domain only protein 1 isoform i [Homo sapiens] &gt;ref|NP_001371323.1| F-BAR domain only protein 1 isoform i [Homo sapiens] &gt;ref|NP_001371324.1| F-BAR domain only protein 1 isoform i [Homo sapiens] &gt;ref|XP_047294447.1| F-BAR domain only protein 1 isoform X1 [Homo sapiens] &gt;ref|XP_054176287.1| F-BAR domain only protein 1 isoform X1 [Homo sapiens]</Hit_def>
+  <Hit_accession>NP_001371322</Hit_accession>
+  <Hit_len>850</Hit_len>
+  <Hit_hsps>
+    <Hsp>
+      <Hsp_num>1</Hsp_num>
+      <Hsp_bit-score>86.6557</Hsp_bit-score>
+      <Hsp_score>213</Hsp_score>
+      <Hsp_evalue>1.34655e-16</Hsp_evalue>
+      <Hsp_query-from>200</Hsp_query-from>
+      <Hsp_query-to>455</Hsp_query-to>
+      <Hsp_hit-from>4</Hsp_hit-from>
+      <Hsp_hit-to>256</Hsp_hit-to>
+      <Hsp_query-frame>0</Hsp_query-frame>
+      <Hsp_hit-frame>0</Hsp_hit-frame>
+      <Hsp_identity>69</Hsp_identity>
+      <Hsp_positive>125</Hsp_positive>
+      <Hsp_gaps>27</Hsp_gaps>
+      <Hsp_align-len>268</Hsp_align-len>
+      <Hsp_qseq>YCDYFWADKKDPQGNGTVAGFELLLQKQLKGKQMQKEMSEFIRERIKIEEDYAKNLAKLSQNSLASQEEGSLGEAWAQVKKSLADEAEVHLKFSAKLHSEVEKPLMNFRENFKKDMKKCDHHIA---DLRKQLASRYASVEKARKALTERQRDLEMKTQQLEIKLSNKTEEDIKKARRKSTQAGDDLMRCVDLYNQAQSKWFEEMVTTTLELERLEVERVEMIRQHLCQYTQLRHETDM--------FNQSTVE-PVDQLLRKVDPAK</Hsp_qseq>
+      <Hsp_hseq>FGEHFWGEKNH--------GFEVLYHSVKQGPISTKELADFIRERATIEETYSKAMAKLSKLASNGTPMGTFAPLWEVFRVSSDKLALCHLELTRKLQDLI-KDVLRYGEEQLKTHKKCKEEVVSTLDAVQVLSGVSQLLPKSRENYLNRCMDQE------RLRRESTSQKEMDKAETKTKKAAESLRRSVEKYNSARADFEQKMLDSALRFQAMEETHLRHMKALLGSYAHSVEDTHVQIGQVHEEFKQNIENVSVEMLLRKFAESK</Hsp_hseq>
+      <Hsp_midline>+ ++FW +K          GFE+L     +G    KE+++FIRER  IEE Y+K +AKLS+ +      G+    W   + S    A  HL+ + KL   + K ++ + E   K  KKC   +    D  + L+     + K+R+    R  D E       ++  + +++++ KA  K+ +A + L R V+ YN A++ + ++M+ + L  + +E   +  ++  L  Y     +T +        F Q+     V+ LLRK   +K</Hsp_midline>
+    </Hsp>
+  </Hit_hsps>
+</Hit>
+<Hit>
+  <Hit_num>33</Hit_num>
+  <Hit_id>ref|NP_001371333.1|</Hit_id>
+  <Hit_def>F-BAR domain only protein 1 isoform l [Homo sapiens]</Hit_def>
+  <Hit_accession>NP_001371333</Hit_accession>
+  <Hit_len>765</Hit_len>
+  <Hit_hsps>
+    <Hsp>
+      <Hsp_num>1</Hsp_num>
+      <Hsp_bit-score>85.5001</Hsp_bit-score>
+      <Hsp_score>210</Hsp_score>
+      <Hsp_evalue>2.77859e-16</Hsp_evalue>
+      <Hsp_query-from>200</Hsp_query-from>
+      <Hsp_query-to>455</Hsp_query-to>
+      <Hsp_hit-from>4</Hsp_hit-from>
+      <Hsp_hit-to>256</Hsp_hit-to>
+      <Hsp_query-frame>0</Hsp_query-frame>
+      <Hsp_hit-frame>0</Hsp_hit-frame>
+      <Hsp_identity>69</Hsp_identity>
+      <Hsp_positive>125</Hsp_positive>
+      <Hsp_gaps>27</Hsp_gaps>
+      <Hsp_align-len>268</Hsp_align-len>
+      <Hsp_qseq>YCDYFWADKKDPQGNGTVAGFELLLQKQLKGKQMQKEMSEFIRERIKIEEDYAKNLAKLSQNSLASQEEGSLGEAWAQVKKSLADEAEVHLKFSAKLHSEVEKPLMNFRENFKKDMKKCDHHIA---DLRKQLASRYASVEKARKALTERQRDLEMKTQQLEIKLSNKTEEDIKKARRKSTQAGDDLMRCVDLYNQAQSKWFEEMVTTTLELERLEVERVEMIRQHLCQYTQLRHETDM--------FNQSTVE-PVDQLLRKVDPAK</Hsp_qseq>
+      <Hsp_hseq>FGEHFWGEKNH--------GFEVLYHSVKQGPISTKELADFIRERATIEETYSKAMAKLSKLASNGTPMGTFAPLWEVFRVSSDKLALCHLELTRKLQDLI-KDVLRYGEEQLKTHKKCKEEVVSTLDAVQVLSGVSQLLPKSRENYLNRCMDQE------RLRRESTSQKEMDKAETKTKKAAESLRRSVEKYNSARADFEQKMLDSALRFQAMEETHLRHMKALLGSYAHSVEDTHVQIGQVHEEFKQNIENVSVEMLLRKFAESK</Hsp_hseq>
+      <Hsp_midline>+ ++FW +K          GFE+L     +G    KE+++FIRER  IEE Y+K +AKLS+ +      G+    W   + S    A  HL+ + KL   + K ++ + E   K  KKC   +    D  + L+     + K+R+    R  D E       ++  + +++++ KA  K+ +A + L R V+ YN A++ + ++M+ + L  + +E   +  ++  L  Y     +T +        F Q+     V+ LLRK   +K</Hsp_midline>
+    </Hsp>
+  </Hit_hsps>
+</Hit>
+<Hit>
+  <Hit_num>34</Hit_num>
+  <Hit_id>ref|NP_001371332.1|</Hit_id>
+  <Hit_def>F-BAR domain only protein 1 isoform k [Homo sapiens]</Hit_def>
+  <Hit_accession>NP_001371332</Hit_accession>
+  <Hit_len>782</Hit_len>
+  <Hit_hsps>
+    <Hsp>
+      <Hsp_num>1</Hsp_num>
+      <Hsp_bit-score>85.5001</Hsp_bit-score>
+      <Hsp_score>210</Hsp_score>
+      <Hsp_evalue>2.844e-16</Hsp_evalue>
+      <Hsp_query-from>200</Hsp_query-from>
+      <Hsp_query-to>455</Hsp_query-to>
+      <Hsp_hit-from>4</Hsp_hit-from>
+      <Hsp_hit-to>256</Hsp_hit-to>
+      <Hsp_query-frame>0</Hsp_query-frame>
+      <Hsp_hit-frame>0</Hsp_hit-frame>
+      <Hsp_identity>69</Hsp_identity>
+      <Hsp_positive>125</Hsp_positive>
+      <Hsp_gaps>27</Hsp_gaps>
+      <Hsp_align-len>268</Hsp_align-len>
+      <Hsp_qseq>YCDYFWADKKDPQGNGTVAGFELLLQKQLKGKQMQKEMSEFIRERIKIEEDYAKNLAKLSQNSLASQEEGSLGEAWAQVKKSLADEAEVHLKFSAKLHSEVEKPLMNFRENFKKDMKKCDHHIA---DLRKQLASRYASVEKARKALTERQRDLEMKTQQLEIKLSNKTEEDIKKARRKSTQAGDDLMRCVDLYNQAQSKWFEEMVTTTLELERLEVERVEMIRQHLCQYTQLRHETDM--------FNQSTVE-PVDQLLRKVDPAK</Hsp_qseq>
+      <Hsp_hseq>FGEHFWGEKNH--------GFEVLYHSVKQGPISTKELADFIRERATIEETYSKAMAKLSKLASNGTPMGTFAPLWEVFRVSSDKLALCHLELTRKLQDLI-KDVLRYGEEQLKTHKKCKEEVVSTLDAVQVLSGVSQLLPKSRENYLNRCMDQE------RLRRESTSQKEMDKAETKTKKAAESLRRSVEKYNSARADFEQKMLDSALRFQAMEETHLRHMKALLGSYAHSVEDTHVQIGQVHEEFKQNIENVSVEMLLRKFAESK</Hsp_hseq>
+      <Hsp_midline>+ ++FW +K          GFE+L     +G    KE+++FIRER  IEE Y+K +AKLS+ +      G+    W   + S    A  HL+ + KL   + K ++ + E   K  KKC   +    D  + L+     + K+R+    R  D E       ++  + +++++ KA  K+ +A + L R V+ YN A++ + ++M+ + L  + +E   +  ++  L  Y     +T +        F Q+     V+ LLRK   +K</Hsp_midline>
+    </Hsp>
+  </Hit_hsps>
+</Hit>
+<Hit>
+  <Hit_num>35</Hit_num>
+  <Hit_id>ref|NP_001371325.1|</Hit_id>
+  <Hit_def>F-BAR domain only protein 1 isoform j [Homo sapiens] &gt;ref|NP_001371326.1| F-BAR domain only protein 1 isoform j [Homo sapiens] &gt;ref|NP_001371327.1| F-BAR domain only protein 1 isoform j [Homo sapiens] &gt;ref|NP_001371328.1| F-BAR domain only protein 1 isoform j [Homo sapiens] &gt;ref|NP_001371329.1| F-BAR domain only protein 1 isoform j [Homo sapiens] &gt;ref|NP_001371330.1| F-BAR domain only protein 1 isoform j [Homo sapiens] &gt;ref|NP_001371331.1| F-BAR domain only protein 1 isoform j [Homo sapiens]</Hit_def>
+  <Hit_accession>NP_001371325</Hit_accession>
+  <Hit_len>797</Hit_len>
+  <Hit_hsps>
+    <Hsp>
+      <Hsp_num>1</Hsp_num>
+      <Hsp_bit-score>85.5001</Hsp_bit-score>
+      <Hsp_score>210</Hsp_score>
+      <Hsp_evalue>3.00891e-16</Hsp_evalue>
+      <Hsp_query-from>200</Hsp_query-from>
+      <Hsp_query-to>455</Hsp_query-to>
+      <Hsp_hit-from>4</Hsp_hit-from>
+      <Hsp_hit-to>256</Hsp_hit-to>
+      <Hsp_query-frame>0</Hsp_query-frame>
+      <Hsp_hit-frame>0</Hsp_hit-frame>
+      <Hsp_identity>69</Hsp_identity>
+      <Hsp_positive>125</Hsp_positive>
+      <Hsp_gaps>27</Hsp_gaps>
+      <Hsp_align-len>268</Hsp_align-len>
+      <Hsp_qseq>YCDYFWADKKDPQGNGTVAGFELLLQKQLKGKQMQKEMSEFIRERIKIEEDYAKNLAKLSQNSLASQEEGSLGEAWAQVKKSLADEAEVHLKFSAKLHSEVEKPLMNFRENFKKDMKKCDHHIA---DLRKQLASRYASVEKARKALTERQRDLEMKTQQLEIKLSNKTEEDIKKARRKSTQAGDDLMRCVDLYNQAQSKWFEEMVTTTLELERLEVERVEMIRQHLCQYTQLRHETDM--------FNQSTVE-PVDQLLRKVDPAK</Hsp_qseq>
+      <Hsp_hseq>FGEHFWGEKNH--------GFEVLYHSVKQGPISTKELADFIRERATIEETYSKAMAKLSKLASNGTPMGTFAPLWEVFRVSSDKLALCHLELTRKLQDLI-KDVLRYGEEQLKTHKKCKEEVVSTLDAVQVLSGVSQLLPKSRENYLNRCMDQE------RLRRESTSQKEMDKAETKTKKAAESLRRSVEKYNSARADFEQKMLDSALRFQAMEETHLRHMKALLGSYAHSVEDTHVQIGQVHEEFKQNIENVSVEMLLRKFAESK</Hsp_hseq>
+      <Hsp_midline>+ ++FW +K          GFE+L     +G    KE+++FIRER  IEE Y+K +AKLS+ +      G+    W   + S    A  HL+ + KL   + K ++ + E   K  KKC   +    D  + L+     + K+R+    R  D E       ++  + +++++ KA  K+ +A + L R V+ YN A++ + ++M+ + L  + +E   +  ++  L  Y     +T +        F Q+     V+ LLRK   +K</Hsp_midline>
+    </Hsp>
+  </Hit_hsps>
+</Hit>
+<Hit>
+  <Hit_num>36</Hit_num>
+  <Hit_id>gb|KAI2589658.1|</Hit_id>
+  <Hit_def>FCH and mu domain containing endocytic adaptor 1 [Homo sapiens] &gt;gb|KAI4041326.1| FCH and mu domain containing endocytic adaptor 1 [Homo sapiens]</Hit_def>
+  <Hit_accession>KAI2589658</Hit_accession>
+  <Hit_len>896</Hit_len>
+  <Hit_hsps>
+    <Hsp>
+      <Hsp_num>1</Hsp_num>
+      <Hsp_bit-score>83.1889</Hsp_bit-score>
+      <Hsp_score>204</Hsp_score>
+      <Hsp_evalue>1.80474e-15</Hsp_evalue>
+      <Hsp_query-from>219</Hsp_query-from>
+      <Hsp_query-to>455</Hsp_query-to>
+      <Hsp_hit-from>22</Hsp_hit-from>
+      <Hsp_hit-to>263</Hsp_hit-to>
+      <Hsp_query-frame>0</Hsp_query-frame>
+      <Hsp_hit-frame>0</Hsp_hit-frame>
+      <Hsp_identity>66</Hsp_identity>
+      <Hsp_positive>118</Hsp_positive>
+      <Hsp_gaps>19</Hsp_gaps>
+      <Hsp_align-len>249</Hsp_align-len>
+      <Hsp_qseq>GFELLLQKQLKGKQMQKEMSEFIRERIKIEEDYAKNLAKLSQNSLASQEEGSLGEAWAQVKKSLADEAEVHLKFSAKLHSEVEKPLMNFRENFKKDMKKCDHHIA---DLRKQLASRYASVEKARKALTERQRDLEMKTQQLEIKLSNKTEEDIKKARRKSTQAGDDLMRCVDLYNQAQSKWFEEMVTTTLELERLEVERVEMIRQHLCQYTQLRHETDM--------FNQSTVE-PVDQLLRKVDPAK</Hsp_qseq>
+      <Hsp_hseq>GFEVLYHSVKQGPISTKELADFIRERATIEETYSKAMAKLSKLASNGTPMGTFAPLWEVFRVSSDKLALCHLELTRKLQDLI-KDVLRYGEEQLKTHKKCKEEVVSTLDAVQVLSGVSQLLPKSRENYLNRCMDQE------RLRRESTSQKEMDKAETKTKKAAESLRRSVEKYNSARADFEQKMLDSALRFQAMEETHLRHMKALLGSYAHSVEDTHVQIGQVHEEFKQNIENVSVEMLLRKFAESK</Hsp_hseq>
+      <Hsp_midline>GFE+L     +G    KE+++FIRER  IEE Y+K +AKLS+ +      G+    W   + S    A  HL+ + KL   + K ++ + E   K  KKC   +    D  + L+     + K+R+    R  D E       ++  + +++++ KA  K+ +A + L R V+ YN A++ + ++M+ + L  + +E   +  ++  L  Y     +T +        F Q+     V+ LLRK   +K</Hsp_midline>
+    </Hsp>
+  </Hit_hsps>
+</Hit>
+<Hit>
+  <Hit_num>37</Hit_num>
+  <Hit_id>ref|NP_001371317.1|</Hit_id>
+  <Hit_def>F-BAR domain only protein 1 isoform e [Homo sapiens] &gt;ref|NP_001371318.1| F-BAR domain only protein 1 isoform e [Homo sapiens]</Hit_def>
+  <Hit_accession>NP_001371317</Hit_accession>
+  <Hit_len>876</Hit_len>
+  <Hit_hsps>
+    <Hsp>
+      <Hsp_num>1</Hsp_num>
+      <Hsp_bit-score>81.6481</Hsp_bit-score>
+      <Hsp_score>200</Hsp_score>
+      <Hsp_evalue>5.52425e-15</Hsp_evalue>
+      <Hsp_query-from>200</Hsp_query-from>
+      <Hsp_query-to>455</Hsp_query-to>
+      <Hsp_hit-from>4</Hsp_hit-from>
+      <Hsp_hit-to>243</Hsp_hit-to>
+      <Hsp_query-frame>0</Hsp_query-frame>
+      <Hsp_hit-frame>0</Hsp_hit-frame>
+      <Hsp_identity>67</Hsp_identity>
+      <Hsp_positive>122</Hsp_positive>
+      <Hsp_gaps>34</Hsp_gaps>
+      <Hsp_align-len>265</Hsp_align-len>
+      <Hsp_qseq>YCDYFWADKKDPQGNGTVAGFELLLQKQLKGKQMQKEMSEFIRERIKIEEDYAKNLAKLSQNSLASQEEGSLGEAWAQVKKSLADEAEVHLKFSAKLHSEVEKPLMNFRENFKKDMKKCDHHIADLRKQLASRYASVEKARKALTERQRDLEMKTQQLEIKLSNKTEEDIKKARRKSTQAGDDLMRCVDLYNQAQSKWFEEMVTTTLELERLEVERVEMIRQHLCQYTQLRHETDM--------FNQSTVE-PVDQLLRKVDPAK</Hsp_qseq>
+      <Hsp_hseq>FGEHFWGEKNH--------GFEVLYHSVKQGPISTKELADFIRERATIEETYSKAMAKLSKLASNGTPMGTFAPLWEVFRVSSDKLALCHLELTRKLQDLI-KDVLRYGEEQLKTHKKVLSGVSQL----------LPKSRENYLNRCMDQE------RLRRESTSQKEMDKAETKTKKAAESLRRSVEKYNSARADFEQKMLDSALRFQAMEETHLRHMKALLGSYAHSVEDTHVQIGQVHEEFKQNIENVSVEMLLRKFAESK</Hsp_hseq>
+      <Hsp_midline>+ ++FW +K          GFE+L     +G    KE+++FIRER  IEE Y+K +AKLS+ +      G+    W   + S    A  HL+ + KL   + K ++ + E   K  KK    ++ L          + K+R+    R  D E       ++  + +++++ KA  K+ +A + L R V+ YN A++ + ++M+ + L  + +E   +  ++  L  Y     +T +        F Q+     V+ LLRK   +K</Hsp_midline>
+    </Hsp>
+  </Hit_hsps>
+</Hit>
+<Hit>
+  <Hit_num>38</Hit_num>
+  <Hit_id>ref|NP_001371334.1|</Hit_id>
+  <Hit_def>F-BAR domain only protein 1 isoform m [Homo sapiens]</Hit_def>
+  <Hit_accession>NP_001371334</Hit_accession>
+  <Hit_len>765</Hit_len>
+  <Hit_hsps>
+    <Hsp>
+      <Hsp_num>1</Hsp_num>
+      <Hsp_bit-score>80.8777</Hsp_bit-score>
+      <Hsp_score>198</Hsp_score>
+      <Hsp_evalue>8.31563e-15</Hsp_evalue>
+      <Hsp_query-from>200</Hsp_query-from>
+      <Hsp_query-to>455</Hsp_query-to>
+      <Hsp_hit-from>4</Hsp_hit-from>
+      <Hsp_hit-to>243</Hsp_hit-to>
+      <Hsp_query-frame>0</Hsp_query-frame>
+      <Hsp_hit-frame>0</Hsp_hit-frame>
+      <Hsp_identity>67</Hsp_identity>
+      <Hsp_positive>122</Hsp_positive>
+      <Hsp_gaps>34</Hsp_gaps>
+      <Hsp_align-len>265</Hsp_align-len>
+      <Hsp_qseq>YCDYFWADKKDPQGNGTVAGFELLLQKQLKGKQMQKEMSEFIRERIKIEEDYAKNLAKLSQNSLASQEEGSLGEAWAQVKKSLADEAEVHLKFSAKLHSEVEKPLMNFRENFKKDMKKCDHHIADLRKQLASRYASVEKARKALTERQRDLEMKTQQLEIKLSNKTEEDIKKARRKSTQAGDDLMRCVDLYNQAQSKWFEEMVTTTLELERLEVERVEMIRQHLCQYTQLRHETDM--------FNQSTVE-PVDQLLRKVDPAK</Hsp_qseq>
+      <Hsp_hseq>FGEHFWGEKNH--------GFEVLYHSVKQGPISTKELADFIRERATIEETYSKAMAKLSKLASNGTPMGTFAPLWEVFRVSSDKLALCHLELTRKLQDLI-KDVLRYGEEQLKTHKKVLSGVSQL----------LPKSRENYLNRCMDQE------RLRRESTSQKEMDKAETKTKKAAESLRRSVEKYNSARADFEQKMLDSALRFQAMEETHLRHMKALLGSYAHSVEDTHVQIGQVHEEFKQNIENVSVEMLLRKFAESK</Hsp_hseq>
+      <Hsp_midline>+ ++FW +K          GFE+L     +G    KE+++FIRER  IEE Y+K +AKLS+ +      G+    W   + S    A  HL+ + KL   + K ++ + E   K  KK    ++ L          + K+R+    R  D E       ++  + +++++ KA  K+ +A + L R V+ YN A++ + ++M+ + L  + +E   +  ++  L  Y     +T +        F Q+     V+ LLRK   +K</Hsp_midline>
+    </Hsp>
+  </Hit_hsps>
+</Hit>
+<Hit>
+  <Hit_num>39</Hit_num>
+  <Hit_id>gb|KAI2589647.1|</Hit_id>
+  <Hit_def>FCH and mu domain containing endocytic adaptor 1, partial [Homo sapiens] &gt;gb|KAI4041318.1| FCH and mu domain containing endocytic adaptor 1, partial [Homo sapiens]</Hit_def>
+  <Hit_accession>KAI2589647</Hit_accession>
+  <Hit_len>264</Hit_len>
+  <Hit_hsps>
+    <Hsp>
+      <Hsp_num>1</Hsp_num>
+      <Hsp_bit-score>74.3294</Hsp_bit-score>
+      <Hsp_score>181</Hsp_score>
+      <Hsp_evalue>1.47247e-13</Hsp_evalue>
+      <Hsp_query-from>200</Hsp_query-from>
+      <Hsp_query-to>455</Hsp_query-to>
+      <Hsp_hit-from>4</Hsp_hit-from>
+      <Hsp_hit-to>256</Hsp_hit-to>
+      <Hsp_query-frame>0</Hsp_query-frame>
+      <Hsp_hit-frame>0</Hsp_hit-frame>
+      <Hsp_identity>69</Hsp_identity>
+      <Hsp_positive>125</Hsp_positive>
+      <Hsp_gaps>27</Hsp_gaps>
+      <Hsp_align-len>268</Hsp_align-len>
+      <Hsp_qseq>YCDYFWADKKDPQGNGTVAGFELLLQKQLKGKQMQKEMSEFIRERIKIEEDYAKNLAKLSQNSLASQEEGSLGEAWAQVKKSLADEAEVHLKFSAKLHSEVEKPLMNFRENFKKDMKKCDHHIA---DLRKQLASRYASVEKARKALTERQRDLEMKTQQLEIKLSNKTEEDIKKARRKSTQAGDDLMRCVDLYNQAQSKWFEEMVTTTLELERLEVERVEMIRQHLCQYTQLRHETDM--------FNQSTVE-PVDQLLRKVDPAK</Hsp_qseq>
+      <Hsp_hseq>FGEHFWGEKNH--------GFEVLYHSVKQGPISTKELADFIRERATIEETYSKAMAKLSKLASNGTPMGTFAPLWEVFRVSSDKLALCHLELTRKLQDLI-KDVLRYGEEQLKTHKKCKEEVVSTLDAVQVLSGVSQLLPKSRENYLNRCMDQE------RLRRESTSQKEMDKAETKTKKAAESLRRSVEKYNSARADFEQKMLDSALRFQAMEETHLRHMKALLGSYAHSVEDTHVQIGQVHEEFKQNIENVSVEMLLRKFAESK</Hsp_hseq>
+      <Hsp_midline>+ ++FW +K          GFE+L     +G    KE+++FIRER  IEE Y+K +AKLS+ +      G+    W   + S    A  HL+ + KL   + K ++ + E   K  KKC   +    D  + L+     + K+R+    R  D E       ++  + +++++ KA  K+ +A + L R V+ YN A++ + ++M+ + L  + +E   +  ++  L  Y     +T +        F Q+     V+ LLRK   +K</Hsp_midline>
+    </Hsp>
+  </Hit_hsps>
+</Hit>
+<Hit>
+  <Hit_num>40</Hit_num>
+  <Hit_id>gb|KAI2589649.1|</Hit_id>
+  <Hit_def>FCH and mu domain containing endocytic adaptor 1, partial [Homo sapiens] &gt;gb|KAI4041321.1| FCH and mu domain containing endocytic adaptor 1, partial [Homo sapiens]</Hit_def>
+  <Hit_accession>KAI2589649</Hit_accession>
+  <Hit_len>218</Hit_len>
+  <Hit_hsps>
+    <Hsp>
+      <Hsp_num>1</Hsp_num>
+      <Hsp_bit-score>72.0182</Hsp_bit-score>
+      <Hsp_score>175</Hsp_score>
+      <Hsp_evalue>4.02456e-13</Hsp_evalue>
+      <Hsp_query-from>200</Hsp_query-from>
+      <Hsp_query-to>426</Hsp_query-to>
+      <Hsp_hit-from>4</Hsp_hit-from>
+      <Hsp_hit-to>218</Hsp_hit-to>
+      <Hsp_query-frame>0</Hsp_query-frame>
+      <Hsp_hit-frame>0</Hsp_hit-frame>
+      <Hsp_identity>60</Hsp_identity>
+      <Hsp_positive>111</Hsp_positive>
+      <Hsp_gaps>18</Hsp_gaps>
+      <Hsp_align-len>230</Hsp_align-len>
+      <Hsp_qseq>YCDYFWADKKDPQGNGTVAGFELLLQKQLKGKQMQKEMSEFIRERIKIEEDYAKNLAKLSQNSLASQEEGSLGEAWAQVKKSLADEAEVHLKFSAKLHSEVEKPLMNFRENFKKDMKKCDHHIA---DLRKQLASRYASVEKARKALTERQRDLEMKTQQLEIKLSNKTEEDIKKARRKSTQAGDDLMRCVDLYNQAQSKWFEEMVTTTLELERLEVERVEMIRQHLCQY</Hsp_qseq>
+      <Hsp_hseq>FGEHFWGEKNH--------GFEVLYHSVKQGPISTKELADFIRERATIEETYSKAMAKLSKLASNGTPMGTFAPLWEVFRVSSDKLALCHLELTRKLQDLI-KDVLRYGEEQLKTHKKCKEEVVSTLDAVQVLSGVSQLLPKSRENYLNRCMDQE------RLRRESTSQKEMDKAETKTKKAAESLRRSVEKYNSARADFEQKMLDSALRFQAMEETHLRHMKALLGSY</Hsp_hseq>
+      <Hsp_midline>+ ++FW +K          GFE+L     +G    KE+++FIRER  IEE Y+K +AKLS+ +      G+    W   + S    A  HL+ + KL   + K ++ + E   K  KKC   +    D  + L+     + K+R+    R  D E       ++  + +++++ KA  K+ +A + L R V+ YN A++ + ++M+ + L  + +E   +  ++  L  Y</Hsp_midline>
+    </Hsp>
+  </Hit_hsps>
+</Hit>
+<Hit>
+  <Hit_num>41</Hit_num>
+  <Hit_id>gb|QIH53935.1|</Hit_id>
+  <Hit_def>KMT2A/GAS7 fusion protein, partial [Homo sapiens]</Hit_def>
+  <Hit_accession>QIH53935</Hit_accession>
+  <Hit_len>85</Hit_len>
+  <Hit_hsps>
+    <Hsp>
+      <Hsp_num>1</Hsp_num>
+      <Hsp_bit-score>63.5438</Hsp_bit-score>
+      <Hsp_score>153</Hsp_score>
+      <Hsp_evalue>1.75139e-11</Hsp_evalue>
+      <Hsp_query-from>61</Hsp_query-from>
+      <Hsp_query-to>90</Hsp_query-to>
+      <Hsp_hit-from>56</Hsp_hit-from>
+      <Hsp_hit-to>85</Hsp_hit-to>
+      <Hsp_query-frame>0</Hsp_query-frame>
+      <Hsp_hit-frame>0</Hsp_hit-frame>
+      <Hsp_identity>29</Hsp_identity>
+      <Hsp_positive>30</Hsp_positive>
+      <Hsp_gaps>0</Hsp_gaps>
+      <Hsp_align-len>30</Hsp_align-len>
+      <Hsp_qseq>EKPGMVPPPPGEESQTVILPPGWQSYLSPQ</Hsp_qseq>
+      <Hsp_hseq>KKPGMVPPPPGEESQTVILPPGWQSYLSPQ</Hsp_hseq>
+      <Hsp_midline>+KPGMVPPPPGEESQTVILPPGWQSYLSPQ</Hsp_midline>
+    </Hsp>
+  </Hit_hsps>
+</Hit>
+<Hit>
+  <Hit_num>42</Hit_num>
+  <Hit_id>gb|KAI2589648.1|</Hit_id>
+  <Hit_def>FCH and mu domain containing endocytic adaptor 1, partial [Homo sapiens] &gt;gb|KAI4041325.1| FCH and mu domain containing endocytic adaptor 1, partial [Homo sapiens] &gt;gb|PNI50570.1| FCHO1 isoform 19, partial [Pan troglodytes] &gt;gb|PNJ28523.1| FCHO1 isoform 18, partial [Pongo abelii]</Hit_def>
+  <Hit_accession>KAI2589648</Hit_accession>
+  <Hit_len>236</Hit_len>
+  <Hit_hsps>
+    <Hsp>
+      <Hsp_num>1</Hsp_num>
+      <Hsp_bit-score>67.0106</Hsp_bit-score>
+      <Hsp_score>162</Hsp_score>
+      <Hsp_evalue>3.12251e-11</Hsp_evalue>
+      <Hsp_query-from>200</Hsp_query-from>
+      <Hsp_query-to>428</Hsp_query-to>
+      <Hsp_hit-from>4</Hsp_hit-from>
+      <Hsp_hit-to>207</Hsp_hit-to>
+      <Hsp_query-frame>0</Hsp_query-frame>
+      <Hsp_hit-frame>0</Hsp_hit-frame>
+      <Hsp_identity>58</Hsp_identity>
+      <Hsp_positive>108</Hsp_positive>
+      <Hsp_gaps>25</Hsp_gaps>
+      <Hsp_align-len>229</Hsp_align-len>
+      <Hsp_qseq>YCDYFWADKKDPQGNGTVAGFELLLQKQLKGKQMQKEMSEFIRERIKIEEDYAKNLAKLSQNSLASQEEGSLGEAWAQVKKSLADEAEVHLKFSAKLHSEVEKPLMNFRENFKKDMKKCDHHIADLRKQLASRYASVEKARKALTERQRDLEMKTQQLEIKLSNKTEEDIKKARRKSTQAGDDLMRCVDLYNQAQSKWFEEMVTTTLELERLEVERVEMIRQHLCQYTQ</Hsp_qseq>
+      <Hsp_hseq>FGEHFWGEKNH--------GFEVLYHSVKQGPISTKELADFIRERATIEETYSKAMAKLSKLASNGTPMGTFAPLWEVFRVSSDKLALCHLELTRKLQDLI-KDVLRYGEEQLKTHKKVLSGVSQL----------LPKSRENYLNRCMDQE------RLRRESTSQKEMDKAETKTKKAAESLRRSVEKYNSARADFEQKMLDSALRFQAMEETHLRHMKALLGSYAH</Hsp_hseq>
+      <Hsp_midline>+ ++FW +K          GFE+L     +G    KE+++FIRER  IEE Y+K +AKLS+ +      G+    W   + S    A  HL+ + KL   + K ++ + E   K  KK    ++ L          + K+R+    R  D E       ++  + +++++ KA  K+ +A + L R V+ YN A++ + ++M+ + L  + +E   +  ++  L  Y  </Hsp_midline>
+    </Hsp>
+  </Hit_hsps>
+</Hit>
+<Hit>
+  <Hit_num>43</Hit_num>
+  <Hit_id>gb|KAI2589650.1|</Hit_id>
+  <Hit_def>FCH and mu domain containing endocytic adaptor 1, partial [Homo sapiens] &gt;gb|KAI4041322.1| FCH and mu domain containing endocytic adaptor 1, partial [Homo sapiens] &gt;gb|PNI50572.1| FCHO1 isoform 21, partial [Pan troglodytes] &gt;gb|PNJ28525.1| FCHO1 isoform 20, partial [Pongo abelii]</Hit_def>
+  <Hit_accession>KAI2589650</Hit_accession>
+  <Hit_len>185</Hit_len>
+  <Hit_hsps>
+    <Hsp>
+      <Hsp_num>1</Hsp_num>
+      <Hsp_bit-score>64.6994</Hsp_bit-score>
+      <Hsp_score>156</Hsp_score>
+      <Hsp_evalue>8.03196e-11</Hsp_evalue>
+      <Hsp_query-from>200</Hsp_query-from>
+      <Hsp_query-to>406</Hsp_query-to>
+      <Hsp_hit-from>4</Hsp_hit-from>
+      <Hsp_hit-to>185</Hsp_hit-to>
+      <Hsp_query-frame>0</Hsp_query-frame>
+      <Hsp_hit-frame>0</Hsp_hit-frame>
+      <Hsp_identity>55</Hsp_identity>
+      <Hsp_positive>100</Hsp_positive>
+      <Hsp_gaps>25</Hsp_gaps>
+      <Hsp_align-len>207</Hsp_align-len>
+      <Hsp_qseq>YCDYFWADKKDPQGNGTVAGFELLLQKQLKGKQMQKEMSEFIRERIKIEEDYAKNLAKLSQNSLASQEEGSLGEAWAQVKKSLADEAEVHLKFSAKLHSEVEKPLMNFRENFKKDMKKCDHHIADLRKQLASRYASVEKARKALTERQRDLEMKTQQLEIKLSNKTEEDIKKARRKSTQAGDDLMRCVDLYNQAQSKWFEEMVTTTL</Hsp_qseq>
+      <Hsp_hseq>FGEHFWGEKNH--------GFEVLYHSVKQGPISTKELADFIRERATIEETYSKAMAKLSKLASNGTPMGTFAPLWEVFRVSSDKLALCHLELTRKLQDLI-KDVLRYGEEQLKTHKKVLSGVSQL----------LPKSRENYLNRCMDQE------RLRRESTSQKEMDKAETKTKKAAESLRRSVEKYNSARADFEQKMLDSAL</Hsp_hseq>
+      <Hsp_midline>+ ++FW +K          GFE+L     +G    KE+++FIRER  IEE Y+K +AKLS+ +      G+    W   + S    A  HL+ + KL   + K ++ + E   K  KK    ++ L          + K+R+    R  D E       ++  + +++++ KA  K+ +A + L R V+ YN A++ + ++M+ + L</Hsp_midline>
+    </Hsp>
+  </Hit_hsps>
+</Hit>
+<Hit>
+  <Hit_num>44</Hit_num>
+  <Hit_id>gb|KAI2589653.1|</Hit_id>
+  <Hit_def>FCH and mu domain containing endocytic adaptor 1, partial [Homo sapiens] &gt;gb|KAI4041313.1| FCH and mu domain containing endocytic adaptor 1, partial [Homo sapiens]</Hit_def>
+  <Hit_accession>KAI2589653</Hit_accession>
+  <Hit_len>125</Hit_len>
+  <Hit_hsps>
+    <Hsp>
+      <Hsp_num>1</Hsp_num>
+      <Hsp_bit-score>56.6102</Hsp_bit-score>
+      <Hsp_score>135</Hsp_score>
+      <Hsp_evalue>1.22891e-08</Hsp_evalue>
+      <Hsp_query-from>200</Hsp_query-from>
+      <Hsp_query-to>323</Hsp_query-to>
+      <Hsp_hit-from>4</Hsp_hit-from>
+      <Hsp_hit-to>118</Hsp_hit-to>
+      <Hsp_query-frame>0</Hsp_query-frame>
+      <Hsp_hit-frame>0</Hsp_hit-frame>
+      <Hsp_identity>38</Hsp_identity>
+      <Hsp_positive>60</Hsp_positive>
+      <Hsp_gaps>9</Hsp_gaps>
+      <Hsp_align-len>124</Hsp_align-len>
+      <Hsp_qseq>YCDYFWADKKDPQGNGTVAGFELLLQKQLKGKQMQKEMSEFIRERIKIEEDYAKNLAKLSQNSLASQEEGSLGEAWAQVKKSLADEAEVHLKFSAKLHSEVEKPLMNFRENFKKDMKKCDHHIA</Hsp_qseq>
+      <Hsp_hseq>FGEHFWGEKNH--------GFEVLYHSVKQGPISTKELADFIRERATIEETYSKAMAKLSKLASNGTPMGTFAPLWEVFRVSSDKLALCHLELTRKLQDLI-KDVLRYGEEQLKTHKKCKEEVV</Hsp_hseq>
+      <Hsp_midline>+ ++FW +K          GFE+L     +G    KE+++FIRER  IEE Y+K +AKLS+ +      G+    W   + S    A  HL+ + KL   + K ++ + E   K  KKC   + </Hsp_midline>
+    </Hsp>
+  </Hit_hsps>
+</Hit>
+<Hit>
+  <Hit_num>45</Hit_num>
+  <Hit_id>gb|KAI2589651.1|</Hit_id>
+  <Hit_def>FCH and mu domain containing endocytic adaptor 1, partial [Homo sapiens] &gt;gb|KAI4041311.1| FCH and mu domain containing endocytic adaptor 1, partial [Homo sapiens]</Hit_def>
+  <Hit_accession>KAI2589651</Hit_accession>
+  <Hit_len>175</Hit_len>
+  <Hit_hsps>
+    <Hsp>
+      <Hsp_num>1</Hsp_num>
+      <Hsp_bit-score>57.7658</Hsp_bit-score>
+      <Hsp_score>138</Hsp_score>
+      <Hsp_evalue>1.64281e-08</Hsp_evalue>
+      <Hsp_query-from>200</Hsp_query-from>
+      <Hsp_query-to>383</Hsp_query-to>
+      <Hsp_hit-from>4</Hsp_hit-from>
+      <Hsp_hit-to>175</Hsp_hit-to>
+      <Hsp_query-frame>0</Hsp_query-frame>
+      <Hsp_hit-frame>0</Hsp_hit-frame>
+      <Hsp_identity>50</Hsp_identity>
+      <Hsp_positive>88</Hsp_positive>
+      <Hsp_gaps>18</Hsp_gaps>
+      <Hsp_align-len>187</Hsp_align-len>
+      <Hsp_qseq>YCDYFWADKKDPQGNGTVAGFELLLQKQLKGKQMQKEMSEFIRERIKIEEDYAKNLAKLSQNSLASQEEGSLGEAWAQVKKSLADEAEVHLKFSAKLHSEVEKPLMNFRENFKKDMKKCDHHIA---DLRKQLASRYASVEKARKALTERQRDLEMKTQQLEIKLSNKTEEDIKKARRKSTQAGDDL</Hsp_qseq>
+      <Hsp_hseq>FGEHFWGEKNH--------GFEVLYHSVKQGPISTKELADFIRERATIEETYSKAMAKLSKLASNGTPMGTFAPLWEVFRVSSDKLALCHLELTRKLQDLI-KDVLRYGEEQLKTHKKCKEEVVSTLDAVQVLSGVSQLLPKSRENYLNRCMDQE------RLRRESTSQKEMDKAETKTKKAAESL</Hsp_hseq>
+      <Hsp_midline>+ ++FW +K          GFE+L     +G    KE+++FIRER  IEE Y+K +AKLS+ +      G+    W   + S    A  HL+ + KL   + K ++ + E   K  KKC   +    D  + L+     + K+R+    R  D E       ++  + +++++ KA  K+ +A + L</Hsp_midline>
+    </Hsp>
+  </Hit_hsps>
+</Hit>
+<Hit>
+  <Hit_num>46</Hit_num>
+  <Hit_id>gb|KAI2589652.1|</Hit_id>
+  <Hit_def>FCH and mu domain containing endocytic adaptor 1, partial [Homo sapiens] &gt;gb|KAI4041319.1| FCH and mu domain containing endocytic adaptor 1, partial [Homo sapiens]</Hit_def>
+  <Hit_accession>KAI2589652</Hit_accession>
+  <Hit_len>155</Hit_len>
+  <Hit_hsps>
+    <Hsp>
+      <Hsp_num>1</Hsp_num>
+      <Hsp_bit-score>56.9954</Hsp_bit-score>
+      <Hsp_score>136</Hsp_score>
+      <Hsp_evalue>1.80007e-08</Hsp_evalue>
+      <Hsp_query-from>200</Hsp_query-from>
+      <Hsp_query-to>323</Hsp_query-to>
+      <Hsp_hit-from>4</Hsp_hit-from>
+      <Hsp_hit-to>118</Hsp_hit-to>
+      <Hsp_query-frame>0</Hsp_query-frame>
+      <Hsp_hit-frame>0</Hsp_hit-frame>
+      <Hsp_identity>38</Hsp_identity>
+      <Hsp_positive>60</Hsp_positive>
+      <Hsp_gaps>9</Hsp_gaps>
+      <Hsp_align-len>124</Hsp_align-len>
+      <Hsp_qseq>YCDYFWADKKDPQGNGTVAGFELLLQKQLKGKQMQKEMSEFIRERIKIEEDYAKNLAKLSQNSLASQEEGSLGEAWAQVKKSLADEAEVHLKFSAKLHSEVEKPLMNFRENFKKDMKKCDHHIA</Hsp_qseq>
+      <Hsp_hseq>FGEHFWGEKNH--------GFEVLYHSVKQGPISTKELADFIRERATIEETYSKAMAKLSKLASNGTPMGTFAPLWEVFRVSSDKLALCHLELTRKLQDLI-KDVLRYGEEQLKTHKKCKEEVV</Hsp_hseq>
+      <Hsp_midline>+ ++FW +K          GFE+L     +G    KE+++FIRER  IEE Y+K +AKLS+ +      G+    W   + S    A  HL+ + KL   + K ++ + E   K  KKC   + </Hsp_midline>
+    </Hsp>
+  </Hit_hsps>
+</Hit>
+<Hit>
+  <Hit_num>47</Hit_num>
+  <Hit_id>gb|KAI2589657.1|</Hit_id>
+  <Hit_def>FCH and mu domain containing endocytic adaptor 1, partial [Homo sapiens] &gt;gb|KAI4041312.1| FCH and mu domain containing endocytic adaptor 1, partial [Homo sapiens] &gt;gb|PNI50579.1| FCHO1 isoform 28, partial [Pan troglodytes] &gt;gb|PNJ28532.1| FCHO1 isoform 27, partial [Pongo abelii]</Hit_def>
+  <Hit_accession>KAI2589657</Hit_accession>
+  <Hit_len>92</Hit_len>
+  <Hit_hsps>
+    <Hsp>
+      <Hsp_num>1</Hsp_num>
+      <Hsp_bit-score>53.1434</Hsp_bit-score>
+      <Hsp_score>126</Hsp_score>
+      <Hsp_evalue>9.79213e-08</Hsp_evalue>
+      <Hsp_query-from>200</Hsp_query-from>
+      <Hsp_query-to>296</Hsp_query-to>
+      <Hsp_hit-from>4</Hsp_hit-from>
+      <Hsp_hit-to>92</Hsp_hit-to>
+      <Hsp_query-frame>0</Hsp_query-frame>
+      <Hsp_hit-frame>0</Hsp_hit-frame>
+      <Hsp_identity>32</Hsp_identity>
+      <Hsp_positive>49</Hsp_positive>
+      <Hsp_gaps>8</Hsp_gaps>
+      <Hsp_align-len>97</Hsp_align-len>
+      <Hsp_qseq>YCDYFWADKKDPQGNGTVAGFELLLQKQLKGKQMQKEMSEFIRERIKIEEDYAKNLAKLSQNSLASQEEGSLGEAWAQVKKSLADEAEVHLKFSAKL</Hsp_qseq>
+      <Hsp_hseq>FGEHFWGEKNH--------GFEVLYHSVKQGPISTKELADFIRERATIEETYSKAMAKLSKLASNGTPMGTFAPLWEVFRVSSDKLALCHLELTRKL</Hsp_hseq>
+      <Hsp_midline>+ ++FW +K          GFE+L     +G    KE+++FIRER  IEE Y+K +AKLS+ +      G+    W   + S    A  HL+ + KL</Hsp_midline>
+    </Hsp>
+  </Hit_hsps>
+</Hit>
+<Hit>
+  <Hit_num>48</Hit_num>
+  <Hit_id>gb|KAI2589655.1|</Hit_id>
+  <Hit_def>FCH and mu domain containing endocytic adaptor 1, partial [Homo sapiens] &gt;gb|KAI4041317.1| FCH and mu domain containing endocytic adaptor 1, partial [Homo sapiens] &gt;gb|PNI50577.1| FCHO1 isoform 26, partial [Pan troglodytes] &gt;gb|PNJ28530.1| FCHO1 isoform 25, partial [Pongo abelii]</Hit_def>
+  <Hit_accession>KAI2589655</Hit_accession>
+  <Hit_len>101</Hit_len>
+  <Hit_hsps>
+    <Hsp>
+      <Hsp_num>1</Hsp_num>
+      <Hsp_bit-score>53.5286</Hsp_bit-score>
+      <Hsp_score>127</Hsp_score>
+      <Hsp_evalue>1.01635e-07</Hsp_evalue>
+      <Hsp_query-from>200</Hsp_query-from>
+      <Hsp_query-to>304</Hsp_query-to>
+      <Hsp_hit-from>4</Hsp_hit-from>
+      <Hsp_hit-to>100</Hsp_hit-to>
+      <Hsp_query-frame>0</Hsp_query-frame>
+      <Hsp_hit-frame>0</Hsp_hit-frame>
+      <Hsp_identity>33</Hsp_identity>
+      <Hsp_positive>52</Hsp_positive>
+      <Hsp_gaps>8</Hsp_gaps>
+      <Hsp_align-len>105</Hsp_align-len>
+      <Hsp_qseq>YCDYFWADKKDPQGNGTVAGFELLLQKQLKGKQMQKEMSEFIRERIKIEEDYAKNLAKLSQNSLASQEEGSLGEAWAQVKKSLADEAEVHLKFSAKLHSEVEKPL</Hsp_qseq>
+      <Hsp_hseq>FGEHFWGEKNH--------GFEVLYHSVKQGPISTKELADFIRERATIEETYSKAMAKLSKLASNGTPMGTFAPLWEVFRVSSDKLALCHLELTRKLQDLIKDVL</Hsp_hseq>
+      <Hsp_midline>+ ++FW +K          GFE+L     +G    KE+++FIRER  IEE Y+K +AKLS+ +      G+    W   + S    A  HL+ + KL   ++  L</Hsp_midline>
+    </Hsp>
+  </Hit_hsps>
+</Hit>
+<Hit>
+  <Hit_num>49</Hit_num>
+  <Hit_id>gb|KAI2589656.1|</Hit_id>
+  <Hit_def>FCH and mu domain containing endocytic adaptor 1, partial [Homo sapiens] &gt;gb|KAI4041323.1| FCH and mu domain containing endocytic adaptor 1, partial [Homo sapiens] &gt;gb|PNI50578.1| FCHO1 isoform 27, partial [Pan troglodytes] &gt;gb|PNJ28531.1| FCHO1 isoform 26, partial [Pongo abelii]</Hit_def>
+  <Hit_accession>KAI2589656</Hit_accession>
+  <Hit_len>97</Hit_len>
+  <Hit_hsps>
+    <Hsp>
+      <Hsp_num>1</Hsp_num>
+      <Hsp_bit-score>52.7582</Hsp_bit-score>
+      <Hsp_score>125</Hsp_score>
+      <Hsp_evalue>1.47086e-07</Hsp_evalue>
+      <Hsp_query-from>200</Hsp_query-from>
+      <Hsp_query-to>296</Hsp_query-to>
+      <Hsp_hit-from>4</Hsp_hit-from>
+      <Hsp_hit-to>92</Hsp_hit-to>
+      <Hsp_query-frame>0</Hsp_query-frame>
+      <Hsp_hit-frame>0</Hsp_hit-frame>
+      <Hsp_identity>32</Hsp_identity>
+      <Hsp_positive>49</Hsp_positive>
+      <Hsp_gaps>8</Hsp_gaps>
+      <Hsp_align-len>97</Hsp_align-len>
+      <Hsp_qseq>YCDYFWADKKDPQGNGTVAGFELLLQKQLKGKQMQKEMSEFIRERIKIEEDYAKNLAKLSQNSLASQEEGSLGEAWAQVKKSLADEAEVHLKFSAKL</Hsp_qseq>
+      <Hsp_hseq>FGEHFWGEKNH--------GFEVLYHSVKQGPISTKELADFIRERATIEETYSKAMAKLSKLASNGTPMGTFAPLWEVFRVSSDKLALCHLELTRKL</Hsp_hseq>
+      <Hsp_midline>+ ++FW +K          GFE+L     +G    KE+++FIRER  IEE Y+K +AKLS+ +      G+    W   + S    A  HL+ + KL</Hsp_midline>
+    </Hsp>
+  </Hit_hsps>
+</Hit>
+<Hit>
+  <Hit_num>50</Hit_num>
+  <Hit_id>ref|NP_001371319.1|</Hit_id>
+  <Hit_def>F-BAR domain only protein 1 isoform f [Homo sapiens]</Hit_def>
+  <Hit_accession>NP_001371319</Hit_accession>
+  <Hit_len>864</Hit_len>
+  <Hit_hsps>
+    <Hsp>
+      <Hsp_num>1</Hsp_num>
+      <Hsp_bit-score>57.7658</Hsp_bit-score>
+      <Hsp_score>138</Hsp_score>
+      <Hsp_evalue>1.59788e-07</Hsp_evalue>
+      <Hsp_query-from>200</Hsp_query-from>
+      <Hsp_query-to>455</Hsp_query-to>
+      <Hsp_hit-from>4</Hsp_hit-from>
+      <Hsp_hit-to>231</Hsp_hit-to>
+      <Hsp_query-frame>0</Hsp_query-frame>
+      <Hsp_hit-frame>0</Hsp_hit-frame>
+      <Hsp_identity>59</Hsp_identity>
+      <Hsp_positive>111</Hsp_positive>
+      <Hsp_gaps>52</Hsp_gaps>
+      <Hsp_align-len>268</Hsp_align-len>
+      <Hsp_qseq>YCDYFWADKKDPQGNGTVAGFELLLQKQLKGKQMQKEMSEFIRERIKIEEDYAKNLAKLSQNSLASQEEGSLGEAWAQVKKSLADEAEVHLKFSAKLHSEVEKPLMNFRENFKKDMKKCDHHIA---DLRKQLASRYASVEKARKALTERQRDLEMKTQQLEIKLSNKTEEDIKKARRKSTQAGDDLMRCVDLYNQAQSKWFEEMVTTTLELERLEVERVEMIRQHLCQYTQLRHETDM--------FNQSTVE-PVDQLLRKVDPAK</Hsp_qseq>
+      <Hsp_hseq>FGEHFWGEKNH--------GFEVLYHSVKQGPISTKELADFIRER-------------------------TFAPLWEVFRVSSDKLALCHLELTRKLQDLI-KDVLRYGEEQLKTHKKCKEEVVSTLDAVQVLSGVSQLLPKSRENYLNRCMDQE------RLRRESTSQKEMDKAETKTKKAAESLRRSVEKYNSARADFEQKMLDSALRFQAMEETHLRHMKALLGSYAHSVEDTHVQIGQVHEEFKQNIENVSVEMLLRKFAESK</Hsp_hseq>
+      <Hsp_midline>+ ++FW +K          GFE+L     +G    KE+++FIRER                         +    W   + S    A  HL+ + KL   + K ++ + E   K  KKC   +    D  + L+     + K+R+    R  D E       ++  + +++++ KA  K+ +A + L R V+ YN A++ + ++M+ + L  + +E   +  ++  L  Y     +T +        F Q+     V+ LLRK   +K</Hsp_midline>
+    </Hsp>
+  </Hit_hsps>
+</Hit>
+<Hit>
+  <Hit_num>51</Hit_num>
+  <Hit_id>gb|KAI2589654.1|</Hit_id>
+  <Hit_def>FCH and mu domain containing endocytic adaptor 1, partial [Homo sapiens] &gt;gb|KAI4041316.1| FCH and mu domain containing endocytic adaptor 1, partial [Homo sapiens] &gt;gb|PNI50576.1| FCHO1 isoform 25, partial [Pan troglodytes] &gt;gb|PNJ28529.1| FCHO1 isoform 24, partial [Pongo abelii]</Hit_def>
+  <Hit_accession>KAI2589654</Hit_accession>
+  <Hit_len>111</Hit_len>
+  <Hit_hsps>
+    <Hsp>
+      <Hsp_num>1</Hsp_num>
+      <Hsp_bit-score>53.1434</Hsp_bit-score>
+      <Hsp_score>126</Hsp_score>
+      <Hsp_evalue>1.61522e-07</Hsp_evalue>
+      <Hsp_query-from>200</Hsp_query-from>
+      <Hsp_query-to>312</Hsp_query-to>
+      <Hsp_hit-from>4</Hsp_hit-from>
+      <Hsp_hit-to>108</Hsp_hit-to>
+      <Hsp_query-frame>0</Hsp_query-frame>
+      <Hsp_hit-frame>0</Hsp_hit-frame>
+      <Hsp_identity>35</Hsp_identity>
+      <Hsp_positive>54</Hsp_positive>
+      <Hsp_gaps>8</Hsp_gaps>
+      <Hsp_align-len>113</Hsp_align-len>
+      <Hsp_qseq>YCDYFWADKKDPQGNGTVAGFELLLQKQLKGKQMQKEMSEFIRERIKIEEDYAKNLAKLSQNSLASQEEGSLGEAWAQVKKSLADEAEVHLKFSAKLHSEVEKPLMNFRENFK</Hsp_qseq>
+      <Hsp_hseq>FGEHFWGEKNH--------GFEVLYHSVKQGPISTKELADFIRERATIEETYSKAMAKLSKLASNGTPMGTFAPLWEVFRVSSDKLALCHLELTRKLQDLIKDVLRYGEEQLK</Hsp_hseq>
+      <Hsp_midline>+ ++FW +K          GFE+L     +G    KE+++FIRER  IEE Y+K +AKLS+ +      G+    W   + S    A  HL+ + KL   ++  L    E  K</Hsp_midline>
+    </Hsp>
+  </Hit_hsps>
+</Hit>
+<Hit>
+  <Hit_num>52</Hit_num>
+  <Hit_id>pdb|2YSH|A</Hit_id>
+  <Hit_def>Chain A, Growth-arrest-specific protein 7 [Homo sapiens]</Hit_def>
+  <Hit_accession>2YSH_A</Hit_accession>
+  <Hit_len>40</Hit_len>
+  <Hit_hsps>
+    <Hsp>
+      <Hsp_num>1</Hsp_num>
+      <Hsp_bit-score>48.9062</Hsp_bit-score>
+      <Hsp_score>115</Hsp_score>
+      <Hsp_evalue>8.02786e-07</Hsp_evalue>
+      <Hsp_query-from>73</Hsp_query-from>
+      <Hsp_query-to>111</Hsp_query-to>
+      <Hsp_hit-from>2</Hsp_hit-from>
+      <Hsp_hit-to>40</Hsp_hit-to>
+      <Hsp_query-frame>0</Hsp_query-frame>
+      <Hsp_hit-frame>0</Hsp_hit-frame>
+      <Hsp_identity>34</Hsp_identity>
+      <Hsp_positive>35</Hsp_positive>
+      <Hsp_gaps>0</Hsp_gaps>
+      <Hsp_align-len>39</Hsp_align-len>
+      <Hsp_qseq>ESQTVILPPGWQSYLSPQGRRYYVNTTTNETTWERPSSS</Hsp_qseq>
+      <Hsp_hseq>SSGSSGLPPGWQSYLSPQGRRYYVNTTTNETTWERPSSS</Hsp_hseq>
+      <Hsp_midline> S +  LPPGWQSYLSPQGRRYYVNTTTNETTWERPSSS</Hsp_midline>
+    </Hsp>
+  </Hit_hsps>
+</Hit>
+<Hit>
+  <Hit_num>53</Hit_num>
+  <Hit_id>gb|KAI2555188.1|</Hit_id>
+  <Hit_def>signal transducing adaptor molecule, partial [Homo sapiens] &gt;gb|KAI4075372.1| signal transducing adaptor molecule, partial [Homo sapiens]</Hit_def>
+  <Hit_accession>KAI2555188</Hit_accession>
+  <Hit_len>173</Hit_len>
+  <Hit_hsps>
+    <Hsp>
+      <Hsp_num>1</Hsp_num>
+      <Hsp_bit-score>50.0618</Hsp_bit-score>
+      <Hsp_score>118</Hsp_score>
+      <Hsp_evalue>5.61725e-06</Hsp_evalue>
+      <Hsp_query-from>3</Hsp_query-from>
+      <Hsp_query-to>66</Hsp_query-to>
+      <Hsp_hit-from>101</Hsp_hit-from>
+      <Hsp_hit-to>164</Hsp_hit-to>
+      <Hsp_query-frame>0</Hsp_query-frame>
+      <Hsp_hit-frame>0</Hsp_hit-frame>
+      <Hsp_identity>25</Hsp_identity>
+      <Hsp_positive>37</Hsp_positive>
+      <Hsp_gaps>4</Hsp_gaps>
+      <Hsp_align-len>66</Hsp_align-len>
+      <Hsp_qseq>GARCRTLYPFSGERHGQGLRFAAGELITLLQVPDGGWWEGEKEDGLRGWFPASYV--QLLEKPGMV</Hsp_qseq>
+      <Hsp_hseq>GRKVRAIYDFEAAEDNE-LTFKAGEIITVLDDSDPNWWKGETHQGI-GLFPSNFVTADLTAEPEMI</Hsp_hseq>
+      <Hsp_midline>G + R +Y F      + L F AGE+IT+L   D  WW+GE   G+ G FP+++V   L  +P M+</Hsp_midline>
+    </Hsp>
+  </Hit_hsps>
+</Hit>
+<Hit>
+  <Hit_num>54</Hit_num>
+  <Hit_id>gb|EAX09142.1|</Hit_id>
+  <Hit_def>Rho guanine nucleotide exchange factor (GEF) 7, isoform CRA_a [Homo sapiens]</Hit_def>
+  <Hit_accession>EAX09142</Hit_accession>
+  <Hit_len>105</Hit_len>
+  <Hit_hsps>
+    <Hsp>
+      <Hsp_num>1</Hsp_num>
+      <Hsp_bit-score>47.3654</Hsp_bit-score>
+      <Hsp_score>111</Hsp_score>
+      <Hsp_evalue>1.33009e-05</Hsp_evalue>
+      <Hsp_query-from>21</Hsp_query-from>
+      <Hsp_query-to>78</Hsp_query-to>
+      <Hsp_hit-from>25</Hsp_hit-from>
+      <Hsp_hit-to>89</Hsp_hit-to>
+      <Hsp_query-frame>0</Hsp_query-frame>
+      <Hsp_hit-frame>0</Hsp_hit-frame>
+      <Hsp_identity>26</Hsp_identity>
+      <Hsp_positive>38</Hsp_positive>
+      <Hsp_gaps>9</Hsp_gaps>
+      <Hsp_align-len>66</Hsp_align-len>
+      <Hsp_qseq>LRFAAGELITLLQVPDGGWWEGEKEDGLRGWFPASYVQLL---EKP-----GMVPPPPGEESQTVI</Hsp_qseq>
+      <Hsp_hseq>LSFSKGDVIHVTRVEEGGWWEGTL-NGRTGWFPSNYVREVKASEKPVSPKSGTLKSPPKGFDTTAI</Hsp_hseq>
+      <Hsp_midline>L F+ G++I + +V +GGWWEG   +G  GWFP++YV+ +   EKP     G +  PP     T I</Hsp_midline>
+    </Hsp>
+  </Hit_hsps>
+</Hit>
+<Hit>
+  <Hit_num>55</Hit_num>
+  <Hit_id>gb|EAW86208.1|</Hit_id>
+  <Hit_def>signal transducing adaptor molecule (SH3 domain and ITAM motif) 1, isoform CRA_b [Homo sapiens]</Hit_def>
+  <Hit_accession>EAW86208</Hit_accession>
+  <Hit_len>491</Hit_len>
+  <Hit_hsps>
+    <Hsp>
+      <Hsp_num>1</Hsp_num>
+      <Hsp_bit-score>50.8322</Hsp_bit-score>
+      <Hsp_score>120</Hsp_score>
+      <Hsp_evalue>2.0129e-05</Hsp_evalue>
+      <Hsp_query-from>3</Hsp_query-from>
+      <Hsp_query-to>66</Hsp_query-to>
+      <Hsp_hit-from>212</Hsp_hit-from>
+      <Hsp_hit-to>275</Hsp_hit-to>
+      <Hsp_query-frame>0</Hsp_query-frame>
+      <Hsp_hit-frame>0</Hsp_hit-frame>
+      <Hsp_identity>25</Hsp_identity>
+      <Hsp_positive>37</Hsp_positive>
+      <Hsp_gaps>4</Hsp_gaps>
+      <Hsp_align-len>66</Hsp_align-len>
+      <Hsp_qseq>GARCRTLYPFSGERHGQGLRFAAGELITLLQVPDGGWWEGEKEDGLRGWFPASYV--QLLEKPGMV</Hsp_qseq>
+      <Hsp_hseq>GRKVRAIYDFEAAEDNE-LTFKAGEIITVLDDSDPNWWKGETHQGI-GLFPSNFVTADLTAEPEMI</Hsp_hseq>
+      <Hsp_midline>G + R +Y F      + L F AGE+IT+L   D  WW+GE   G+ G FP+++V   L  +P M+</Hsp_midline>
+    </Hsp>
+  </Hit_hsps>
+</Hit>
+<Hit>
+  <Hit_num>56</Hit_num>
+  <Hit_id>ref|NP_001311216.1|</Hit_id>
+  <Hit_def>signal transducing adapter molecule 1 isoform b [Homo sapiens] &gt;dbj|BAG64194.1| unnamed protein product [Homo sapiens]</Hit_def>
+  <Hit_accession>NP_001311216</Hit_accession>
+  <Hit_len>429</Hit_len>
+  <Hit_hsps>
+    <Hsp>
+      <Hsp_num>1</Hsp_num>
+      <Hsp_bit-score>50.447</Hsp_bit-score>
+      <Hsp_score>119</Hsp_score>
+      <Hsp_evalue>2.15039e-05</Hsp_evalue>
+      <Hsp_query-from>3</Hsp_query-from>
+      <Hsp_query-to>66</Hsp_query-to>
+      <Hsp_hit-from>101</Hsp_hit-from>
+      <Hsp_hit-to>164</Hsp_hit-to>
+      <Hsp_query-frame>0</Hsp_query-frame>
+      <Hsp_hit-frame>0</Hsp_hit-frame>
+      <Hsp_identity>25</Hsp_identity>
+      <Hsp_positive>37</Hsp_positive>
+      <Hsp_gaps>4</Hsp_gaps>
+      <Hsp_align-len>66</Hsp_align-len>
+      <Hsp_qseq>GARCRTLYPFSGERHGQGLRFAAGELITLLQVPDGGWWEGEKEDGLRGWFPASYV--QLLEKPGMV</Hsp_qseq>
+      <Hsp_hseq>GRKVRAIYDFEAAEDNE-LTFKAGEIITVLDDSDPNWWKGETHQGI-GLFPSNFVTADLTAEPEMI</Hsp_hseq>
+      <Hsp_midline>G + R +Y F      + L F AGE+IT+L   D  WW+GE   G+ G FP+++V   L  +P M+</Hsp_midline>
+    </Hsp>
+  </Hit_hsps>
+</Hit>
+<Hit>
+  <Hit_num>57</Hit_num>
+  <Hit_id>ref|NP_001311217.1|</Hit_id>
+  <Hit_def>signal transducing adapter molecule 1 isoform f [Homo sapiens] &gt;ref|NP_001311218.1| signal transducing adapter molecule 1 isoform f [Homo sapiens]</Hit_def>
+  <Hit_accession>NP_001311217</Hit_accession>
+  <Hit_len>412</Hit_len>
+  <Hit_hsps>
+    <Hsp>
+      <Hsp_num>1</Hsp_num>
+      <Hsp_bit-score>50.447</Hsp_bit-score>
+      <Hsp_score>119</Hsp_score>
+      <Hsp_evalue>2.25482e-05</Hsp_evalue>
+      <Hsp_query-from>3</Hsp_query-from>
+      <Hsp_query-to>66</Hsp_query-to>
+      <Hsp_hit-from>84</Hsp_hit-from>
+      <Hsp_hit-to>147</Hsp_hit-to>
+      <Hsp_query-frame>0</Hsp_query-frame>
+      <Hsp_hit-frame>0</Hsp_hit-frame>
+      <Hsp_identity>25</Hsp_identity>
+      <Hsp_positive>37</Hsp_positive>
+      <Hsp_gaps>4</Hsp_gaps>
+      <Hsp_align-len>66</Hsp_align-len>
+      <Hsp_qseq>GARCRTLYPFSGERHGQGLRFAAGELITLLQVPDGGWWEGEKEDGLRGWFPASYV--QLLEKPGMV</Hsp_qseq>
+      <Hsp_hseq>GRKVRAIYDFEAAEDNE-LTFKAGEIITVLDDSDPNWWKGETHQGI-GLFPSNFVTADLTAEPEMI</Hsp_hseq>
+      <Hsp_midline>G + R +Y F      + L F AGE+IT+L   D  WW+GE   G+ G FP+++V   L  +P M+</Hsp_midline>
+    </Hsp>
+  </Hit_hsps>
+</Hit>
+<Hit>
+  <Hit_num>58</Hit_num>
+  <Hit_id>gb|AAH01094.2|</Hit_id>
+  <Hit_def>SH3GL1 protein, partial [Homo sapiens] &gt;gb|AAH14387.1| SH3GL1 protein, partial [Homo sapiens]</Hit_def>
+  <Hit_accession>AAH01094</Hit_accession>
+  <Hit_len>99</Hit_len>
+  <Hit_hsps>
+    <Hsp>
+      <Hsp_num>1</Hsp_num>
+      <Hsp_bit-score>46.595</Hsp_bit-score>
+      <Hsp_score>109</Hsp_score>
+      <Hsp_evalue>2.35773e-05</Hsp_evalue>
+      <Hsp_query-from>6</Hsp_query-from>
+      <Hsp_query-to>60</Hsp_query-to>
+      <Hsp_hit-from>42</Hsp_hit-from>
+      <Hsp_hit-to>94</Hsp_hit-to>
+      <Hsp_query-frame>0</Hsp_query-frame>
+      <Hsp_hit-frame>0</Hsp_hit-frame>
+      <Hsp_identity>25</Hsp_identity>
+      <Hsp_positive>33</Hsp_positive>
+      <Hsp_gaps>2</Hsp_gaps>
+      <Hsp_align-len>55</Hsp_align-len>
+      <Hsp_qseq>CRTLYPFSGERHGQGLRFAAGELITLLQVPDGGWWEGEKEDGLRGWFPASYVQLL</Hsp_qseq>
+      <Hsp_hseq>CKALYDFEPENDGE-LGFHEGDVITLTNQIDENWYEG-MLDGQSGFFPLSYVEVL</Hsp_hseq>
+      <Hsp_midline>C+ LY F  E  G+ L F  G++ITL    D  W+EG   DG  G+FP SYV++L</Hsp_midline>
+    </Hsp>
+  </Hit_hsps>
+</Hit>
+<Hit>
+  <Hit_num>59</Hit_num>
+  <Hit_id>pdb|2F21|A</Hit_id>
+  <Hit_def>Chain A, Peptidyl-prolyl cis-trans isomerase NIMA-interacting 1 [Homo sapiens]</Hit_def>
+  <Hit_accession>2F21_A</Hit_accession>
+  <Hit_len>162</Hit_len>
+  <Hit_hsps>
+    <Hsp>
+      <Hsp_num>1</Hsp_num>
+      <Hsp_bit-score>48.1358</Hsp_bit-score>
+      <Hsp_score>113</Hsp_score>
+      <Hsp_evalue>2.46195e-05</Hsp_evalue>
+      <Hsp_query-from>79</Hsp_query-from>
+      <Hsp_query-to>133</Hsp_query-to>
+      <Hsp_hit-from>7</Hsp_hit-from>
+      <Hsp_hit-to>58</Hsp_hit-to>
+      <Hsp_query-frame>0</Hsp_query-frame>
+      <Hsp_hit-frame>0</Hsp_hit-frame>
+      <Hsp_identity>24</Hsp_identity>
+      <Hsp_positive>29</Hsp_positive>
+      <Hsp_gaps>3</Hsp_gaps>
+      <Hsp_align-len>55</Hsp_align-len>
+      <Hsp_qseq>LPPGWQSYLSPQGRRYYVNTTTNETTWERPSSSPGIPASPGSHRSSLPPTVNGYH</Hsp_qseq>
+      <Hsp_hseq>LPPGWEKRMSADGRVYYFNHITNASQWERPS---GNSSSGGKNGQGEPARVRCSH</Hsp_hseq>
+      <Hsp_midline>LPPGW+  +S  GR YY N  TN + WERPS   G  +S G +    P  V   H</Hsp_midline>
+    </Hsp>
+  </Hit_hsps>
+</Hit>
+<Hit>
+  <Hit_num>60</Hit_num>
+  <Hit_id>ref|NP_001311215.1|</Hit_id>
+  <Hit_def>signal transducing adapter molecule 1 isoform d [Homo sapiens]</Hit_def>
+  <Hit_accession>NP_001311215</Hit_accession>
+  <Hit_len>443</Hit_len>
+  <Hit_hsps>
+    <Hsp>
+      <Hsp_num>1</Hsp_num>
+      <Hsp_bit-score>50.447</Hsp_bit-score>
+      <Hsp_score>119</Hsp_score>
+      <Hsp_evalue>2.46709e-05</Hsp_evalue>
+      <Hsp_query-from>3</Hsp_query-from>
+      <Hsp_query-to>66</Hsp_query-to>
+      <Hsp_hit-from>115</Hsp_hit-from>
+      <Hsp_hit-to>178</Hsp_hit-to>
+      <Hsp_query-frame>0</Hsp_query-frame>
+      <Hsp_hit-frame>0</Hsp_hit-frame>
+      <Hsp_identity>25</Hsp_identity>
+      <Hsp_positive>37</Hsp_positive>
+      <Hsp_gaps>4</Hsp_gaps>
+      <Hsp_align-len>66</Hsp_align-len>
+      <Hsp_qseq>GARCRTLYPFSGERHGQGLRFAAGELITLLQVPDGGWWEGEKEDGLRGWFPASYV--QLLEKPGMV</Hsp_qseq>
+      <Hsp_hseq>GRKVRAIYDFEAAEDNE-LTFKAGEIITVLDDSDPNWWKGETHQGI-GLFPSNFVTADLTAEPEMI</Hsp_hseq>
+      <Hsp_midline>G + R +Y F      + L F AGE+IT+L   D  WW+GE   G+ G FP+++V   L  +P M+</Hsp_midline>
+    </Hsp>
+  </Hit_hsps>
+</Hit>
+<Hit>
+  <Hit_num>61</Hit_num>
+  <Hit_id>gb|AAH00089.2|</Hit_id>
+  <Hit_def>SH3GL1 protein, partial [Homo sapiens]</Hit_def>
+  <Hit_accession>AAH00089</Hit_accession>
+  <Hit_len>98</Hit_len>
+  <Hit_hsps>
+    <Hsp>
+      <Hsp_num>1</Hsp_num>
+      <Hsp_bit-score>46.595</Hsp_bit-score>
+      <Hsp_score>109</Hsp_score>
+      <Hsp_evalue>2.49022e-05</Hsp_evalue>
+      <Hsp_query-from>6</Hsp_query-from>
+      <Hsp_query-to>60</Hsp_query-to>
+      <Hsp_hit-from>41</Hsp_hit-from>
+      <Hsp_hit-to>93</Hsp_hit-to>
+      <Hsp_query-frame>0</Hsp_query-frame>
+      <Hsp_hit-frame>0</Hsp_hit-frame>
+      <Hsp_identity>25</Hsp_identity>
+      <Hsp_positive>33</Hsp_positive>
+      <Hsp_gaps>2</Hsp_gaps>
+      <Hsp_align-len>55</Hsp_align-len>
+      <Hsp_qseq>CRTLYPFSGERHGQGLRFAAGELITLLQVPDGGWWEGEKEDGLRGWFPASYVQLL</Hsp_qseq>
+      <Hsp_hseq>CKALYDFEPENDGE-LGFHEGDVITLTNQIDENWYEG-MLDGQSGFFPLSYVEVL</Hsp_hseq>
+      <Hsp_midline>C+ LY F  E  G+ L F  G++ITL    D  W+EG   DG  G+FP SYV++L</Hsp_midline>
+    </Hsp>
+  </Hit_hsps>
+</Hit>
+<Hit>
+  <Hit_num>62</Hit_num>
+  <Hit_id>ref|NP_001311211.1|</Hit_id>
+  <Hit_def>signal transducing adapter molecule 1 isoform e [Homo sapiens]</Hit_def>
+  <Hit_accession>NP_001311211</Hit_accession>
+  <Hit_len>508</Hit_len>
+  <Hit_hsps>
+    <Hsp>
+      <Hsp_num>1</Hsp_num>
+      <Hsp_bit-score>50.447</Hsp_bit-score>
+      <Hsp_score>119</Hsp_score>
+      <Hsp_evalue>2.66762e-05</Hsp_evalue>
+      <Hsp_query-from>3</Hsp_query-from>
+      <Hsp_query-to>66</Hsp_query-to>
+      <Hsp_hit-from>180</Hsp_hit-from>
+      <Hsp_hit-to>243</Hsp_hit-to>
+      <Hsp_query-frame>0</Hsp_query-frame>
+      <Hsp_hit-frame>0</Hsp_hit-frame>
+      <Hsp_identity>25</Hsp_identity>
+      <Hsp_positive>37</Hsp_positive>
+      <Hsp_gaps>4</Hsp_gaps>
+      <Hsp_align-len>66</Hsp_align-len>
+      <Hsp_qseq>GARCRTLYPFSGERHGQGLRFAAGELITLLQVPDGGWWEGEKEDGLRGWFPASYV--QLLEKPGMV</Hsp_qseq>
+      <Hsp_hseq>GRKVRAIYDFEAAEDNE-LTFKAGEIITVLDDSDPNWWKGETHQGI-GLFPSNFVTADLTAEPEMI</Hsp_hseq>
+      <Hsp_midline>G + R +Y F      + L F AGE+IT+L   D  WW+GE   G+ G FP+++V   L  +P M+</Hsp_midline>
+    </Hsp>
+  </Hit_hsps>
+</Hit>
+<Hit>
+  <Hit_num>63</Hit_num>
+  <Hit_id>ref|NP_001311212.1|</Hit_id>
+  <Hit_def>signal transducing adapter molecule 1 isoform c [Homo sapiens] &gt;ref|NP_001311213.1| signal transducing adapter molecule 1 isoform c [Homo sapiens] &gt;ref|NP_001311214.1| signal transducing adapter molecule 1 isoform c [Homo sapiens]</Hit_def>
+  <Hit_accession>NP_001311212</Hit_accession>
+  <Hit_len>490</Hit_len>
+  <Hit_hsps>
+    <Hsp>
+      <Hsp_num>1</Hsp_num>
+      <Hsp_bit-score>50.447</Hsp_bit-score>
+      <Hsp_score>119</Hsp_score>
+      <Hsp_evalue>2.75242e-05</Hsp_evalue>
+      <Hsp_query-from>3</Hsp_query-from>
+      <Hsp_query-to>66</Hsp_query-to>
+      <Hsp_hit-from>162</Hsp_hit-from>
+      <Hsp_hit-to>225</Hsp_hit-to>
+      <Hsp_query-frame>0</Hsp_query-frame>
+      <Hsp_hit-frame>0</Hsp_hit-frame>
+      <Hsp_identity>25</Hsp_identity>
+      <Hsp_positive>37</Hsp_positive>
+      <Hsp_gaps>4</Hsp_gaps>
+      <Hsp_align-len>66</Hsp_align-len>
+      <Hsp_qseq>GARCRTLYPFSGERHGQGLRFAAGELITLLQVPDGGWWEGEKEDGLRGWFPASYV--QLLEKPGMV</Hsp_qseq>
+      <Hsp_hseq>GRKVRAIYDFEAAEDNE-LTFKAGEIITVLDDSDPNWWKGETHQGI-GLFPSNFVTADLTAEPEMI</Hsp_hseq>
+      <Hsp_midline>G + R +Y F      + L F AGE+IT+L   D  WW+GE   G+ G FP+++V   L  +P M+</Hsp_midline>
+    </Hsp>
+  </Hit_hsps>
+</Hit>
+<Hit>
+  <Hit_num>64</Hit_num>
+  <Hit_id>gb|AAH30586.1|</Hit_id>
+  <Hit_def>STAM protein [Homo sapiens] &gt;gb|AIC59382.1| STAM, partial [synthetic construct] &gt;emb|SJX37812.1| unnamed protein product, partial [Human ORFeome Gateway entry vector]</Hit_def>
+  <Hit_accession>AAH30586</Hit_accession>
+  <Hit_len>403</Hit_len>
+  <Hit_hsps>
+    <Hsp>
+      <Hsp_num>1</Hsp_num>
+      <Hsp_bit-score>50.0618</Hsp_bit-score>
+      <Hsp_score>118</Hsp_score>
+      <Hsp_evalue>2.85712e-05</Hsp_evalue>
+      <Hsp_query-from>3</Hsp_query-from>
+      <Hsp_query-to>66</Hsp_query-to>
+      <Hsp_hit-from>212</Hsp_hit-from>
+      <Hsp_hit-to>275</Hsp_hit-to>
+      <Hsp_query-frame>0</Hsp_query-frame>
+      <Hsp_hit-frame>0</Hsp_hit-frame>
+      <Hsp_identity>25</Hsp_identity>
+      <Hsp_positive>37</Hsp_positive>
+      <Hsp_gaps>4</Hsp_gaps>
+      <Hsp_align-len>66</Hsp_align-len>
+      <Hsp_qseq>GARCRTLYPFSGERHGQGLRFAAGELITLLQVPDGGWWEGEKEDGLRGWFPASYVQ--LLEKPGMV</Hsp_qseq>
+      <Hsp_hseq>GRKVRAIYDFEAAEDNE-LTFKAGEIITVLDDSDPNWWKGETHQGI-GLFPSNFVTAYLTAEPEMI</Hsp_hseq>
+      <Hsp_midline>G + R +Y F      + L F AGE+IT+L   D  WW+GE   G+ G FP+++V   L  +P M+</Hsp_midline>
+    </Hsp>
+  </Hit_hsps>
+</Hit>
+<Hit>
+  <Hit_num>65</Hit_num>
+  <Hit_id>ref|NP_001186873.1|</Hit_id>
+  <Hit_def>endophilin-A2 isoform 3 [Homo sapiens] &gt;gb|KAI2588014.1| SH3 domain containing GRB2 like 1, endophilin A2 [Homo sapiens] &gt;gb|KAI4039683.1| SH3 domain containing GRB2 like 1, endophilin A2 [Homo sapiens]</Hit_def>
+  <Hit_accession>NP_001186873</Hit_accession>
+  <Hit_len>304</Hit_len>
+  <Hit_hsps>
+    <Hsp>
+      <Hsp_num>1</Hsp_num>
+      <Hsp_bit-score>49.6766</Hsp_bit-score>
+      <Hsp_score>117</Hsp_score>
+      <Hsp_evalue>3.1375e-05</Hsp_evalue>
+      <Hsp_query-from>6</Hsp_query-from>
+      <Hsp_query-to>60</Hsp_query-to>
+      <Hsp_hit-from>247</Hsp_hit-from>
+      <Hsp_hit-to>299</Hsp_hit-to>
+      <Hsp_query-frame>0</Hsp_query-frame>
+      <Hsp_hit-frame>0</Hsp_hit-frame>
+      <Hsp_identity>25</Hsp_identity>
+      <Hsp_positive>33</Hsp_positive>
+      <Hsp_gaps>2</Hsp_gaps>
+      <Hsp_align-len>55</Hsp_align-len>
+      <Hsp_qseq>CRTLYPFSGERHGQGLRFAAGELITLLQVPDGGWWEGEKEDGLRGWFPASYVQLL</Hsp_qseq>
+      <Hsp_hseq>CKALYDFEPENDGE-LGFHEGDVITLTNQIDENWYEG-MLDGQSGFFPLSYVEVL</Hsp_hseq>
+      <Hsp_midline>C+ LY F  E  G+ L F  G++ITL    D  W+EG   DG  G+FP SYV++L</Hsp_midline>
+    </Hsp>
+  </Hit_hsps>
+</Hit>
+<Hit>
+  <Hit_num>66</Hit_num>
+  <Hit_id>ref|NP_001186872.1|</Hit_id>
+  <Hit_def>endophilin-A2 isoform 2 [Homo sapiens] &gt;gb|KAI2588013.1| SH3 domain containing GRB2 like 1, endophilin A2 [Homo sapiens] &gt;gb|KAI4039684.1| SH3 domain containing GRB2 like 1, endophilin A2 [Homo sapiens]</Hit_def>
+  <Hit_accession>NP_001186872</Hit_accession>
+  <Hit_len>320</Hit_len>
+  <Hit_hsps>
+    <Hsp>
+      <Hsp_num>1</Hsp_num>
+      <Hsp_bit-score>49.6766</Hsp_bit-score>
+      <Hsp_score>117</Hsp_score>
+      <Hsp_evalue>3.15494e-05</Hsp_evalue>
+      <Hsp_query-from>6</Hsp_query-from>
+      <Hsp_query-to>60</Hsp_query-to>
+      <Hsp_hit-from>263</Hsp_hit-from>
+      <Hsp_hit-to>315</Hsp_hit-to>
+      <Hsp_query-frame>0</Hsp_query-frame>
+      <Hsp_hit-frame>0</Hsp_hit-frame>
+      <Hsp_identity>25</Hsp_identity>
+      <Hsp_positive>33</Hsp_positive>
+      <Hsp_gaps>2</Hsp_gaps>
+      <Hsp_align-len>55</Hsp_align-len>
+      <Hsp_qseq>CRTLYPFSGERHGQGLRFAAGELITLLQVPDGGWWEGEKEDGLRGWFPASYVQLL</Hsp_qseq>
+      <Hsp_hseq>CKALYDFEPENDGE-LGFHEGDVITLTNQIDENWYEG-MLDGQSGFFPLSYVEVL</Hsp_hseq>
+      <Hsp_midline>C+ LY F  E  G+ L F  G++ITL    D  W+EG   DG  G+FP SYV++L</Hsp_midline>
+    </Hsp>
+  </Hit_hsps>
+</Hit>
+<Hit>
+  <Hit_num>67</Hit_num>
+  <Hit_id>ref|NP_003464.1|</Hit_id>
+  <Hit_def>signal transducing adapter molecule 1 isoform a [Homo sapiens] &gt;sp|Q92783.3| RecName: Full=Signal transducing adapter molecule 1; Short=STAM-1 [Homo sapiens] &gt;dbj|BAJ20919.1| signal transducing adaptor molecule (SH3 domain and ITAM motif) 1, partial [synthetic construct] &gt;gb|AAC50734.1| STAM [Homo sapiens] &gt;gb|ACA06077.1| signal transducing adapter molecule 1 variant 1 [Homo sapiens] &gt;gb|ACA06078.1| signal transducing adapter molecule 1 variant 2 [Homo sapiens] &gt;gb|EAW86207.1| signal transducing adaptor molecule (SH3 domain and ITAM motif) 1, isoform CRA_a [Homo sapiens]</Hit_def>
+  <Hit_accession>NP_003464</Hit_accession>
+  <Hit_len>540</Hit_len>
+  <Hit_hsps>
+    <Hsp>
+      <Hsp_num>1</Hsp_num>
+      <Hsp_bit-score>50.0618</Hsp_bit-score>
+      <Hsp_score>118</Hsp_score>
+      <Hsp_evalue>3.253e-05</Hsp_evalue>
+      <Hsp_query-from>3</Hsp_query-from>
+      <Hsp_query-to>66</Hsp_query-to>
+      <Hsp_hit-from>212</Hsp_hit-from>
+      <Hsp_hit-to>275</Hsp_hit-to>
+      <Hsp_query-frame>0</Hsp_query-frame>
+      <Hsp_hit-frame>0</Hsp_hit-frame>
+      <Hsp_identity>25</Hsp_identity>
+      <Hsp_positive>37</Hsp_positive>
+      <Hsp_gaps>4</Hsp_gaps>
+      <Hsp_align-len>66</Hsp_align-len>
+      <Hsp_qseq>GARCRTLYPFSGERHGQGLRFAAGELITLLQVPDGGWWEGEKEDGLRGWFPASYV--QLLEKPGMV</Hsp_qseq>
+      <Hsp_hseq>GRKVRAIYDFEAAEDNE-LTFKAGEIITVLDDSDPNWWKGETHQGI-GLFPSNFVTADLTAEPEMI</Hsp_hseq>
+      <Hsp_midline>G + R +Y F      + L F AGE+IT+L   D  WW+GE   G+ G FP+++V   L  +P M+</Hsp_midline>
+    </Hsp>
+  </Hit_hsps>
+</Hit>
+<Hit>
+  <Hit_num>68</Hit_num>
+  <Hit_id>dbj|BAG37028.1|</Hit_id>
+  <Hit_def>unnamed protein product [Homo sapiens]</Hit_def>
+  <Hit_accession>BAG37028</Hit_accession>
+  <Hit_len>540</Hit_len>
+  <Hit_hsps>
+    <Hsp>
+      <Hsp_num>1</Hsp_num>
+      <Hsp_bit-score>50.0618</Hsp_bit-score>
+      <Hsp_score>118</Hsp_score>
+      <Hsp_evalue>3.3101e-05</Hsp_evalue>
+      <Hsp_query-from>3</Hsp_query-from>
+      <Hsp_query-to>66</Hsp_query-to>
+      <Hsp_hit-from>212</Hsp_hit-from>
+      <Hsp_hit-to>275</Hsp_hit-to>
+      <Hsp_query-frame>0</Hsp_query-frame>
+      <Hsp_hit-frame>0</Hsp_hit-frame>
+      <Hsp_identity>25</Hsp_identity>
+      <Hsp_positive>37</Hsp_positive>
+      <Hsp_gaps>4</Hsp_gaps>
+      <Hsp_align-len>66</Hsp_align-len>
+      <Hsp_qseq>GARCRTLYPFSGERHGQGLRFAAGELITLLQVPDGGWWEGEKEDGLRGWFPASYV--QLLEKPGMV</Hsp_qseq>
+      <Hsp_hseq>GRKVRAIYDFEAAEDNE-LTFKAGEIITVLDDSDPNWWKGETHQGI-GLFPSNFVTADLTAEPEMI</Hsp_hseq>
+      <Hsp_midline>G + R +Y F      + L F AGE+IT+L   D  WW+GE   G+ G FP+++V   L  +P M+</Hsp_midline>
+    </Hsp>
+  </Hit_hsps>
+</Hit>
+<Hit>
+  <Hit_num>69</Hit_num>
+  <Hit_id>gb|EAW69227.1|</Hit_id>
+  <Hit_def>SH3-domain GRB2-like 1, isoform CRA_a [Homo sapiens]</Hit_def>
+  <Hit_accession>EAW69227</Hit_accession>
+  <Hit_len>388</Hit_len>
+  <Hit_hsps>
+    <Hsp>
+      <Hsp_num>1</Hsp_num>
+      <Hsp_bit-score>49.6766</Hsp_bit-score>
+      <Hsp_score>117</Hsp_score>
+      <Hsp_evalue>3.8308e-05</Hsp_evalue>
+      <Hsp_query-from>6</Hsp_query-from>
+      <Hsp_query-to>70</Hsp_query-to>
+      <Hsp_hit-from>311</Hsp_hit-from>
+      <Hsp_hit-to>373</Hsp_hit-to>
+      <Hsp_query-frame>0</Hsp_query-frame>
+      <Hsp_hit-frame>0</Hsp_hit-frame>
+      <Hsp_identity>27</Hsp_identity>
+      <Hsp_positive>37</Hsp_positive>
+      <Hsp_gaps>2</Hsp_gaps>
+      <Hsp_align-len>65</Hsp_align-len>
+      <Hsp_qseq>CRTLYPFSGERHGQGLRFAAGELITLLQVPDGGWWEGEKEDGLRGWFPASYVQLLEKPGMVPPPP</Hsp_qseq>
+      <Hsp_hseq>CKALYDFEPENDGE-LGFHEGDVITLTNQIDENWYEG-MLDGQSGFFPLSYVEVLVPLPLLPRSP</Hsp_hseq>
+      <Hsp_midline>C+ LY F  E  G+ L F  G++ITL    D  W+EG   DG  G+FP SYV++L    ++P  P</Hsp_midline>
+    </Hsp>
+  </Hit_hsps>
+</Hit>
+<Hit>
+  <Hit_num>70</Hit_num>
+  <Hit_id>ref|XP_054222776.1|</Hit_id>
+  <Hit_def>signal transducing adapter molecule 1 isoform X1 [Homo sapiens]</Hit_def>
+  <Hit_accession>XP_054222776</Hit_accession>
+  <Hit_len>498</Hit_len>
+  <Hit_hsps>
+    <Hsp>
+      <Hsp_num>1</Hsp_num>
+      <Hsp_bit-score>49.6766</Hsp_bit-score>
+      <Hsp_score>117</Hsp_score>
+      <Hsp_evalue>4.22316e-05</Hsp_evalue>
+      <Hsp_query-from>3</Hsp_query-from>
+      <Hsp_query-to>66</Hsp_query-to>
+      <Hsp_hit-from>212</Hsp_hit-from>
+      <Hsp_hit-to>275</Hsp_hit-to>
+      <Hsp_query-frame>0</Hsp_query-frame>
+      <Hsp_hit-frame>0</Hsp_hit-frame>
+      <Hsp_identity>25</Hsp_identity>
+      <Hsp_positive>37</Hsp_positive>
+      <Hsp_gaps>4</Hsp_gaps>
+      <Hsp_align-len>66</Hsp_align-len>
+      <Hsp_qseq>GARCRTLYPFSGERHGQGLRFAAGELITLLQVPDGGWWEGEKEDGLRGWFPASYV--QLLEKPGMV</Hsp_qseq>
+      <Hsp_hseq>GRKVRAIYDFEAAEDNE-LTFKAGEIITVLDDSDPNWWKGETHQGI-GLFPSNFVTADLTAEPEMI</Hsp_hseq>
+      <Hsp_midline>G + R +Y F      + L F AGE+IT+L   D  WW+GE   G+ G FP+++V   L  +P M+</Hsp_midline>
+    </Hsp>
+  </Hit_hsps>
+</Hit>
+<Hit>
+  <Hit_num>71</Hit_num>
+  <Hit_id>ref|XP_011517997.1|</Hit_id>
+  <Hit_def>signal transducing adapter molecule 1 isoform X1 [Homo sapiens]</Hit_def>
+  <Hit_accession>XP_011517997</Hit_accession>
+  <Hit_len>498</Hit_len>
+  <Hit_hsps>
+    <Hsp>
+      <Hsp_num>1</Hsp_num>
+      <Hsp_bit-score>49.6766</Hsp_bit-score>
+      <Hsp_score>117</Hsp_score>
+      <Hsp_evalue>4.26014e-05</Hsp_evalue>
+      <Hsp_query-from>3</Hsp_query-from>
+      <Hsp_query-to>66</Hsp_query-to>
+      <Hsp_hit-from>212</Hsp_hit-from>
+      <Hsp_hit-to>275</Hsp_hit-to>
+      <Hsp_query-frame>0</Hsp_query-frame>
+      <Hsp_hit-frame>0</Hsp_hit-frame>
+      <Hsp_identity>25</Hsp_identity>
+      <Hsp_positive>37</Hsp_positive>
+      <Hsp_gaps>4</Hsp_gaps>
+      <Hsp_align-len>66</Hsp_align-len>
+      <Hsp_qseq>GARCRTLYPFSGERHGQGLRFAAGELITLLQVPDGGWWEGEKEDGLRGWFPASYV--QLLEKPGMV</Hsp_qseq>
+      <Hsp_hseq>GRKVRAIYDFEAAEDNE-LTFKAGEIITVLDDSDPNWWKGETHQGI-GLFPSNFVTADLTAEPEMI</Hsp_hseq>
+      <Hsp_midline>G + R +Y F      + L F AGE+IT+L   D  WW+GE   G+ G FP+++V   L  +P M+</Hsp_midline>
+    </Hsp>
+  </Hit_hsps>
+</Hit>
+<Hit>
+  <Hit_num>72</Hit_num>
+  <Hit_id>dbj|BAG61213.1|</Hit_id>
+  <Hit_def>unnamed protein product [Homo sapiens]</Hit_def>
+  <Hit_accession>BAG61213</Hit_accession>
+  <Hit_len>320</Hit_len>
+  <Hit_hsps>
+    <Hsp>
+      <Hsp_num>1</Hsp_num>
+      <Hsp_bit-score>49.2914</Hsp_bit-score>
+      <Hsp_score>116</Hsp_score>
+      <Hsp_evalue>4.46666e-05</Hsp_evalue>
+      <Hsp_query-from>6</Hsp_query-from>
+      <Hsp_query-to>60</Hsp_query-to>
+      <Hsp_hit-from>263</Hsp_hit-from>
+      <Hsp_hit-to>315</Hsp_hit-to>
+      <Hsp_query-frame>0</Hsp_query-frame>
+      <Hsp_hit-frame>0</Hsp_hit-frame>
+      <Hsp_identity>25</Hsp_identity>
+      <Hsp_positive>33</Hsp_positive>
+      <Hsp_gaps>2</Hsp_gaps>
+      <Hsp_align-len>55</Hsp_align-len>
+      <Hsp_qseq>CRTLYPFSGERHGQGLRFAAGELITLLQVPDGGWWEGEKEDGLRGWFPASYVQLL</Hsp_qseq>
+      <Hsp_hseq>CKALYGFEPENDGE-LGFHEGDVITLTNQIDENWYEG-MLDGQSGFFPLSYVEVL</Hsp_hseq>
+      <Hsp_midline>C+ LY F  E  G+ L F  G++ITL    D  W+EG   DG  G+FP SYV++L</Hsp_midline>
+    </Hsp>
+  </Hit_hsps>
+</Hit>
+<Hit>
+  <Hit_num>73</Hit_num>
+  <Hit_id>ref|XP_047295178.1|</Hit_id>
+  <Hit_def>endophilin-A2 isoform X2 [Homo sapiens] &gt;ref|XP_054177747.1| endophilin-A2 isoform X2 [Homo sapiens]</Hit_def>
+  <Hit_accession>XP_047295178</Hit_accession>
+  <Hit_len>333</Hit_len>
+  <Hit_hsps>
+    <Hsp>
+      <Hsp_num>1</Hsp_num>
+      <Hsp_bit-score>49.2914</Hsp_bit-score>
+      <Hsp_score>116</Hsp_score>
+      <Hsp_evalue>4.5197e-05</Hsp_evalue>
+      <Hsp_query-from>6</Hsp_query-from>
+      <Hsp_query-to>60</Hsp_query-to>
+      <Hsp_hit-from>276</Hsp_hit-from>
+      <Hsp_hit-to>328</Hsp_hit-to>
+      <Hsp_query-frame>0</Hsp_query-frame>
+      <Hsp_hit-frame>0</Hsp_hit-frame>
+      <Hsp_identity>25</Hsp_identity>
+      <Hsp_positive>33</Hsp_positive>
+      <Hsp_gaps>2</Hsp_gaps>
+      <Hsp_align-len>55</Hsp_align-len>
+      <Hsp_qseq>CRTLYPFSGERHGQGLRFAAGELITLLQVPDGGWWEGEKEDGLRGWFPASYVQLL</Hsp_qseq>
+      <Hsp_hseq>CKALYDFEPENDGE-LGFHEGDVITLTNQIDENWYEG-MLDGQSGFFPLSYVEVL</Hsp_hseq>
+      <Hsp_midline>C+ LY F  E  G+ L F  G++ITL    D  W+EG   DG  G+FP SYV++L</Hsp_midline>
+    </Hsp>
+  </Hit_hsps>
+</Hit>
+<Hit>
+  <Hit_num>74</Hit_num>
+  <Hit_id>gb|AAD24591.1|</Hit_id>
+  <Hit_def>SH3-containing Grb-2-like 1 protein [Homo sapiens]</Hit_def>
+  <Hit_accession>AAD24591</Hit_accession>
+  <Hit_len>353</Hit_len>
+  <Hit_hsps>
+    <Hsp>
+      <Hsp_num>1</Hsp_num>
+      <Hsp_bit-score>49.2914</Hsp_bit-score>
+      <Hsp_score>116</Hsp_score>
+      <Hsp_evalue>4.90014e-05</Hsp_evalue>
+      <Hsp_query-from>6</Hsp_query-from>
+      <Hsp_query-to>60</Hsp_query-to>
+      <Hsp_hit-from>296</Hsp_hit-from>
+      <Hsp_hit-to>348</Hsp_hit-to>
+      <Hsp_query-frame>0</Hsp_query-frame>
+      <Hsp_hit-frame>0</Hsp_hit-frame>
+      <Hsp_identity>25</Hsp_identity>
+      <Hsp_positive>33</Hsp_positive>
+      <Hsp_gaps>2</Hsp_gaps>
+      <Hsp_align-len>55</Hsp_align-len>
+      <Hsp_qseq>CRTLYPFSGERHGQGLRFAAGELITLLQVPDGGWWEGEKEDGLRGWFPASYVQLL</Hsp_qseq>
+      <Hsp_hseq>CKALYDFEPENDGE-LGFHEGDVITLTNQIDENWYEG-MLDGQSGFFPLSYVEVL</Hsp_hseq>
+      <Hsp_midline>C+ LY F  E  G+ L F  G++ITL    D  W+EG   DG  G+FP SYV++L</Hsp_midline>
+    </Hsp>
+  </Hit_hsps>
+</Hit>
+<Hit>
+  <Hit_num>75</Hit_num>
+  <Hit_id>ref|XP_016882635.1|</Hit_id>
+  <Hit_def>endophilin-A2 isoform X1 [Homo sapiens] &gt;ref|XP_054177746.1| endophilin-A2 isoform X1 [Homo sapiens]</Hit_def>
+  <Hit_accession>XP_016882635</Hit_accession>
+  <Hit_len>358</Hit_len>
+  <Hit_hsps>
+    <Hsp>
+      <Hsp_num>1</Hsp_num>
+      <Hsp_bit-score>49.2914</Hsp_bit-score>
+      <Hsp_score>116</Hsp_score>
+      <Hsp_evalue>5.01415e-05</Hsp_evalue>
+      <Hsp_query-from>6</Hsp_query-from>
+      <Hsp_query-to>60</Hsp_query-to>
+      <Hsp_hit-from>301</Hsp_hit-from>
+      <Hsp_hit-to>353</Hsp_hit-to>
+      <Hsp_query-frame>0</Hsp_query-frame>
+      <Hsp_hit-frame>0</Hsp_hit-frame>
+      <Hsp_identity>25</Hsp_identity>
+      <Hsp_positive>33</Hsp_positive>
+      <Hsp_gaps>2</Hsp_gaps>
+      <Hsp_align-len>55</Hsp_align-len>
+      <Hsp_qseq>CRTLYPFSGERHGQGLRFAAGELITLLQVPDGGWWEGEKEDGLRGWFPASYVQLL</Hsp_qseq>
+      <Hsp_hseq>CKALYDFEPENDGE-LGFHEGDVITLTNQIDENWYEG-MLDGQSGFFPLSYVEVL</Hsp_hseq>
+      <Hsp_midline>C+ LY F  E  G+ L F  G++ITL    D  W+EG   DG  G+FP SYV++L</Hsp_midline>
+    </Hsp>
+  </Hit_hsps>
+</Hit>
+<Hit>
+  <Hit_num>76</Hit_num>
+  <Hit_id>ref|NP_003016.1|</Hit_id>
+  <Hit_def>endophilin-A2 isoform 1 [Homo sapiens] &gt;sp|Q99961.1| RecName: Full=Endophilin-A2; AltName: Full=EEN fusion partner of MLL; AltName: Full=Endophilin-2; AltName: Full=Extra eleven-nineteen leukemia fusion gene protein; Short=EEN; AltName: Full=SH3 domain protein 2B; AltName: Full=SH3 domain-containing GRB2-like protein 1 [Homo sapiens] &gt;gb|AAX36627.1| SH3-domain GRB2-like 1 [synthetic construct] &gt;gb|AAB86800.1| SH3-containing protein EEN [Homo sapiens] &gt;gb|AAF04290.1| SH3-containing protein EEN [Homo sapiens] &gt;gb|AAH01270.1| SH3-domain GRB2-like 1 [Homo sapiens] &gt;gb|AAH98565.1| SH3-domain GRB2-like 1 [Homo sapiens]</Hit_def>
+  <Hit_accession>NP_003016</Hit_accession>
+  <Hit_len>368</Hit_len>
+  <Hit_hsps>
+    <Hsp>
+      <Hsp_num>1</Hsp_num>
+      <Hsp_bit-score>49.2914</Hsp_bit-score>
+      <Hsp_score>116</Hsp_score>
+      <Hsp_evalue>5.05939e-05</Hsp_evalue>
+      <Hsp_query-from>6</Hsp_query-from>
+      <Hsp_query-to>60</Hsp_query-to>
+      <Hsp_hit-from>311</Hsp_hit-from>
+      <Hsp_hit-to>363</Hsp_hit-to>
+      <Hsp_query-frame>0</Hsp_query-frame>
+      <Hsp_hit-frame>0</Hsp_hit-frame>
+      <Hsp_identity>25</Hsp_identity>
+      <Hsp_positive>33</Hsp_positive>
+      <Hsp_gaps>2</Hsp_gaps>
+      <Hsp_align-len>55</Hsp_align-len>
+      <Hsp_qseq>CRTLYPFSGERHGQGLRFAAGELITLLQVPDGGWWEGEKEDGLRGWFPASYVQLL</Hsp_qseq>
+      <Hsp_hseq>CKALYDFEPENDGE-LGFHEGDVITLTNQIDENWYEG-MLDGQSGFFPLSYVEVL</Hsp_hseq>
+      <Hsp_midline>C+ LY F  E  G+ L F  G++ITL    D  W+EG   DG  G+FP SYV++L</Hsp_midline>
+    </Hsp>
+  </Hit_hsps>
+</Hit>
+<Hit>
+  <Hit_num>77</Hit_num>
+  <Hit_id>gb|KAI2569915.1|</Hit_id>
+  <Hit_def>Rho guanine nucleotide exchange factor 7, partial [Homo sapiens] &gt;gb|KAI4063818.1| Rho guanine nucleotide exchange factor 7, partial [Homo sapiens] &gt;gb|PNI38234.1| ARHGEF7 isoform 16, partial [Pan troglodytes] &gt;gb|PNJ78192.1| ARHGEF7 isoform 16, partial [Pongo abelii]</Hit_def>
+  <Hit_accession>KAI2569915</Hit_accession>
+  <Hit_len>66</Hit_len>
+  <Hit_hsps>
+    <Hsp>
+      <Hsp_num>1</Hsp_num>
+      <Hsp_bit-score>44.669</Hsp_bit-score>
+      <Hsp_score>104</Hsp_score>
+      <Hsp_evalue>5.56487e-05</Hsp_evalue>
+      <Hsp_query-from>21</Hsp_query-from>
+      <Hsp_query-to>58</Hsp_query-to>
+      <Hsp_hit-from>25</Hsp_hit-from>
+      <Hsp_hit-to>61</Hsp_hit-to>
+      <Hsp_query-frame>0</Hsp_query-frame>
+      <Hsp_hit-frame>0</Hsp_hit-frame>
+      <Hsp_identity>18</Hsp_identity>
+      <Hsp_positive>28</Hsp_positive>
+      <Hsp_gaps>1</Hsp_gaps>
+      <Hsp_align-len>38</Hsp_align-len>
+      <Hsp_qseq>LRFAAGELITLLQVPDGGWWEGEKEDGLRGWFPASYVQ</Hsp_qseq>
+      <Hsp_hseq>LSFSKGDVIHVTRVEEGGWWEGTL-NGRTGWFPSNYVR</Hsp_hseq>
+      <Hsp_midline>L F+ G++I + +V +GGWWEG   +G  GWFP++YV+</Hsp_midline>
+    </Hsp>
+  </Hit_hsps>
+</Hit>
+<Hit>
+  <Hit_num>78</Hit_num>
+  <Hit_id>pdb|2BZ8|A</Hit_id>
+  <Hit_def>Chain A, SH3-DOMAIN KINASE BINDING PROTEIN 1 [Homo sapiens] &gt;pdb|2BZ8|B Chain B, SH3-DOMAIN KINASE BINDING PROTEIN 1 [Homo sapiens]</Hit_def>
+  <Hit_accession>2BZ8_A</Hit_accession>
+  <Hit_len>58</Hit_len>
+  <Hit_hsps>
+    <Hsp>
+      <Hsp_num>1</Hsp_num>
+      <Hsp_bit-score>44.2838</Hsp_bit-score>
+      <Hsp_score>103</Hsp_score>
+      <Hsp_evalue>5.65889e-05</Hsp_evalue>
+      <Hsp_query-from>16</Hsp_query-from>
+      <Hsp_query-to>62</Hsp_query-to>
+      <Hsp_hit-from>13</Hsp_hit-from>
+      <Hsp_hit-to>58</Hsp_hit-to>
+      <Hsp_query-frame>0</Hsp_query-frame>
+      <Hsp_hit-frame>0</Hsp_hit-frame>
+      <Hsp_identity>20</Hsp_identity>
+      <Hsp_positive>32</Hsp_positive>
+      <Hsp_gaps>1</Hsp_gaps>
+      <Hsp_align-len>47</Hsp_align-len>
+      <Hsp_qseq>RHGQGLRFAAGELITLLQVPDGGWWEGEKEDGLRGWFPASYVQLLEK</Hsp_qseq>
+      <Hsp_hseq>QHDDELTISVGEIITNIRKEDGGWWEGQI-NGRRGLFPDNFVREIKK</Hsp_hseq>
+      <Hsp_midline>+H   L  + GE+IT ++  DGGWWEG+  +G RG FP ++V+ ++K</Hsp_midline>
+    </Hsp>
+  </Hit_hsps>
+</Hit>
+<Hit>
+  <Hit_num>79</Hit_num>
+  <Hit_id>gb|KAI2569916.1|</Hit_id>
+  <Hit_def>Rho guanine nucleotide exchange factor 7, partial [Homo sapiens] &gt;gb|KAI4063824.1| Rho guanine nucleotide exchange factor 7, partial [Homo sapiens] &gt;gb|PNI38235.1| ARHGEF7 isoform 17, partial [Pan troglodytes] &gt;gb|PNJ78193.1| ARHGEF7 isoform 17, partial [Pongo abelii]</Hit_def>
+  <Hit_accession>KAI2569916</Hit_accession>
+  <Hit_len>61</Hit_len>
+  <Hit_hsps>
+    <Hsp>
+      <Hsp_num>1</Hsp_num>
+      <Hsp_bit-score>43.5134</Hsp_bit-score>
+      <Hsp_score>101</Hsp_score>
+      <Hsp_evalue>0.000114268</Hsp_evalue>
+      <Hsp_query-from>21</Hsp_query-from>
+      <Hsp_query-to>58</Hsp_query-to>
+      <Hsp_hit-from>25</Hsp_hit-from>
+      <Hsp_hit-to>61</Hsp_hit-to>
+      <Hsp_query-frame>0</Hsp_query-frame>
+      <Hsp_hit-frame>0</Hsp_hit-frame>
+      <Hsp_identity>18</Hsp_identity>
+      <Hsp_positive>28</Hsp_positive>
+      <Hsp_gaps>1</Hsp_gaps>
+      <Hsp_align-len>38</Hsp_align-len>
+      <Hsp_qseq>LRFAAGELITLLQVPDGGWWEGEKEDGLRGWFPASYVQ</Hsp_qseq>
+      <Hsp_hseq>LSFSKGDVIHVTRVEEGGWWEGTL-NGRTGWFPSNYVR</Hsp_hseq>
+      <Hsp_midline>L F+ G++I + +V +GGWWEG   +G  GWFP++YV+</Hsp_midline>
+    </Hsp>
+  </Hit_hsps>
+</Hit>
+<Hit>
+  <Hit_num>80</Hit_num>
+  <Hit_id>pdb|5SXP|A</Hit_id>
+  <Hit_def>Chain A, Rho guanine nucleotide exchange factor 7 [Homo sapiens] &gt;pdb|5SXP|B Chain B, Rho guanine nucleotide exchange factor 7 [Homo sapiens] &gt;pdb|5SXP|C Chain C, Rho guanine nucleotide exchange factor 7 [Homo sapiens] &gt;pdb|5SXP|D Chain D, Rho guanine nucleotide exchange factor 7 [Homo sapiens]</Hit_def>
+  <Hit_accession>5SXP_A</Hit_accession>
+  <Hit_len>62</Hit_len>
+  <Hit_hsps>
+    <Hsp>
+      <Hsp_num>1</Hsp_num>
+      <Hsp_bit-score>43.5134</Hsp_bit-score>
+      <Hsp_score>101</Hsp_score>
+      <Hsp_evalue>0.000125478</Hsp_evalue>
+      <Hsp_query-from>21</Hsp_query-from>
+      <Hsp_query-to>58</Hsp_query-to>
+      <Hsp_hit-from>22</Hsp_hit-from>
+      <Hsp_hit-to>58</Hsp_hit-to>
+      <Hsp_query-frame>0</Hsp_query-frame>
+      <Hsp_hit-frame>0</Hsp_hit-frame>
+      <Hsp_identity>18</Hsp_identity>
+      <Hsp_positive>28</Hsp_positive>
+      <Hsp_gaps>1</Hsp_gaps>
+      <Hsp_align-len>38</Hsp_align-len>
+      <Hsp_qseq>LRFAAGELITLLQVPDGGWWEGEKEDGLRGWFPASYVQ</Hsp_qseq>
+      <Hsp_hseq>LSFSKGDVIHVTRVEEGGWWEGTL-NGRTGWFPSNYVR</Hsp_hseq>
+      <Hsp_midline>L F+ G++I + +V +GGWWEG   +G  GWFP++YV+</Hsp_midline>
+    </Hsp>
+  </Hit_hsps>
+</Hit>
+<Hit>
+  <Hit_num>81</Hit_num>
+  <Hit_id>pdb|1ZSG|A</Hit_id>
+  <Hit_def>Chain A, Rho guanine nucleotide exchange factor 7 [Homo sapiens]</Hit_def>
+  <Hit_accession>1ZSG_A</Hit_accession>
+  <Hit_len>65</Hit_len>
+  <Hit_hsps>
+    <Hsp>
+      <Hsp_num>1</Hsp_num>
+      <Hsp_bit-score>43.1282</Hsp_bit-score>
+      <Hsp_score>100</Hsp_score>
+      <Hsp_evalue>0.000153605</Hsp_evalue>
+      <Hsp_query-from>21</Hsp_query-from>
+      <Hsp_query-to>58</Hsp_query-to>
+      <Hsp_hit-from>25</Hsp_hit-from>
+      <Hsp_hit-to>61</Hsp_hit-to>
+      <Hsp_query-frame>0</Hsp_query-frame>
+      <Hsp_hit-frame>0</Hsp_hit-frame>
+      <Hsp_identity>18</Hsp_identity>
+      <Hsp_positive>28</Hsp_positive>
+      <Hsp_gaps>1</Hsp_gaps>
+      <Hsp_align-len>38</Hsp_align-len>
+      <Hsp_qseq>LRFAAGELITLLQVPDGGWWEGEKEDGLRGWFPASYVQ</Hsp_qseq>
+      <Hsp_hseq>LSFSKGDVIHVTRVEEGGWWEGTL-NGRTGWFPSNYVR</Hsp_hseq>
+      <Hsp_midline>L F+ G++I + +V +GGWWEG   +G  GWFP++YV+</Hsp_midline>
+    </Hsp>
+  </Hit_hsps>
+</Hit>
+<Hit>
+  <Hit_num>82</Hit_num>
+  <Hit_id>pdb|7OJ9|A</Hit_id>
+  <Hit_def>Chain A, Sorting nexin-9 [Homo sapiens] &gt;pdb|9R4W|A Chain A, Sorting nexin-9 [Homo sapiens]</Hit_def>
+  <Hit_accession>7OJ9_A</Hit_accession>
+  <Hit_len>67</Hit_len>
+  <Hit_hsps>
+    <Hsp>
+      <Hsp_num>1</Hsp_num>
+      <Hsp_bit-score>43.5134</Hsp_bit-score>
+      <Hsp_score>101</Hsp_score>
+      <Hsp_evalue>0.000153711</Hsp_evalue>
+      <Hsp_query-from>3</Hsp_query-from>
+      <Hsp_query-to>64</Hsp_query-to>
+      <Hsp_hit-from>5</Hsp_hit-from>
+      <Hsp_hit-to>67</Hsp_hit-to>
+      <Hsp_query-frame>0</Hsp_query-frame>
+      <Hsp_hit-frame>0</Hsp_hit-frame>
+      <Hsp_identity>24</Hsp_identity>
+      <Hsp_positive>31</Hsp_positive>
+      <Hsp_gaps>3</Hsp_gaps>
+      <Hsp_align-len>64</Hsp_align-len>
+      <Hsp_qseq>GARCRTLYPFSGERHGQGLRFAAGELITLLQVPD--GGWWEGEKEDGLRGWFPASYVQLLEKPG</Hsp_qseq>
+      <Hsp_hseq>ATKARVMYDFAAEPGNNELTVNEGEIITITN-PDVGGGWLEGRNIKGERGLVPTDYVEILPSDG</Hsp_hseq>
+      <Hsp_midline>  + R +Y F+ E     L    GE+IT+   PD  GGW EG    G RG  P  YV++L   G</Hsp_midline>
+    </Hsp>
+  </Hit_hsps>
+</Hit>
+<Hit>
+  <Hit_num>83</Hit_num>
+  <Hit_id>ref|XP_047286704.1|</Hit_id>
+  <Hit_def>rho guanine nucleotide exchange factor 7 isoform X20 [Homo sapiens] &gt;ref|XP_047286706.1| rho guanine nucleotide exchange factor 7 isoform X20 [Homo sapiens] &gt;ref|XP_047286707.1| rho guanine nucleotide exchange factor 7 isoform X20 [Homo sapiens] &gt;ref|XP_054231115.1| rho guanine nucleotide exchange factor 7 isoform X20 [Homo sapiens] &gt;ref|XP_054231116.1| rho guanine nucleotide exchange factor 7 isoform X20 [Homo sapiens] &gt;ref|XP_054231117.1| rho guanine nucleotide exchange factor 7 isoform X20 [Homo sapiens]</Hit_def>
+  <Hit_accession>XP_047286704</Hit_accession>
+  <Hit_len>347</Hit_len>
+  <Hit_hsps>
+    <Hsp>
+      <Hsp_num>1</Hsp_num>
+      <Hsp_bit-score>47.3654</Hsp_bit-score>
+      <Hsp_score>111</Hsp_score>
+      <Hsp_evalue>0.000172174</Hsp_evalue>
+      <Hsp_query-from>21</Hsp_query-from>
+      <Hsp_query-to>78</Hsp_query-to>
+      <Hsp_hit-from>25</Hsp_hit-from>
+      <Hsp_hit-to>89</Hsp_hit-to>
+      <Hsp_query-frame>0</Hsp_query-frame>
+      <Hsp_hit-frame>0</Hsp_hit-frame>
+      <Hsp_identity>26</Hsp_identity>
+      <Hsp_positive>38</Hsp_positive>
+      <Hsp_gaps>9</Hsp_gaps>
+      <Hsp_align-len>66</Hsp_align-len>
+      <Hsp_qseq>LRFAAGELITLLQVPDGGWWEGEKEDGLRGWFPASYVQLL---EKP-----GMVPPPPGEESQTVI</Hsp_qseq>
+      <Hsp_hseq>LSFSKGDVIHVTRVEEGGWWEGTL-NGRTGWFPSNYVREVKASEKPVSPKSGTLKSPPKGFDTTAI</Hsp_hseq>
+      <Hsp_midline>L F+ G++I + +V +GGWWEG   +G  GWFP++YV+ +   EKP     G +  PP     T I</Hsp_midline>
+    </Hsp>
+  </Hit_hsps>
+</Hit>
+<Hit>
+  <Hit_num>84</Hit_num>
+  <Hit_id>gb|KAI2569908.1|</Hit_id>
+  <Hit_def>Rho guanine nucleotide exchange factor 7, partial [Homo sapiens] &gt;gb|KAI4063826.1| Rho guanine nucleotide exchange factor 7, partial [Homo sapiens] &gt;gb|PNI38233.1| ARHGEF7 isoform 15, partial [Pan troglodytes] &gt;gb|PNJ78191.1| ARHGEF7 isoform 15, partial [Pongo abelii]</Hit_def>
+  <Hit_accession>KAI2569908</Hit_accession>
+  <Hit_len>143</Hit_len>
+  <Hit_hsps>
+    <Hsp>
+      <Hsp_num>1</Hsp_num>
+      <Hsp_bit-score>45.0542</Hsp_bit-score>
+      <Hsp_score>105</Hsp_score>
+      <Hsp_evalue>0.000175021</Hsp_evalue>
+      <Hsp_query-from>21</Hsp_query-from>
+      <Hsp_query-to>64</Hsp_query-to>
+      <Hsp_hit-from>100</Hsp_hit-from>
+      <Hsp_hit-to>142</Hsp_hit-to>
+      <Hsp_query-frame>0</Hsp_query-frame>
+      <Hsp_hit-frame>0</Hsp_hit-frame>
+      <Hsp_identity>19</Hsp_identity>
+      <Hsp_positive>31</Hsp_positive>
+      <Hsp_gaps>1</Hsp_gaps>
+      <Hsp_align-len>44</Hsp_align-len>
+      <Hsp_qseq>LRFAAGELITLLQVPDGGWWEGEKEDGLRGWFPASYVQLLEKPG</Hsp_qseq>
+      <Hsp_hseq>LSFSKGDVIHVTRVEEGGWWEGTL-NGRTGWFPSNYVREVKASG</Hsp_hseq>
+      <Hsp_midline>L F+ G++I + +V +GGWWEG   +G  GWFP++YV+ ++  G</Hsp_midline>
+    </Hsp>
+  </Hit_hsps>
+</Hit>
+<Hit>
+  <Hit_num>85</Hit_num>
+  <Hit_id>pdb|2L0A|A</Hit_id>
+  <Hit_def>Chain A, Signal transducing adapter molecule 1 [Homo sapiens]</Hit_def>
+  <Hit_accession>2L0A_A</Hit_accession>
+  <Hit_len>72</Hit_len>
+  <Hit_hsps>
+    <Hsp>
+      <Hsp_num>1</Hsp_num>
+      <Hsp_bit-score>43.1282</Hsp_bit-score>
+      <Hsp_score>100</Hsp_score>
+      <Hsp_evalue>0.00017922</Hsp_evalue>
+      <Hsp_query-from>5</Hsp_query-from>
+      <Hsp_query-to>57</Hsp_query-to>
+      <Hsp_hit-from>19</Hsp_hit-from>
+      <Hsp_hit-to>69</Hsp_hit-to>
+      <Hsp_query-frame>0</Hsp_query-frame>
+      <Hsp_hit-frame>0</Hsp_hit-frame>
+      <Hsp_identity>21</Hsp_identity>
+      <Hsp_positive>31</Hsp_positive>
+      <Hsp_gaps>2</Hsp_gaps>
+      <Hsp_align-len>53</Hsp_align-len>
+      <Hsp_qseq>RCRTLYPFSGERHGQGLRFAAGELITLLQVPDGGWWEGEKEDGLRGWFPASYV</Hsp_qseq>
+      <Hsp_hseq>KVRAIYDFEAAEDNE-LTFKAGEIITVLDDSDPNWWKGETHQGI-GLFPSNFV</Hsp_hseq>
+      <Hsp_midline>+ R +Y F      + L F AGE+IT+L   D  WW+GE   G+ G FP+++V</Hsp_midline>
+    </Hsp>
+  </Hit_hsps>
+</Hit>
+<Hit>
+  <Hit_num>86</Hit_num>
+  <Hit_id>ref|XP_047286703.1|</Hit_id>
+  <Hit_def>rho guanine nucleotide exchange factor 7 isoform X19 [Homo sapiens] &gt;ref|XP_054231114.1| rho guanine nucleotide exchange factor 7 isoform X19 [Homo sapiens]</Hit_def>
+  <Hit_accession>XP_047286703</Hit_accession>
+  <Hit_len>436</Hit_len>
+  <Hit_hsps>
+    <Hsp>
+      <Hsp_num>1</Hsp_num>
+      <Hsp_bit-score>47.3654</Hsp_bit-score>
+      <Hsp_score>111</Hsp_score>
+      <Hsp_evalue>0.000194132</Hsp_evalue>
+      <Hsp_query-from>21</Hsp_query-from>
+      <Hsp_query-to>78</Hsp_query-to>
+      <Hsp_hit-from>25</Hsp_hit-from>
+      <Hsp_hit-to>89</Hsp_hit-to>
+      <Hsp_query-frame>0</Hsp_query-frame>
+      <Hsp_hit-frame>0</Hsp_hit-frame>
+      <Hsp_identity>26</Hsp_identity>
+      <Hsp_positive>38</Hsp_positive>
+      <Hsp_gaps>9</Hsp_gaps>
+      <Hsp_align-len>66</Hsp_align-len>
+      <Hsp_qseq>LRFAAGELITLLQVPDGGWWEGEKEDGLRGWFPASYVQLL---EKP-----GMVPPPPGEESQTVI</Hsp_qseq>
+      <Hsp_hseq>LSFSKGDVIHVTRVEEGGWWEGTL-NGRTGWFPSNYVREVKASEKPVSPKSGTLKSPPKGFDTTAI</Hsp_hseq>
+      <Hsp_midline>L F+ G++I + +V +GGWWEG   +G  GWFP++YV+ +   EKP     G +  PP     T I</Hsp_midline>
+    </Hsp>
+  </Hit_hsps>
+</Hit>
+<Hit>
+  <Hit_num>87</Hit_num>
+  <Hit_id>sp|O15428.1|</Hit_id>
+  <Hit_def>PUTATIVE PSEUDOGENE: RecName: Full=Putative PIN1-like protein; AltName: Full=Peptidylprolyl cis-trans isomerase NIMA-interacting 1 pseudogene 1 [Homo sapiens] &gt;gb|AAB81333.1| PIN1 peptidyl-prolyl cis/trans isomerase-like [Homo sapiens] &gt;dbj|BAG37358.1| unnamed protein product [Homo sapiens]</Hit_def>
+  <Hit_accession>O15428</Hit_accession>
+  <Hit_len>100</Hit_len>
+  <Hit_hsps>
+    <Hsp>
+      <Hsp_num>1</Hsp_num>
+      <Hsp_bit-score>43.8986</Hsp_bit-score>
+      <Hsp_score>102</Hsp_score>
+      <Hsp_evalue>0.000195987</Hsp_evalue>
+      <Hsp_query-from>79</Hsp_query-from>
+      <Hsp_query-to>111</Hsp_query-to>
+      <Hsp_hit-from>7</Hsp_hit-from>
+      <Hsp_hit-to>40</Hsp_hit-to>
+      <Hsp_query-frame>0</Hsp_query-frame>
+      <Hsp_hit-frame>0</Hsp_hit-frame>
+      <Hsp_identity>19</Hsp_identity>
+      <Hsp_positive>23</Hsp_positive>
+      <Hsp_gaps>1</Hsp_gaps>
+      <Hsp_align-len>34</Hsp_align-len>
+      <Hsp_qseq>LPPGWQSYLS-PQGRRYYVNTTTNETTWERPSSS</Hsp_qseq>
+      <Hsp_hseq>LPPGWEKRMSRPSGRGYYFNHITNPSQWERPSGN</Hsp_hseq>
+      <Hsp_midline>LPPGW+  +S P GR YY N  TN + WERPS +</Hsp_midline>
+    </Hsp>
+  </Hit_hsps>
+</Hit>
+<Hit>
+  <Hit_num>88</Hit_num>
+  <Hit_id>ref|XP_047286689.1|</Hit_id>
+  <Hit_def>rho guanine nucleotide exchange factor 7 isoform X13 [Homo sapiens] &gt;ref|XP_047286690.1| rho guanine nucleotide exchange factor 7 isoform X13 [Homo sapiens] &gt;ref|XP_047286691.1| rho guanine nucleotide exchange factor 7 isoform X13 [Homo sapiens] &gt;ref|XP_047286692.1| rho guanine nucleotide exchange factor 7 isoform X13 [Homo sapiens] &gt;ref|XP_047286693.1| rho guanine nucleotide exchange factor 7 isoform X13 [Homo sapiens] &gt;ref|XP_047286694.1| rho guanine nucleotide exchange factor 7 isoform X13 [Homo sapiens] &gt;ref|XP_047286695.1| rho guanine nucleotide exchange factor 7 isoform X13 [Homo sapiens] &gt;ref|XP_047286696.1| rho guanine nucleotide exchange factor 7 isoform X13 [Homo sapiens] &gt;ref|XP_054231098.1| rho guanine nucleotide exchange factor 7 isoform X13 [Homo sapiens] &gt;ref|XP_054231099.1| rho guanine nucleotide exchange factor 7 isoform X13 [Homo sapiens] &gt;ref|XP_054231100.1| rho guanine nucleotide exchange factor 7 isoform X13 [Homo sapiens] &gt;ref|XP_054231101.1| rho guanine nucleotide exchange factor 7 isoform X13 [Homo sapiens] &gt;ref|XP_054231102.1| rho guanine nucleotide exchange factor 7 isoform X13 [Homo sapiens] &gt;ref|XP_054231103.1| rho guanine nucleotide exchange factor 7 isoform X13 [Homo sapiens] &gt;ref|XP_054231104.1| rho guanine nucleotide exchange factor 7 isoform X13 [Homo sapiens] &gt;ref|XP_054231105.1| rho guanine nucleotide exchange factor 7 isoform X13 [Homo sapiens]</Hit_def>
+  <Hit_accession>XP_047286689</Hit_accession>
+  <Hit_len>717</Hit_len>
+  <Hit_hsps>
+    <Hsp>
+      <Hsp_num>1</Hsp_num>
+      <Hsp_bit-score>47.7506</Hsp_bit-score>
+      <Hsp_score>112</Hsp_score>
+      <Hsp_evalue>0.000213901</Hsp_evalue>
+      <Hsp_query-from>21</Hsp_query-from>
+      <Hsp_query-to>78</Hsp_query-to>
+      <Hsp_hit-from>25</Hsp_hit-from>
+      <Hsp_hit-to>89</Hsp_hit-to>
+      <Hsp_query-frame>0</Hsp_query-frame>
+      <Hsp_hit-frame>0</Hsp_hit-frame>
+      <Hsp_identity>26</Hsp_identity>
+      <Hsp_positive>38</Hsp_positive>
+      <Hsp_gaps>9</Hsp_gaps>
+      <Hsp_align-len>66</Hsp_align-len>
+      <Hsp_qseq>LRFAAGELITLLQVPDGGWWEGEKEDGLRGWFPASYVQLL---EKP-----GMVPPPPGEESQTVI</Hsp_qseq>
+      <Hsp_hseq>LSFSKGDVIHVTRVEEGGWWEGTL-NGRTGWFPSNYVREVKASEKPVSPKSGTLKSPPKGFDTTAI</Hsp_hseq>
+      <Hsp_midline>L F+ G++I + +V +GGWWEG   +G  GWFP++YV+ +   EKP     G +  PP     T I</Hsp_midline>
+    </Hsp>
+  </Hit_hsps>
+</Hit>
+<Hit>
+  <Hit_num>89</Hit_num>
+  <Hit_id>ref|NP_001307782.1|</Hit_id>
+  <Hit_def>rho guanine nucleotide exchange factor 7 isoform f [Homo sapiens] &gt;dbj|BAH13248.1| unnamed protein product [Homo sapiens]</Hit_def>
+  <Hit_accession>NP_001307782</Hit_accession>
+  <Hit_len>721</Hit_len>
+  <Hit_hsps>
+    <Hsp>
+      <Hsp_num>1</Hsp_num>
+      <Hsp_bit-score>47.7506</Hsp_bit-score>
+      <Hsp_score>112</Hsp_score>
+      <Hsp_evalue>0.000214277</Hsp_evalue>
+      <Hsp_query-from>21</Hsp_query-from>
+      <Hsp_query-to>78</Hsp_query-to>
+      <Hsp_hit-from>100</Hsp_hit-from>
+      <Hsp_hit-to>164</Hsp_hit-to>
+      <Hsp_query-frame>0</Hsp_query-frame>
+      <Hsp_hit-frame>0</Hsp_hit-frame>
+      <Hsp_identity>26</Hsp_identity>
+      <Hsp_positive>38</Hsp_positive>
+      <Hsp_gaps>9</Hsp_gaps>
+      <Hsp_align-len>66</Hsp_align-len>
+      <Hsp_qseq>LRFAAGELITLLQVPDGGWWEGEKEDGLRGWFPASYVQLL---EKP-----GMVPPPPGEESQTVI</Hsp_qseq>
+      <Hsp_hseq>LSFSKGDVIHVTRVEEGGWWEGTL-NGRTGWFPSNYVREVKASEKPVSPKSGTLKSPPKGFDTTAI</Hsp_hseq>
+      <Hsp_midline>L F+ G++I + +V +GGWWEG   +G  GWFP++YV+ +   EKP     G +  PP     T I</Hsp_midline>
+    </Hsp>
+  </Hit_hsps>
+</Hit>
+<Hit>
+  <Hit_num>90</Hit_num>
+  <Hit_id>gb|KAI2569913.1|</Hit_id>
+  <Hit_def>Rho guanine nucleotide exchange factor 7, partial [Homo sapiens] &gt;gb|KAI4063820.1| Rho guanine nucleotide exchange factor 7, partial [Homo sapiens]</Hit_def>
+  <Hit_accession>KAI2569913</Hit_accession>
+  <Hit_len>447</Hit_len>
+  <Hit_hsps>
+    <Hsp>
+      <Hsp_num>1</Hsp_num>
+      <Hsp_bit-score>47.3654</Hsp_bit-score>
+      <Hsp_score>111</Hsp_score>
+      <Hsp_evalue>0.000219031</Hsp_evalue>
+      <Hsp_query-from>21</Hsp_query-from>
+      <Hsp_query-to>78</Hsp_query-to>
+      <Hsp_hit-from>25</Hsp_hit-from>
+      <Hsp_hit-to>89</Hsp_hit-to>
+      <Hsp_query-frame>0</Hsp_query-frame>
+      <Hsp_hit-frame>0</Hsp_hit-frame>
+      <Hsp_identity>26</Hsp_identity>
+      <Hsp_positive>38</Hsp_positive>
+      <Hsp_gaps>9</Hsp_gaps>
+      <Hsp_align-len>66</Hsp_align-len>
+      <Hsp_qseq>LRFAAGELITLLQVPDGGWWEGEKEDGLRGWFPASYVQLL---EKP-----GMVPPPPGEESQTVI</Hsp_qseq>
+      <Hsp_hseq>LSFSKGDVIHVTRVEEGGWWEGTL-NGRTGWFPSNYVREVKASEKPVSPKSGTLKSPPKGFDTTAI</Hsp_hseq>
+      <Hsp_midline>L F+ G++I + +V +GGWWEG   +G  GWFP++YV+ +   EKP     G +  PP     T I</Hsp_midline>
+    </Hsp>
+  </Hit_hsps>
+</Hit>
+<Hit>
+  <Hit_num>91</Hit_num>
+  <Hit_id>ref|XP_047286686.1|</Hit_id>
+  <Hit_def>rho guanine nucleotide exchange factor 7 isoform X11 [Homo sapiens] &gt;ref|XP_054231096.1| rho guanine nucleotide exchange factor 7 isoform X11 [Homo sapiens]</Hit_def>
+  <Hit_accession>XP_047286686</Hit_accession>
+  <Hit_len>742</Hit_len>
+  <Hit_hsps>
+    <Hsp>
+      <Hsp_num>1</Hsp_num>
+      <Hsp_bit-score>47.7506</Hsp_bit-score>
+      <Hsp_score>112</Hsp_score>
+      <Hsp_evalue>0.000223784</Hsp_evalue>
+      <Hsp_query-from>21</Hsp_query-from>
+      <Hsp_query-to>78</Hsp_query-to>
+      <Hsp_hit-from>121</Hsp_hit-from>
+      <Hsp_hit-to>185</Hsp_hit-to>
+      <Hsp_query-frame>0</Hsp_query-frame>
+      <Hsp_hit-frame>0</Hsp_hit-frame>
+      <Hsp_identity>26</Hsp_identity>
+      <Hsp_positive>38</Hsp_positive>
+      <Hsp_gaps>9</Hsp_gaps>
+      <Hsp_align-len>66</Hsp_align-len>
+      <Hsp_qseq>LRFAAGELITLLQVPDGGWWEGEKEDGLRGWFPASYVQLL---EKP-----GMVPPPPGEESQTVI</Hsp_qseq>
+      <Hsp_hseq>LSFSKGDVIHVTRVEEGGWWEGTL-NGRTGWFPSNYVREVKASEKPVSPKSGTLKSPPKGFDTTAI</Hsp_hseq>
+      <Hsp_midline>L F+ G++I + +V +GGWWEG   +G  GWFP++YV+ +   EKP     G +  PP     T I</Hsp_midline>
+    </Hsp>
+  </Hit_hsps>
+</Hit>
+<Hit>
+  <Hit_num>92</Hit_num>
+  <Hit_id>ref|NP_001340983.1|</Hit_id>
+  <Hit_def>rho guanine nucleotide exchange factor 7 isoform l [Homo sapiens] &gt;ref|XP_016876311.1| rho guanine nucleotide exchange factor 7 isoform X15 [Homo sapiens] &gt;ref|XP_047286698.1| rho guanine nucleotide exchange factor 7 isoform X15 [Homo sapiens] &gt;ref|XP_054231107.1| rho guanine nucleotide exchange factor 7 isoform X15 [Homo sapiens] &gt;ref|XP_054231108.1| rho guanine nucleotide exchange factor 7 isoform X15 [Homo sapiens]</Hit_def>
+  <Hit_accession>NP_001340983</Hit_accession>
+  <Hit_len>658</Hit_len>
+  <Hit_hsps>
+    <Hsp>
+      <Hsp_num>1</Hsp_num>
+      <Hsp_bit-score>47.7506</Hsp_bit-score>
+      <Hsp_score>112</Hsp_score>
+      <Hsp_evalue>0.00022662</Hsp_evalue>
+      <Hsp_query-from>21</Hsp_query-from>
+      <Hsp_query-to>78</Hsp_query-to>
+      <Hsp_hit-from>25</Hsp_hit-from>
+      <Hsp_hit-to>89</Hsp_hit-to>
+      <Hsp_query-frame>0</Hsp_query-frame>
+      <Hsp_hit-frame>0</Hsp_hit-frame>
+      <Hsp_identity>26</Hsp_identity>
+      <Hsp_positive>38</Hsp_positive>
+      <Hsp_gaps>9</Hsp_gaps>
+      <Hsp_align-len>66</Hsp_align-len>
+      <Hsp_qseq>LRFAAGELITLLQVPDGGWWEGEKEDGLRGWFPASYVQLL---EKP-----GMVPPPPGEESQTVI</Hsp_qseq>
+      <Hsp_hseq>LSFSKGDVIHVTRVEEGGWWEGTL-NGRTGWFPSNYVREVKASEKPVSPKSGTLKSPPKGFDTTAI</Hsp_hseq>
+      <Hsp_midline>L F+ G++I + +V +GGWWEG   +G  GWFP++YV+ +   EKP     G +  PP     T I</Hsp_midline>
+    </Hsp>
+  </Hit_hsps>
+</Hit>
+<Hit>
+  <Hit_num>93</Hit_num>
+  <Hit_id>gb|ADF97294.1|</Hit_id>
+  <Hit_def>intersectin 1 short form A variant 2 [Homo sapiens]</Hit_def>
+  <Hit_accession>ADF97294</Hit_accession>
+  <Hit_len>1028</Hit_len>
+  <Hit_hsps>
+    <Hsp>
+      <Hsp_num>1</Hsp_num>
+      <Hsp_bit-score>47.7506</Hsp_bit-score>
+      <Hsp_score>112</Hsp_score>
+      <Hsp_evalue>0.000234383</Hsp_evalue>
+      <Hsp_query-from>1</Hsp_query-from>
+      <Hsp_query-to>63</Hsp_query-to>
+      <Hsp_hit-from>792</Hsp_hit-from>
+      <Hsp_hit-to>851</Hsp_hit-to>
+      <Hsp_query-frame>0</Hsp_query-frame>
+      <Hsp_hit-frame>0</Hsp_hit-frame>
+      <Hsp_identity>24</Hsp_identity>
+      <Hsp_positive>38</Hsp_positive>
+      <Hsp_gaps>3</Hsp_gaps>
+      <Hsp_align-len>63</Hsp_align-len>
+      <Hsp_qseq>MSGARCRTLYPFSGERHGQGLRFAAGELITLLQVPDGGWWEGEKEDGLRGWFPASYVQLLEKP</Hsp_qseq>
+      <Hsp_hseq>VEGLQAQALYPWRAKKDNH-LNFNKNDVITVLEQQDM-WWFGEVQ-GQKGWFPKSYVKLISGP</Hsp_hseq>
+      <Hsp_midline>+ G + + LYP+  ++    L F   ++IT+L+  D  WW GE + G +GWFP SYV+L+  P</Hsp_midline>
+    </Hsp>
+    <Hsp>
+      <Hsp_num>2</Hsp_num>
+      <Hsp_bit-score>36.5798</Hsp_bit-score>
+      <Hsp_score>83</Hsp_score>
+      <Hsp_evalue>0.59284</Hsp_evalue>
+      <Hsp_query-from>7</Hsp_query-from>
+      <Hsp_query-to>68</Hsp_query-to>
+      <Hsp_hit-from>630</Hsp_hit-from>
+      <Hsp_hit-to>694</Hsp_hit-to>
+      <Hsp_query-frame>0</Hsp_query-frame>
+      <Hsp_hit-frame>0</Hsp_hit-frame>
+      <Hsp_identity>23</Hsp_identity>
+      <Hsp_positive>34</Hsp_positive>
+      <Hsp_gaps>7</Hsp_gaps>
+      <Hsp_align-len>67</Hsp_align-len>
+      <Hsp_qseq>RTLYPFSGERHGQGLRFAAGELITLLQVPDG--GWWEGEKEDGLRGWFPASYVQLL---EKPGMVPP</Hsp_qseq>
+      <Hsp_hseq>RALYPFESRSHDE-ITIQPGDIVMVDESQTGEPGWLGGELK-GKTGWFPANYAEKIPENEVPAPVKP</Hsp_hseq>
+      <Hsp_midline>R LYPF    H + +    G+++ + +   G  GW  GE + G  GWFPA+Y + +   E P  V P</Hsp_midline>
+    </Hsp>
+  </Hit_hsps>
+</Hit>
+<Hit>
+  <Hit_num>94</Hit_num>
+  <Hit_id>ref|NP_001340977.1|</Hit_id>
+  <Hit_def>rho guanine nucleotide exchange factor 7 isoform k [Homo sapiens] &gt;ref|NP_001340978.1| rho guanine nucleotide exchange factor 7 isoform k [Homo sapiens] &gt;ref|NP_001340979.1| rho guanine nucleotide exchange factor 7 isoform k [Homo sapiens] &gt;ref|NP_001340980.1| rho guanine nucleotide exchange factor 7 isoform k [Homo sapiens] &gt;ref|XP_047286697.1| rho guanine nucleotide exchange factor 7 isoform X14 [Homo sapiens] &gt;ref|XP_054231106.1| rho guanine nucleotide exchange factor 7 isoform X14 [Homo sapiens] &gt;gb|KAI2569909.1| Rho guanine nucleotide exchange factor 7 [Homo sapiens] &gt;gb|KAI4063822.1| Rho guanine nucleotide exchange factor 7 [Homo sapiens]</Hit_def>
+  <Hit_accession>NP_001340977</Hit_accession>
+  <Hit_len>705</Hit_len>
+  <Hit_hsps>
+    <Hsp>
+      <Hsp_num>1</Hsp_num>
+      <Hsp_bit-score>47.7506</Hsp_bit-score>
+      <Hsp_score>112</Hsp_score>
+      <Hsp_evalue>0.000238056</Hsp_evalue>
+      <Hsp_query-from>21</Hsp_query-from>
+      <Hsp_query-to>78</Hsp_query-to>
+      <Hsp_hit-from>25</Hsp_hit-from>
+      <Hsp_hit-to>89</Hsp_hit-to>
+      <Hsp_query-frame>0</Hsp_query-frame>
+      <Hsp_hit-frame>0</Hsp_hit-frame>
+      <Hsp_identity>26</Hsp_identity>
+      <Hsp_positive>38</Hsp_positive>
+      <Hsp_gaps>9</Hsp_gaps>
+      <Hsp_align-len>66</Hsp_align-len>
+      <Hsp_qseq>LRFAAGELITLLQVPDGGWWEGEKEDGLRGWFPASYVQLL---EKP-----GMVPPPPGEESQTVI</Hsp_qseq>
+      <Hsp_hseq>LSFSKGDVIHVTRVEEGGWWEGTL-NGRTGWFPSNYVREVKASEKPVSPKSGTLKSPPKGFDTTAI</Hsp_hseq>
+      <Hsp_midline>L F+ G++I + +V +GGWWEG   +G  GWFP++YV+ +   EKP     G +  PP     T I</Hsp_midline>
+    </Hsp>
+  </Hit_hsps>
+</Hit>
+<Hit>
+  <Hit_num>95</Hit_num>
+  <Hit_id>ref|XP_011519435.1|</Hit_id>
+  <Hit_def>rho guanine nucleotide exchange factor 7 isoform X18 [Homo sapiens] &gt;ref|XP_054231113.1| rho guanine nucleotide exchange factor 7 isoform X18 [Homo sapiens]</Hit_def>
+  <Hit_accession>XP_011519435</Hit_accession>
+  <Hit_len>504</Hit_len>
+  <Hit_hsps>
+    <Hsp>
+      <Hsp_num>1</Hsp_num>
+      <Hsp_bit-score>47.3654</Hsp_bit-score>
+      <Hsp_score>111</Hsp_score>
+      <Hsp_evalue>0.000242679</Hsp_evalue>
+      <Hsp_query-from>21</Hsp_query-from>
+      <Hsp_query-to>78</Hsp_query-to>
+      <Hsp_hit-from>182</Hsp_hit-from>
+      <Hsp_hit-to>246</Hsp_hit-to>
+      <Hsp_query-frame>0</Hsp_query-frame>
+      <Hsp_hit-frame>0</Hsp_hit-frame>
+      <Hsp_identity>26</Hsp_identity>
+      <Hsp_positive>38</Hsp_positive>
+      <Hsp_gaps>9</Hsp_gaps>
+      <Hsp_align-len>66</Hsp_align-len>
+      <Hsp_qseq>LRFAAGELITLLQVPDGGWWEGEKEDGLRGWFPASYVQLL---EKP-----GMVPPPPGEESQTVI</Hsp_qseq>
+      <Hsp_hseq>LSFSKGDVIHVTRVEEGGWWEGTL-NGRTGWFPSNYVREVKASEKPVSPKSGTLKSPPKGFDTTAI</Hsp_hseq>
+      <Hsp_midline>L F+ G++I + +V +GGWWEG   +G  GWFP++YV+ +   EKP     G +  PP     T I</Hsp_midline>
+    </Hsp>
+  </Hit_hsps>
+</Hit>
+<Hit>
+  <Hit_num>96</Hit_num>
+  <Hit_id>ref|XP_047296906.1|</Hit_id>
+  <Hit_def>intersectin-1 isoform X19 [Homo sapiens] &gt;ref|XP_054180757.1| intersectin-1 isoform X19 [Homo sapiens] &gt;gb|ABV21755.1| intersectin 1 long form variant 4 [Homo sapiens] &gt;gb|ABV58335.1| intersectin 1 short form variant 11 [Homo sapiens]</Hit_def>
+  <Hit_accession>XP_047296906</Hit_accession>
+  <Hit_len>1015</Hit_len>
+  <Hit_hsps>
+    <Hsp>
+      <Hsp_num>1</Hsp_num>
+      <Hsp_bit-score>47.7506</Hsp_bit-score>
+      <Hsp_score>112</Hsp_score>
+      <Hsp_evalue>0.000246173</Hsp_evalue>
+      <Hsp_query-from>1</Hsp_query-from>
+      <Hsp_query-to>63</Hsp_query-to>
+      <Hsp_hit-from>908</Hsp_hit-from>
+      <Hsp_hit-to>967</Hsp_hit-to>
+      <Hsp_query-frame>0</Hsp_query-frame>
+      <Hsp_hit-frame>0</Hsp_hit-frame>
+      <Hsp_identity>24</Hsp_identity>
+      <Hsp_positive>38</Hsp_positive>
+      <Hsp_gaps>3</Hsp_gaps>
+      <Hsp_align-len>63</Hsp_align-len>
+      <Hsp_qseq>MSGARCRTLYPFSGERHGQGLRFAAGELITLLQVPDGGWWEGEKEDGLRGWFPASYVQLLEKP</Hsp_qseq>
+      <Hsp_hseq>VEGLQAQALYPWRAKKDNH-LNFNKNDVITVLEQQDM-WWFGEVQ-GQKGWFPKSYVKLISGP</Hsp_hseq>
+      <Hsp_midline>+ G + + LYP+  ++    L F   ++IT+L+  D  WW GE + G +GWFP SYV+L+  P</Hsp_midline>
+    </Hsp>
+    <Hsp>
+      <Hsp_num>2</Hsp_num>
+      <Hsp_bit-score>36.5798</Hsp_bit-score>
+      <Hsp_score>83</Hsp_score>
+      <Hsp_evalue>0.62305</Hsp_evalue>
+      <Hsp_query-from>7</Hsp_query-from>
+      <Hsp_query-to>68</Hsp_query-to>
+      <Hsp_hit-from>746</Hsp_hit-from>
+      <Hsp_hit-to>810</Hsp_hit-to>
+      <Hsp_query-frame>0</Hsp_query-frame>
+      <Hsp_hit-frame>0</Hsp_hit-frame>
+      <Hsp_identity>23</Hsp_identity>
+      <Hsp_positive>34</Hsp_positive>
+      <Hsp_gaps>7</Hsp_gaps>
+      <Hsp_align-len>67</Hsp_align-len>
+      <Hsp_qseq>RTLYPFSGERHGQGLRFAAGELITLLQVPDG--GWWEGEKEDGLRGWFPASYVQLL---EKPGMVPP</Hsp_qseq>
+      <Hsp_hseq>RALYPFESRSHDE-ITIQPGDIVMVDESQTGEPGWLGGELK-GKTGWFPANYAEKIPENEVPAPVKP</Hsp_hseq>
+      <Hsp_midline>R LYPF    H + +    G+++ + +   G  GW  GE + G  GWFPA+Y + +   E P  V P</Hsp_midline>
+    </Hsp>
+  </Hit_hsps>
+</Hit>
+<Hit>
+  <Hit_num>97</Hit_num>
+  <Hit_id>ref|XP_011527994.1|</Hit_id>
+  <Hit_def>intersectin-1 isoform X15 [Homo sapiens] &gt;ref|XP_054180752.1| intersectin-1 isoform X15 [Homo sapiens] &gt;gb|ABV24868.1| intersectin 1 short form variant 10 [Homo sapiens]</Hit_def>
+  <Hit_accession>XP_011527994</Hit_accession>
+  <Hit_len>1107</Hit_len>
+  <Hit_hsps>
+    <Hsp>
+      <Hsp_num>1</Hsp_num>
+      <Hsp_bit-score>47.7506</Hsp_bit-score>
+      <Hsp_score>112</Hsp_score>
+      <Hsp_evalue>0.000252512</Hsp_evalue>
+      <Hsp_query-from>1</Hsp_query-from>
+      <Hsp_query-to>63</Hsp_query-to>
+      <Hsp_hit-from>871</Hsp_hit-from>
+      <Hsp_hit-to>930</Hsp_hit-to>
+      <Hsp_query-frame>0</Hsp_query-frame>
+      <Hsp_hit-frame>0</Hsp_hit-frame>
+      <Hsp_identity>24</Hsp_identity>
+      <Hsp_positive>38</Hsp_positive>
+      <Hsp_gaps>3</Hsp_gaps>
+      <Hsp_align-len>63</Hsp_align-len>
+      <Hsp_qseq>MSGARCRTLYPFSGERHGQGLRFAAGELITLLQVPDGGWWEGEKEDGLRGWFPASYVQLLEKP</Hsp_qseq>
+      <Hsp_hseq>VEGLQAQALYPWRAKKDNH-LNFNKNDVITVLEQQDM-WWFGEVQ-GQKGWFPKSYVKLISGP</Hsp_hseq>
+      <Hsp_midline>+ G + + LYP+  ++    L F   ++IT+L+  D  WW GE + G +GWFP SYV+L+  P</Hsp_midline>
+    </Hsp>
+    <Hsp>
+      <Hsp_num>2</Hsp_num>
+      <Hsp_bit-score>36.5798</Hsp_bit-score>
+      <Hsp_score>83</Hsp_score>
+      <Hsp_evalue>0.692544</Hsp_evalue>
+      <Hsp_query-from>7</Hsp_query-from>
+      <Hsp_query-to>68</Hsp_query-to>
+      <Hsp_hit-from>709</Hsp_hit-from>
+      <Hsp_hit-to>773</Hsp_hit-to>
+      <Hsp_query-frame>0</Hsp_query-frame>
+      <Hsp_hit-frame>0</Hsp_hit-frame>
+      <Hsp_identity>23</Hsp_identity>
+      <Hsp_positive>34</Hsp_positive>
+      <Hsp_gaps>7</Hsp_gaps>
+      <Hsp_align-len>67</Hsp_align-len>
+      <Hsp_qseq>RTLYPFSGERHGQGLRFAAGELITLLQVPDG--GWWEGEKEDGLRGWFPASYVQLL---EKPGMVPP</Hsp_qseq>
+      <Hsp_hseq>RALYPFESRSHDE-ITIQPGDIVMVDESQTGEPGWLGGELK-GKTGWFPANYAEKIPENEVPAPVKP</Hsp_hseq>
+      <Hsp_midline>R LYPF    H + +    G+++ + +   G  GW  GE + G  GWFPA+Y + +   E P  V P</Hsp_midline>
+    </Hsp>
+  </Hit_hsps>
+</Hit>
+<Hit>
+  <Hit_num>98</Hit_num>
+  <Hit_id>ref|NP_001317526.1|</Hit_id>
+  <Hit_def>rho guanine nucleotide exchange factor 7 isoform h [Homo sapiens] &gt;ref|NP_001317527.1| rho guanine nucleotide exchange factor 7 isoform h [Homo sapiens] &gt;ref|NP_001340985.1| rho guanine nucleotide exchange factor 7 isoform h [Homo sapiens] &gt;ref|NP_001340986.1| rho guanine nucleotide exchange factor 7 isoform h [Homo sapiens] &gt;ref|NP_001340987.1| rho guanine nucleotide exchange factor 7 isoform h [Homo sapiens] &gt;ref|NP_001340988.1| rho guanine nucleotide exchange factor 7 isoform h [Homo sapiens] &gt;ref|NP_001340989.1| rho guanine nucleotide exchange factor 7 isoform h [Homo sapiens] &gt;gb|KAI2569912.1| Rho guanine nucleotide exchange factor 7 [Homo sapiens] &gt;gb|KAI4063827.1| Rho guanine nucleotide exchange factor 7 [Homo sapiens]</Hit_def>
+  <Hit_accession>NP_001317526</Hit_accession>
+  <Hit_len>625</Hit_len>
+  <Hit_hsps>
+    <Hsp>
+      <Hsp_num>1</Hsp_num>
+      <Hsp_bit-score>47.3654</Hsp_bit-score>
+      <Hsp_score>111</Hsp_score>
+      <Hsp_evalue>0.000253247</Hsp_evalue>
+      <Hsp_query-from>21</Hsp_query-from>
+      <Hsp_query-to>78</Hsp_query-to>
+      <Hsp_hit-from>25</Hsp_hit-from>
+      <Hsp_hit-to>89</Hsp_hit-to>
+      <Hsp_query-frame>0</Hsp_query-frame>
+      <Hsp_hit-frame>0</Hsp_hit-frame>
+      <Hsp_identity>26</Hsp_identity>
+      <Hsp_positive>38</Hsp_positive>
+      <Hsp_gaps>9</Hsp_gaps>
+      <Hsp_align-len>66</Hsp_align-len>
+      <Hsp_qseq>LRFAAGELITLLQVPDGGWWEGEKEDGLRGWFPASYVQLL---EKP-----GMVPPPPGEESQTVI</Hsp_qseq>
+      <Hsp_hseq>LSFSKGDVIHVTRVEEGGWWEGTL-NGRTGWFPSNYVREVKASEKPVSPKSGTLKSPPKGFDTTAI</Hsp_hseq>
+      <Hsp_midline>L F+ G++I + +V +GGWWEG   +G  GWFP++YV+ +   EKP     G +  PP     T I</Hsp_midline>
+    </Hsp>
+  </Hit_hsps>
+</Hit>
+<Hit>
+  <Hit_num>99</Hit_num>
+  <Hit_id>ref|XP_016883929.1|</Hit_id>
+  <Hit_def>intersectin-1 isoform X14 [Homo sapiens] &gt;ref|XP_054180751.1| intersectin-1 isoform X14 [Homo sapiens] &gt;gb|ABV58336.1| intersectin 1 short form variant 3 [Homo sapiens]</Hit_def>
+  <Hit_accession>XP_016883929</Hit_accession>
+  <Hit_len>1112</Hit_len>
+  <Hit_hsps>
+    <Hsp>
+      <Hsp_num>1</Hsp_num>
+      <Hsp_bit-score>47.7506</Hsp_bit-score>
+      <Hsp_score>112</Hsp_score>
+      <Hsp_evalue>0.000257107</Hsp_evalue>
+      <Hsp_query-from>1</Hsp_query-from>
+      <Hsp_query-to>63</Hsp_query-to>
+      <Hsp_hit-from>876</Hsp_hit-from>
+      <Hsp_hit-to>935</Hsp_hit-to>
+      <Hsp_query-frame>0</Hsp_query-frame>
+      <Hsp_hit-frame>0</Hsp_hit-frame>
+      <Hsp_identity>24</Hsp_identity>
+      <Hsp_positive>38</Hsp_positive>
+      <Hsp_gaps>3</Hsp_gaps>
+      <Hsp_align-len>63</Hsp_align-len>
+      <Hsp_qseq>MSGARCRTLYPFSGERHGQGLRFAAGELITLLQVPDGGWWEGEKEDGLRGWFPASYVQLLEKP</Hsp_qseq>
+      <Hsp_hseq>VEGLQAQALYPWRAKKDNH-LNFNKNDVITVLEQQDM-WWFGEVQ-GQKGWFPKSYVKLISGP</Hsp_hseq>
+      <Hsp_midline>+ G + + LYP+  ++    L F   ++IT+L+  D  WW GE + G +GWFP SYV+L+  P</Hsp_midline>
+    </Hsp>
+    <Hsp>
+      <Hsp_num>2</Hsp_num>
+      <Hsp_bit-score>36.965</Hsp_bit-score>
+      <Hsp_score>84</Hsp_score>
+      <Hsp_evalue>0.559287</Hsp_evalue>
+      <Hsp_query-from>7</Hsp_query-from>
+      <Hsp_query-to>68</Hsp_query-to>
+      <Hsp_hit-from>709</Hsp_hit-from>
+      <Hsp_hit-to>778</Hsp_hit-to>
+      <Hsp_query-frame>0</Hsp_query-frame>
+      <Hsp_hit-frame>0</Hsp_hit-frame>
+      <Hsp_identity>24</Hsp_identity>
+      <Hsp_positive>32</Hsp_positive>
+      <Hsp_gaps>10</Hsp_gaps>
+      <Hsp_align-len>71</Hsp_align-len>
+      <Hsp_qseq>RTLYPFSGERHGQ------GLRFAAGELITLLQVPDGGWWEGEKEDGLRGWFPASYVQLL---EKPGMVPP</Hsp_qseq>
+      <Hsp_hseq>RALYPFESRSHDEITIQPGDIVMVKGEWVDESQTGEPGWLGGELK-GKTGWFPANYAEKIPENEVPAPVKP</Hsp_hseq>
+      <Hsp_midline>R LYPF    H +       +    GE +   Q  + GW  GE + G  GWFPA+Y + +   E P  V P</Hsp_midline>
+    </Hsp>
+  </Hit_hsps>
+</Hit>
+<Hit>
+  <Hit_num>100</Hit_num>
+  <Hit_id>ref|XP_016883925.1|</Hit_id>
+  <Hit_def>intersectin-1 isoform X9 [Homo sapiens] &gt;ref|XP_054180744.1| intersectin-1 isoform X9 [Homo sapiens]</Hit_def>
+  <Hit_accession>XP_016883925</Hit_accession>
+  <Hit_len>1608</Hit_len>
+  <Hit_hsps>
+    <Hsp>
+      <Hsp_num>1</Hsp_num>
+      <Hsp_bit-score>47.7506</Hsp_bit-score>
+      <Hsp_score>112</Hsp_score>
+      <Hsp_evalue>0.000262442</Hsp_evalue>
+      <Hsp_query-from>1</Hsp_query-from>
+      <Hsp_query-to>63</Hsp_query-to>
+      <Hsp_hit-from>871</Hsp_hit-from>
+      <Hsp_hit-to>930</Hsp_hit-to>
+      <Hsp_query-frame>0</Hsp_query-frame>
+      <Hsp_hit-frame>0</Hsp_hit-frame>
+      <Hsp_identity>24</Hsp_identity>
+      <Hsp_positive>38</Hsp_positive>
+      <Hsp_gaps>3</Hsp_gaps>
+      <Hsp_align-len>63</Hsp_align-len>
+      <Hsp_qseq>MSGARCRTLYPFSGERHGQGLRFAAGELITLLQVPDGGWWEGEKEDGLRGWFPASYVQLLEKP</Hsp_qseq>
+      <Hsp_hseq>VEGLQAQALYPWRAKKDNH-LNFNKNDVITVLEQQDM-WWFGEVQ-GQKGWFPKSYVKLISGP</Hsp_hseq>
+      <Hsp_midline>+ G + + LYP+  ++    L F   ++IT+L+  D  WW GE + G +GWFP SYV+L+  P</Hsp_midline>
+    </Hsp>
+    <Hsp>
+      <Hsp_num>2</Hsp_num>
+      <Hsp_bit-score>36.965</Hsp_bit-score>
+      <Hsp_score>84</Hsp_score>
+      <Hsp_evalue>0.566304</Hsp_evalue>
+      <Hsp_query-from>7</Hsp_query-from>
+      <Hsp_query-to>68</Hsp_query-to>
+      <Hsp_hit-from>709</Hsp_hit-from>
+      <Hsp_hit-to>773</Hsp_hit-to>
+      <Hsp_query-frame>0</Hsp_query-frame>
+      <Hsp_hit-frame>0</Hsp_hit-frame>
+      <Hsp_identity>23</Hsp_identity>
+      <Hsp_positive>34</Hsp_positive>
+      <Hsp_gaps>7</Hsp_gaps>
+      <Hsp_align-len>67</Hsp_align-len>
+      <Hsp_qseq>RTLYPFSGERHGQGLRFAAGELITLLQVPDG--GWWEGEKEDGLRGWFPASYVQLL---EKPGMVPP</Hsp_qseq>
+      <Hsp_hseq>RALYPFESRSHDE-ITIQPGDIVMVDESQTGEPGWLGGELK-GKTGWFPANYAEKIPENEVPAPVKP</Hsp_hseq>
+      <Hsp_midline>R LYPF    H + +    G+++ + +   G  GW  GE + G  GWFPA+Y + +   E P  V P</Hsp_midline>
+    </Hsp>
+  </Hit_hsps>
+</Hit>
+</Iteration_hits>
+  <Iteration_stat>
+    <Statistics>
+      <Statistics_db-num>2279935</Statistics_db-num>
+      <Statistics_db-len>224263872</Statistics_db-len>
+      <Statistics_hsp-len>0</Statistics_hsp-len>
+      <Statistics_eff-space>0</Statistics_eff-space>
+      <Statistics_kappa>0.041</Statistics_kappa>
+      <Statistics_lambda>0.267</Statistics_lambda>
+      <Statistics_entropy>0.14</Statistics_entropy>
+    </Statistics>
+  </Iteration_stat>
+</Iteration>
+</BlastOutput_iterations>
+</BlastOutput>

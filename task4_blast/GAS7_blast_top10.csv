@@ -1,0 +1,11 @@
+rank,accession,description,identity_%,e_value,align_length,bit_score
+1,NP_958839,ref|NP_958839.1| growth arrest-specific protein 7 isoform c [Homo sapiens] >ref|XP_003274725.1| growth arrest-...,100.0,0.0,476,994.186
+2,XP_047292909,ref|XP_047292909.1| growth arrest-specific protein 7 isoform X1 [Homo sapiens] >ref|XP_054173571.1| growth arr...,99.8,0.0,416,866.3
+3,BAH11897,dbj|BAH11897.1| unnamed protein product [Homo sapiens],98.8,0.0,421,864.374
+4,NP_958836,ref|NP_958836.1| growth arrest-specific protein 7 isoform b [Homo sapiens] >ref|XP_003274724.1| growth arrest-...,100.0,0.0,415,863.603
+5,BAD92267,"dbj|BAD92267.1| growth arrest-specific 7 isoform b variant, partial [Homo sapiens]",99.8,0.0,415,862.448
+6,NP_001124303,ref|NP_001124303.1| growth arrest-specific protein 7 isoform d [Homo sapiens] >ref|XP_003274723.1| growth arre...,100.0,0.0,412,857.825
+7,NP_003635,ref|NP_003635.2| growth arrest-specific protein 7 isoform a [Homo sapiens] >gb|PNI58720.1| GAS7 isoform 5 [Pan...,100.0,0.0,320,663.3
+8,CAA12177,emb|CAA12177.1| GAS7 protein [Homo sapiens],99.7,0.0,320,661.759
+9,XP_047292914,ref|XP_047292914.1| growth arrest-specific protein 7 isoform X3 [Homo sapiens] >ref|XP_054173579.1| growth arr...,100.0,0.0,320,660.218
+10,AAG26331,"gb|AAG26331.2| MLL/GAS7 fusion protein, partial [Homo sapiens]",99.0,0.0,296,614.379

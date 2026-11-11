@@ -1,0 +1,41 @@
+Query : NP_005931.2
+Hit   : KAI2596935.1 | KAI2596935.1 matrix metallopeptidase 11 [Homo sapiens]
+Score : 1797.0   Identity: 71.5%   Coverage: 100.0%
+Mode  : global (Needleman-Wunsch) | Matrix: BLOSUM62 | Gap: -10 / -0.5
+
+Query  MAPAAWLRSAAARALLPPMLLLLLQPPPLLARALPPDAHHLHAERRGPQPWHAALPSSPA
+       ||||||||||||||||||||||||||||||||||||||||||||||||||||||||||||
+Hit    MAPAAWLRSAAARALLPPMLLLLLQPPPLLARALPPDAHHLHAERRGPQPWHAALPSSPA
+
+Query  PAPATQEAPRPASSLRPPRCGVPDPSDGLSARNRQKRFVLSGGRWEKTDLTYRILRFPWQ
+       ||||||||||||||||||||||||||||||||||||                ||||||||
+Hit    PAPATQEAPRPASSLRPPRCGVPDPSDGLSARNRQK----------------RILRFPWQ
+
+Query  LVQEQVRQTMAEALKVWSDVTPLTFTEVHEGRADIMIDFARYWHGDDLPFDGPGGILAHA
+       ||||||||||||||||||||||||||||||||||||||||||||||||||||||||||||
+Hit    LVQEQVRQTMAEALKVWSDVTPLTFTEVHEGRADIMIDFARYWHGDDLPFDGPGGILAHA
+
+Query  FFPKTHREGDVHFDYDETWTIGDDQGTDLLQVAAHEFGHVLGLQHTTAAKALMSAFYTFR
+       ||||||||||||||||||||||||||||||||||||||||||||||||||||||||||||
+Hit    FFPKTHREGDVHFDYDETWTIGDDQGTDLLQVAAHEFGHVLGLQHTTAAKALMSAFYTFR
+
+Query  YPLSLSPDDCRGVQHLYGQPWPTVTSRTPALGPQAGIDTNEIAPLEPDAPPDACEASFDA
+       ||||||||||||||||||||||||||||||||||||||||||||||||||||||||||||
+Hit    YPLSLSPDDCRGVQHLYGQPWPTVTSRTPALGPQAGIDTNEIAPLEPDAPPDACEASFDA
+
+Query  VSTIRGELFFFKAGFVWRLRGGQLQPGYPALASRHWQGLPSPVDAAFEDAQGHIWFFQGA
+       ||||||||||||||||||||||||||||||||||||||||||||||||||||||||||| 
+Hit    VSTIRGELFFFKAGFVWRLRGGQLQPGYPALASRHWQGLPSPVDAAFEDAQGHIWFFQG-
+
+Query  QYWVYDGEKPVLGPAPLTELGLVRFPVHAALVWGPEKNKIYFFRGRDYWRFHPSTRRVDS
+                                                             |  |  
+Hit    ------------------------------------------------------TTGVST
+
+Query  PVPRRATDWRGVPSEIDAAFQDADGYAYFLRGRLYWKFDPVKVKALEGFPRLVGPDFFGC
+       | |       ||                                                
+Hit    PAP-------GV------------------------------------------------
+
+Query  AEPANTFL
+               
+Hit    --------
+
